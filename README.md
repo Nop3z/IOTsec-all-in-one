@@ -14,9 +14,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 7 | [无人机](#无人机) | 20 |
 | [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [芯片安全](#芯片安全) | 36 |
+| [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [芯片安全](#芯片安全) | 42 |
 | [RFID](#rfid) | 6 | [WIFI安全](#wifi安全) | 3 | [协议安全](#协议安全) | 10 |
-| [硬件钱包](#硬件钱包) | 13 | [FUZZ](#fuzz) | 5 | | |
+| [硬件钱包](#硬件钱包) | 13 | [FUZZ](#fuzz) | 6 | | |
 
 **技术专题**
 
@@ -30,7 +30,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 230 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 237 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -274,6 +274,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Manipulating AI Models from the Hardware Up：从硬件层篡改 AI 计算基础设施](articles/芯片安全/2026-11-17-Manipulating-AI-Models-from-the-Hardware-Up-从硬件层篡改-AI-计算基础设施.md) · [原文](https://eclypsium.com/events/manipulating-ai-models-from-the-hardware-up/)
 - [在 LKS32 运动控制 MCU 上运行自定义固件](articles/芯片安全/2026-11-24-在-LKS32-运动控制-MCU-上运行自定义固件.md) · [原文](https://robocoffee.de/?p=876)
 - [Reverse engineering the Pixel TitanM2 firmware：谷歌安全芯片固件的逆向与仿真](articles/芯片安全/2025-12-28-Reverse-engineering-the-Pixel-TitanM2-firmware-谷歌安全芯片固件的逆向与仿.md) · [原文](https://media.ccc.de/v/39c3-reverse-engineering-the-pixel-titanm2-firmware)
+- [Not To Be Trusted：Android TEE 里的一串设计问题（39C3）](articles/芯片安全/2025-12-27-Not-To-Be-Trusted-Android-TEE-里的一串设计问题-39C3.md) · [原文](https://media.ccc.de/v/39c3-not-to-be-trusted-a-fiasco-in-android-tees)
+- [TrustZone-M(eh)：打破 ARMv8-M 的安全世界（36C3）](articles/芯片安全/2019-12-28-TrustZone-M-eh-打破-ARMv8-M-的安全世界-36C3.md) · [原文](https://media.ccc.de/v/36c3-10859-trustzone-m_eh_breaking_armv8-m_s_security)
+- [TrustZone is not enough：用 CoreSight 调试组件补足嵌入式安全](articles/芯片安全/2017-12-30-TrustZone-is-not-enough-用-CoreSight-调试组件补足嵌入式安全.md) · [原文](https://media.ccc.de/v/34c3-8831-trustzone_is_not_enough)
+- [Microarchitectural Attacks on Trusted Execution Environments（34C3）](articles/芯片安全/2017-12-27-Microarchitectural-Attacks-on-Trusted-Execution-Environments.md) · [原文](https://media.ccc.de/v/34c3-8950-microarchitectural_attacks_on_trusted_execution_environments)
+- [Ramming Enclave Gates：TEE 屏蔽运行时的系统性漏洞评估（rC3）](articles/芯片安全/2020-12-29-Ramming-Enclave-Gates-TEE-屏蔽运行时的系统性漏洞评估-rC3.md) · [原文](https://media.ccc.de/v/rc3-11366-ramming_enclave_gates_a_systematic_vulnerability_assessment_of_tee_shielding_runtimes)
+- [Plundervolt：不用 Rowhammer，用软件改电压翻比特（CVE-2019-11157）](articles/芯片安全/2019-12-27-Plundervolt-不用-Rowhammer-用软件改电压翻比特-CVE-2019-11157.md) · [原文](https://media.ccc.de/v/36c3-10883-plundervolt_flipping_bits_from_software_without_rowhammer)
 
 **论文 / 理论综述**
 
@@ -366,6 +372,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [RV130X Firmware Analysis](https://raffo24.github.io/hardware%20hacking/FirmwareAnalysis/)
 - [Snapshotting our way to CVE-2026-9539](articles/FUZZ/2026-10-27-Snapshotting-our-way-to-CVE-2026-9539.md) · [原文](http://blog.quarkslab.com/snapshotting-our-way-to-cve-2026-9539.html)
 - [从一千多个“漏洞”到三处没修完的补丁：给 AI agent 做固件审计工具的经验](articles/FUZZ/2026-11-19-从一千多个-漏洞-到三处没修完的补丁-给-AI-agent-做固件审计工具的经验.md) · [原文](https://xz.aliyun.com/news/93403)
+- [Build a Fake Phone, Find Real Bugs：用 libafl-qemu 仿真高通 GPU 做模糊测试](articles/FUZZ/2025-12-29-Build-a-Fake-Phone-Find-Real-Bugs-用-libafl-qemu-仿真高通-GPU-做模糊.md) · [原文](https://media.ccc.de/v/39c3-build-a-fake-phone-find-real-bugs-qualcomm-gpu-emulation-and-fuzzing-with-libafl-qemu)
 
 **论文 / 理论综述**
 
@@ -560,6 +567,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-11-29 · 2026-W63
+
+- [Not To Be Trusted：Android TEE 里的一串设计问题（39C3）](articles/芯片安全/2025-12-27-Not-To-Be-Trusted-Android-TEE-里的一串设计问题-39C3.md) —— 芯片安全
+- [TrustZone-M(eh)：打破 ARMv8-M 的安全世界（36C3）](articles/芯片安全/2019-12-28-TrustZone-M-eh-打破-ARMv8-M-的安全世界-36C3.md) —— 芯片安全
+- [TrustZone is not enough：用 CoreSight 调试组件补足嵌入式安全](articles/芯片安全/2017-12-30-TrustZone-is-not-enough-用-CoreSight-调试组件补足嵌入式安全.md) —— 芯片安全
+- [Microarchitectural Attacks on Trusted Execution Environments（34C3）](articles/芯片安全/2017-12-27-Microarchitectural-Attacks-on-Trusted-Execution-Environments.md) —— 芯片安全
+- [Ramming Enclave Gates：TEE 屏蔽运行时的系统性漏洞评估（rC3）](articles/芯片安全/2020-12-29-Ramming-Enclave-Gates-TEE-屏蔽运行时的系统性漏洞评估-rC3.md) —— 芯片安全
+- [Plundervolt：不用 Rowhammer，用软件改电压翻比特（CVE-2019-11157）](articles/芯片安全/2019-12-27-Plundervolt-不用-Rowhammer-用软件改电压翻比特-CVE-2019-11157.md) —— 芯片安全
+- [Build a Fake Phone, Find Real Bugs：用 libafl-qemu 仿真高通 GPU 做模糊测试](articles/FUZZ/2025-12-29-Build-a-Fake-Phone-Find-Real-Bugs-用-libafl-qemu-仿真高通-GPU-做模糊.md) —— FUZZ
 
 ### 2026-11-28 · 2026-W62
 

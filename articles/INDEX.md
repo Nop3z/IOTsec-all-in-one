@@ -1,6 +1,6 @@
 # 文章快照索引
 
-共 230 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 237 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 日期 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|
@@ -98,10 +98,12 @@
 | 2026-01-26 | 安全启动 | [Have you patched? Are you sure? The story of the sticky Supermicro BMC bugs](https://www.binarly.io/blog/have-you-patched--are-you-sure--the-story-of-the-sticky-supermicro-bmc-bugs) | [md](articles/安全启动/2026-01-26-Have-you-patched-Are-you-sure-The-story-of-the-sticky-Superm.md) | Binarly |
 | 2025-12-29 | 杂项 | [Set-top box hacking：解锁法国 ISP 的 Freebox（路由器 + PVR）](https://media.ccc.de/v/39c3-set-top-box-hacking-freeing-the-freebox) | [md](articles/杂项/2025-12-29-Set-top-box-hacking-解锁法国-ISP-的-Freebox-路由器-PVR.md) | 39C3 |
 | 2025-12-29 | 杂项 | [BE Modded：破解 Vital Bracelet 可穿戴玩具生态（NFC、OTP ROM 与自定义固件）](https://media.ccc.de/v/39c3-be-modded-exploring-and-hacking-the-vital-bracelet-ecosystem) | [md](articles/杂项/2025-12-29-BE-Modded-破解-Vital-Bracelet-可穿戴玩具生态-NFC-OTP-ROM-与自定义固件.md) | 39C3 |
+| 2025-12-29 | FUZZ | [Build a Fake Phone, Find Real Bugs：用 libafl-qemu 仿真高通 GPU 做模糊测试](https://media.ccc.de/v/39c3-build-a-fake-phone-find-real-bugs-qualcomm-gpu-emulation-and-fuzzing-with-libafl-qemu) | [md](articles/FUZZ/2025-12-29-Build-a-Fake-Phone-Find-Real-Bugs-用-libafl-qemu-仿真高通-GPU-做模糊.md) | 39C3 |
 | 2025-12-28 | 芯片安全 | [Reverse engineering the Pixel TitanM2 firmware：谷歌安全芯片固件的逆向与仿真](https://media.ccc.de/v/39c3-reverse-engineering-the-pixel-titanm2-firmware) | [md](articles/芯片安全/2025-12-28-Reverse-engineering-the-Pixel-TitanM2-firmware-谷歌安全芯片固件的逆向与仿.md) | 39C3 |
 | 2025-12-28 | 硬件钱包 | [Lessons from Building an Open-Architecture Secure Element（39C3）](https://media.ccc.de/v/39c3-lessons-from-building-an-open-architecture-secure-element) | [md](articles/硬件钱包/2025-12-28-Lessons-from-Building-an-Open-Architecture-Secure-Element-39.md) | 39C3 |
 | 2025-12-28 | 机器人 | [Skynet Starter Kit：Unitree 机器人生态的端到端攻破（39C3）](https://media.ccc.de/v/39c3-skynet-starter-kit-from-embodied-ai-jailbreak-to-remote-takeover-of-humanoid-robots) | [md](articles/机器人/2025-12-28-Skynet-Starter-Kit-Unitree-机器人生态的端到端攻破-39C3.md) | 39C3 |
 | 2025-12-28 | 卫星安全 | [Don't look up：地球同步卫星上大量敏感链路是明文的](https://media.ccc.de/v/39c3-don-t-look-up-there-are-sensitive-internal-links-in-the-clear-on-geo-satellites) | [md](articles/卫星安全/2025-12-28-Don-t-look-up-地球同步卫星上大量敏感链路是明文的.md) | 39C3 |
+| 2025-12-27 | 芯片安全 | [Not To Be Trusted：Android TEE 里的一串设计问题（39C3）](https://media.ccc.de/v/39c3-not-to-be-trusted-a-fiasco-in-android-tees) | [md](articles/芯片安全/2025-12-27-Not-To-Be-Trusted-Android-TEE-里的一串设计问题-39C3.md) | 39C3 |
 | 2025-12-27 | 智能家居 | [Hacking washing machines：洗衣机/洗碗机的私有总线与隐藏诊断口](https://media.ccc.de/v/39c3-hacking-washing-machines) | [md](articles/智能家居/2025-12-27-Hacking-washing-machines-洗衣机-洗碗机的私有总线与隐藏诊断口.md) | 39C3 |
 | 2025-12-27 | 安全启动 | [Of Boot Vectors and Double Glitches：RP2350 安全启动挑战的五个攻击](https://media.ccc.de/v/39c3-of-boot-vectors-and-double-glitches-bypassing-rp2350-s-secure-boot) | [md](articles/安全启动/2025-12-27-Of-Boot-Vectors-and-Double-Glitches-RP2350-安全启动挑战的五个攻击.md) | 39C3 |
 | 2025-12-27 | 卫星安全 | [Who cares about the Baltic Jammer：当导航系统“不理会”干扰机（R-Mode）](https://media.ccc.de/v/39c3-who-cares-about-the-baltic-jammer-terrestrial-navigation-in-the-baltic-sea-region) | [md](articles/卫星安全/2025-12-27-Who-cares-about-the-Baltic-Jammer-当导航系统-不理会-干扰机-R-Mode.md) | 39C3 |
@@ -174,6 +176,7 @@
 | 2021-05-12 | 芯片安全 | [Half-Double：跨行锤击让“相邻行防护”失效（Google）](https://arxiv.org/abs/2106.05850) | [md](articles/芯片安全/2021-05-12-Half-Double-跨行锤击让-相邻行防护-失效-Google.md) | Google Project Zero |
 | 2021-05-11 | WIFI安全 | [FragAttacks：Wi-Fi 帧聚合与分片引起的 12 个新漏洞](https://www.fragattacks.com/) | [md](articles/WIFI安全/2021-05-11-FragAttacks-Wi-Fi-帧聚合与分片引起的-12-个新漏洞.md) | Mathy Vanhoef |
 | 2021-03-01 | 芯片安全 | [SMASH：同步多侧锤击，绕过现代 DRAM 防护（S&P 2021）](https://arxiv.org/abs/2103.03081) | [md](articles/芯片安全/2021-03-01-SMASH-同步多侧锤击-绕过现代-DRAM-防护-S-P-2021.md) | de Ridder et al. |
+| 2020-12-29 | 芯片安全 | [Ramming Enclave Gates：TEE 屏蔽运行时的系统性漏洞评估（rC3）](https://media.ccc.de/v/rc3-11366-ramming_enclave_gates_a_systematic_vulnerability_assessment_of_tee_shielding_runtimes) | [md](articles/芯片安全/2020-12-29-Ramming-Enclave-Gates-TEE-屏蔽运行时的系统性漏洞评估-rC3.md) | rC3 2020 |
 | 2020-12-28 | 基站 | [Advanced Hexagon Diag：在现货手机上玩转基带诊断协议](https://media.ccc.de/v/rc3-11397-advanced_hexagon_diag) | [md](articles/基站/2020-12-28-Advanced-Hexagon-Diag-在现货手机上玩转基带诊断协议.md) | rC3 2020 |
 | 2020-08-21 | 芯片安全 | [One Exploit to Rule them All? On the Security of Drop-in Replacement and Counterfeit Microcontrollers](http://arxiv.org/abs/2008.09710v1) | [md](articles/芯片安全/2020-08-21-One-Exploit-to-Rule-them-All-On-the-Security-of-Drop-in-Repl.md) | arXiv |
 | 2020-08-01 | 芯片安全 | [TRRespass：用锤击“多行”打穿 TRR 缓解（S&P 2020）](https://arxiv.org/abs/1908.03026) | [md](articles/芯片安全/2020-08-01-TRRespass-用锤击-多行-打穿-TRR-缓解-S-P-2020.md) | Frattaroli et al. |
@@ -182,6 +185,8 @@
 | 2020-06-01 | 硬件钱包 | [Trezor / KeepKey 硬件钱包安全分析（CVUT 学位论文）](https://dspace.cvut.cz/bitstream/handle/10467/88181/F8-BP-2020-Kozak-Lukas-thesis.pdf) | [md](articles/硬件钱包/2020-06-01-Trezor-KeepKey-硬件钱包安全分析-CVUT-学位论文.md) | CVUT 2020 |
 | 2020-02-15 | 芯片安全 | [Spectre 与嵌入式处理器：Cortex-A/M 与 RISC-V 的系统性评估](https://arxiv.org/abs/2002.06639) | [md](articles/芯片安全/2020-02-15-Spectre-与嵌入式处理器-Cortex-A-M-与-RISC-V-的系统性评估.md) | arXiv 2002.06639 |
 | 2019-12-28 | 防火墙 | [Don't Ruck Us Too Hard：攻破 Ruckus 无线 AP 与控制器（3 个 pre-auth RCE）](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices) | [md](articles/防火墙/2019-12-28-Don-t-Ruck-Us-Too-Hard-攻破-Ruckus-无线-AP-与控制器-3-个-pre-auth-RCE.md) | 36C3 |
+| 2019-12-28 | 芯片安全 | [TrustZone-M(eh)：打破 ARMv8-M 的安全世界（36C3）](https://media.ccc.de/v/36c3-10859-trustzone-m_eh_breaking_armv8-m_s_security) | [md](articles/芯片安全/2019-12-28-TrustZone-M-eh-打破-ARMv8-M-的安全世界-36C3.md) | 36C3 |
+| 2019-12-27 | 芯片安全 | [Plundervolt：不用 Rowhammer，用软件改电压翻比特（CVE-2019-11157）](https://media.ccc.de/v/36c3-10883-plundervolt_flipping_bits_from_software_without_rowhammer) | [md](articles/芯片安全/2019-12-27-Plundervolt-不用-Rowhammer-用软件改电压翻比特-CVE-2019-11157.md) | 36C3 |
 | 2019-12-27 | 机器人 | [How (not) to build autonomous robots：配送机器人背后的工程与安全债](https://media.ccc.de/v/36c3-10601-how_not_to_build_autonomous_robots) | [md](articles/机器人/2019-12-27-How-not-to-build-autonomous-robots-配送机器人背后的工程与安全债.md) | 36C3 |
 | 2019-12-27 | 基站 | [SIM card technology from A-Z：SIM/eSIM 攻击面全景](https://media.ccc.de/v/36c3-10737-sim_card_technology_from_a-z) | [md](articles/基站/2019-12-27-SIM-card-technology-from-A-Z-SIM-eSIM-攻击面全景.md) | 36C3 |
 | 2019-10-11 | 芯片安全 | [Hardware Security Evaluation of MAX 10 FPGA](http://arxiv.org/abs/1910.05086v1) | [md](articles/芯片安全/2019-10-11-Hardware-Security-Evaluation-of-MAX-10-FPGA.md) | arXiv |
@@ -201,8 +206,10 @@
 | 2018-01-03 | 芯片安全 | [Spectre：利用分支预测污染诱导推测执行泄漏](https://spectreattack.com/spectre.pdf) | [md](articles/芯片安全/2018-01-03-Spectre-利用分支预测污染诱导推测执行泄漏.md) | Spectre 团队（USENIX Sec 2018） |
 | 2018-01-03 | 芯片安全 | [Meltdown：利用乱序执行与权限检查时序泄露内核内存](https://meltdownattack.com/meltdown.pdf) | [md](articles/芯片安全/2018-01-03-Meltdown-利用乱序执行与权限检查时序泄露内核内存.md) | Meltdown 团队（USENIX Sec 2018） |
 | 2018-01-01 | 故障注入 | [RHme2 / RHme3 故障注入挑战解题合集（Riscure CTF）](https://github.com/Riscure/Rhme-2016) | [md](articles/故障注入/2018-01-01-RHme2-RHme3-故障注入挑战解题合集-Riscure-CTF.md) | Riscure / 社区 writeups |
+| 2017-12-30 | 芯片安全 | [TrustZone is not enough：用 CoreSight 调试组件补足嵌入式安全](https://media.ccc.de/v/34c3-8831-trustzone_is_not_enough) | [md](articles/芯片安全/2017-12-30-TrustZone-is-not-enough-用-CoreSight-调试组件补足嵌入式安全.md) | 34C3 |
 | 2017-12-28 | 基站 | [Mobile Data Interception from the Interconnection Link：Diameter 也能被滥用](https://media.ccc.de/v/34c3-8879-mobile_data_interception_from_the_interconnection_link) | [md](articles/基站/2017-12-28-Mobile-Data-Interception-from-the-Interconnection-Link-Diame.md) | 34C3 |
 | 2017-12-28 | 协议安全 | [Hoermann BiSecur：AES-128 双向无线门控被攻破](https://media.ccc.de/v/34c3-9029-uncovering_vulnerabilities_in_hoermann_bisecur) | [md](articles/协议安全/2017-12-28-Hoermann-BiSecur-AES-128-双向无线门控被攻破.md) | 34C3 |
+| 2017-12-27 | 芯片安全 | [Microarchitectural Attacks on Trusted Execution Environments（34C3）](https://media.ccc.de/v/34c3-8950-microarchitectural_attacks_on_trusted_execution_environments) | [md](articles/芯片安全/2017-12-27-Microarchitectural-Attacks-on-Trusted-Execution-Environments.md) | 34C3 |
 | 2017-11-01 | 机器人 | [Hacking Robots Before Skynet（POC 2017 演示稿）](https://powerofcommunity.net/assets/v0/poc2017/lucas.pdf) | [md](articles/机器人/2017-11-01-Hacking-Robots-Before-Skynet-POC-2017-演示稿.md) | POC 2017 / IOActive |
 | 2017-10-16 | WIFI安全 | [KRACK：WPA2 四次握手密钥重装攻击](https://www.krackattacks.com/) | [md](articles/WIFI安全/2017-10-16-KRACK-WPA2-四次握手密钥重装攻击.md) | Mathy Vanhoef / KU Leuven |
 | 2017-09-18 | 杂项 | [Deep dip teardown of tubeless insulin pump](http://arxiv.org/abs/1709.06026v1) | [md](articles/杂项/2017-09-18-Deep-dip-teardown-of-tubeless-insulin-pump.md) | arXiv |
