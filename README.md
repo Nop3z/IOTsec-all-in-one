@@ -14,9 +14,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 7 | [无人机](#无人机) | 20 |
 | [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [芯片安全](#芯片安全) | 42 |
-| [RFID](#rfid) | 6 | [WIFI安全](#wifi安全) | 3 | [协议安全](#协议安全) | 10 |
-| [硬件钱包](#硬件钱包) | 13 | [FUZZ](#fuzz) | 6 | | |
+| [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 6 |
+| [WIFI安全](#wifi安全) | 3 | [协议安全](#协议安全) | 10 | [硬件钱包](#硬件钱包) | 13 |
+| [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
 
@@ -30,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 237 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 246 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -256,6 +257,26 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Hacking Robots Before Skynet（技术附录）：工业与协作机器人的攻击面](articles/机器人/2017-07-01-Hacking-Robots-Before-Skynet-技术附录-工业与协作机器人的攻击面.md) · [原文](https://www.ioactive.com/wp-content/uploads/pdfs/Hacking-Robots-Before-Skynet-Technical-Appendix.pdf)
 - [RIPA：针对 LLM 控制 ROS 2 机器人的感知向量提示注入](articles/机器人/2026-06-01-RIPA-针对-LLM-控制-ROS-2-机器人的感知向量提示注入.md) · [原文](https://arxiv.org/abs/2606.28649)
 - [Seeing is Not Believing：打破机器人的物理-数字信任边界](articles/机器人/2026-09-01-Seeing-is-Not-Believing-打破机器人的物理-数字信任边界.md) · [原文](https://arxiv.org/abs/2609.08280)
+
+## 医疗设备
+
+> 植入式器械、医疗软件与临床设备
+
+- [Unpatchable：当植入式医疗设备无法打补丁（32C3）](articles/医疗设备/2015-12-28-Unpatchable-当植入式医疗设备无法打补丁-32C3.md) · [原文](https://media.ccc.de/v/32c3-7273-unpatchable)
+- [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) · [原文](https://media.ccc.de/v/rc3-2021-cwtv-272-listen-to-your-heart-s)
+- [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) · [原文](https://media.ccc.de/v/38c3-the-ongoing-silent-storm-in-the-medical-devices-industry-and-since-when-cybersecurity-is-a-thing)
+- [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-179-respirators-runtime-errors-regulations-a-journey-into-medical-software-realization)
+
+
+## 工业控制
+
+> PLC、SCADA、电力与公用事业
+
+- [A Deep Dive Into Unconstrained Code Execution on Siemens S7 PLCs（36C3）](articles/工业控制/2019-12-27-A-Deep-Dive-Into-Unconstrained-Code-Execution-on-Siemens-S7.md) · [原文](https://media.ccc.de/v/36c3-10709-a_deep_dive_into_unconstrained_code_execution_on_siemens_s7_plcs)
+- [PLC-Blaster：只活在 PLC 里的蠕虫（32C3）](articles/工业控制/2015-12-27-PLC-Blaster-只活在-PLC-里的蠕虫-32C3.md) · [原文](https://media.ccc.de/v/32c3-7229-plc-blaster)
+- [SCADA - Gateway to (s)hell：现场总线网关的固件与加密（34C3）](articles/工业控制/2017-12-30-SCADA-Gateway-to-s-hell-现场总线网关的固件与加密-34C3.md) · [原文](https://media.ccc.de/v/34c3-8956-scada_-_gateway_to_s_hell)
+- [发电厂汽轮机控制系统的不安全本质（36C3）](articles/工业控制/2019-12-28-发电厂汽轮机控制系统的不安全本质-36C3.md) · [原文](https://media.ccc.de/v/36c3-10689-on_the_insecure_nature_of_turbine_control_systems_in_power_generation)
+- [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) · [原文](https://media.ccc.de/v/38c3-blinkencity-radio-controlling-street-lamps-and-power-plants)
 
 ## 芯片安全
 
@@ -567,6 +588,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-11-30 · 2026-W64
+
+- [Unpatchable：当植入式医疗设备无法打补丁（32C3）](articles/医疗设备/2015-12-28-Unpatchable-当植入式医疗设备无法打补丁-32C3.md) —— 医疗设备
+- [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) —— 医疗设备
+- [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) —— 医疗设备
+- [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) —— 医疗设备
+- [A Deep Dive Into Unconstrained Code Execution on Siemens S7 PLCs（36C3）](articles/工业控制/2019-12-27-A-Deep-Dive-Into-Unconstrained-Code-Execution-on-Siemens-S7.md) —— 工业控制
+- [PLC-Blaster：只活在 PLC 里的蠕虫（32C3）](articles/工业控制/2015-12-27-PLC-Blaster-只活在-PLC-里的蠕虫-32C3.md) —— 工业控制
+- [SCADA - Gateway to (s)hell：现场总线网关的固件与加密（34C3）](articles/工业控制/2017-12-30-SCADA-Gateway-to-s-hell-现场总线网关的固件与加密-34C3.md) —— 工业控制
+- [发电厂汽轮机控制系统的不安全本质（36C3）](articles/工业控制/2019-12-28-发电厂汽轮机控制系统的不安全本质-36C3.md) —— 工业控制
+- [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) —— 工业控制
 
 ### 2026-11-29 · 2026-W63
 

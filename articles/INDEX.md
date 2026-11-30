@@ -1,6 +1,6 @@
 # 文章快照索引
 
-共 237 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 246 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 日期 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|
@@ -132,6 +132,8 @@
 | 2025-03-05 | 故障注入 | [Honest to a Fault: Root-Causing Fault Attacks with Pre-Silicon RISC Pipeline Characterization](http://arxiv.org/abs/2503.04846v2) | [md](articles/故障注入/2025-03-05-Honest-to-a-Fault-Root-Causing-Fault-Attacks-with-Pre-Silico.md) | arXiv |
 | 2025-02-08 | 杂项 | [The Explosion of Hardware-Hacking Devices](https://eclypsium.com/blog/the-explosion-of-hardware-hacking-devices/) | [md](articles/杂项/2025-02-08-The-Explosion-of-Hardware-Hacking-Devices.md) | Eclypsium |
 | 2025-01-01 | 硬件钱包 | [Why Secure Elements make a crucial difference：安全元件与钱包设计取舍](https://www.ledger.com/why-secure-elements-make-a-crucial-difference-to-hardware-wallet-security) | [md](articles/硬件钱包/2025-01-01-Why-Secure-Elements-make-a-crucial-difference-安全元件与钱包设计取舍.md) | Ledger |
+| 2024-12-29 | 医疗设备 | [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](https://media.ccc.de/v/38c3-the-ongoing-silent-storm-in-the-medical-devices-industry-and-since-when-cybersecurity-is-a-thing) | [md](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) | 38C3 |
+| 2024-12-28 | 工业控制 | [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](https://media.ccc.de/v/38c3-blinkencity-radio-controlling-street-lamps-and-power-plants) | [md](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) | 38C3 |
 | 2024-12-28 | 卫星安全 | [Hacking yourself a satellite：抢救一颗失效的 BEESAT-1](https://media.ccc.de/v/38c3-hacking-yourself-a-satellite-recovering-beesat-1) | [md](articles/卫星安全/2024-12-28-Hacking-yourself-a-satellite-抢救一颗失效的-BEESAT-1.md) | 38C3 |
 | 2024-12-27 | 智能家居 | [Chipolo 蓝牙追踪器：FI 绕调试锁 → 固件逆向 → 蓝牙栈 RCE](https://media.ccc.de/v/38c3-from-fault-injection-to-rce-analyzing-a-bluetooth-tracker) | [md](articles/智能家居/2024-12-27-Chipolo-蓝牙追踪器-FI-绕调试锁-固件逆向-蓝牙栈-RCE.md) | 38C3 / Nicolas Oberli |
 | 2024-12-27 | 卫星安全 | [Investigating the Iridium Satellite Network：用 SDR 监听铱星网络](https://media.ccc.de/v/38c3-investigating-the-iridium-satellite-network) | [md](articles/卫星安全/2024-12-27-Investigating-the-Iridium-Satellite-Network-用-SDR-监听铱星网络.md) | 38C3 |
@@ -163,7 +165,9 @@
 | 2022-09-15 | 车机 | [Xiaomi 电动滑板车的新固件安全措施：BLE 锁与刷机防护的攻防演进](https://robocoffee.de/?p=193) | [md](articles/车机/2022-09-15-Xiaomi-电动滑板车的新固件安全措施-BLE-锁与刷机防护的攻防演进.md) | RoboCoffee |
 | 2022-08-11 | 卫星安全 | [Glitched on Earth by Humans: A Black-Box Security Evaluation of the SpaceX Starlink User Terminal](https://i.blackhat.com/USA-22/Wednesday/US-22-Wouters-Glitched-On-Earth.pdf) | [md](articles/卫星安全/2022-08-11-Glitched-on-Earth-by-Humans-A-Black-Box-Security-Evaluation.md) | Black Hat USA 2022 |
 | 2022-07-23 | 基站 | [OpenRAN – 5G hacking just got a lot more interesting](https://media.ccc.de/v/mch2022-273-openran-5g-hacking-just-got-a-lot-more-interesting) | [md](articles/基站/2022-07-23-OpenRAN-5G-hacking-just-got-a-lot-more-interesting.md) | mch2022 |
+| 2022-07-23 | 医疗设备 | [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](https://media.ccc.de/v/mch2022-179-respirators-runtime-errors-regulations-a-journey-into-medical-software-realization) | [md](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) | mch2022 |
 | 2022-03-08 | 芯片安全 | [Spectre-BHB：分支历史缓冲区污染（ARM 白皮书）](https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Security%20Update%2008%20March%202022/Spectre-BHB%20White%20Paper%20v1.6.pdf) | [md](articles/芯片安全/2022-03-08-Spectre-BHB-分支历史缓冲区污染-ARM-白皮书.md) | ARM |
+| 2021-12-28 | 医疗设备 | [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](https://media.ccc.de/v/rc3-2021-cwtv-272-listen-to-your-heart-s) | [md](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) | rC3 2021 |
 | 2021-10-18 | 芯片安全 | [Blacksmith：面向现代 DRAM 的可扩展 Rowhammer（S&P 2022）](https://arxiv.org/abs/2110.09101) | [md](articles/芯片安全/2021-10-18-Blacksmith-面向现代-DRAM-的可扩展-Rowhammer-S-P-2022.md) | Google |
 | 2021-09-01 | 安全启动 | [bootl-attacks（CHES'21）：LPC1343 ROP / STM8 双毛刺 / Renesas 78K0 符号执行制导](https://github.com/janvdherrewegen/bootl-attacks) | [md](articles/安全启动/2021-09-01-bootl-attacks-CHES-21-LPC1343-ROP-STM8-双毛刺-Renesas-78K0-符号执行.md) | CHES 2021 配套仓库 (GPL-3.0) |
 | 2021-08-13 | 故障注入 | [The Forgotten Threat of Voltage Glitching: A Case Study on Nvidia Tegra X2 SoCs](http://arxiv.org/abs/2108.06131v2) | [md](articles/故障注入/2021-08-13-The-Forgotten-Threat-of-Voltage-Glitching-A-Case-Study-on-Nv.md) | arXiv |
@@ -186,8 +190,10 @@
 | 2020-02-15 | 芯片安全 | [Spectre 与嵌入式处理器：Cortex-A/M 与 RISC-V 的系统性评估](https://arxiv.org/abs/2002.06639) | [md](articles/芯片安全/2020-02-15-Spectre-与嵌入式处理器-Cortex-A-M-与-RISC-V-的系统性评估.md) | arXiv 2002.06639 |
 | 2019-12-28 | 防火墙 | [Don't Ruck Us Too Hard：攻破 Ruckus 无线 AP 与控制器（3 个 pre-auth RCE）](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices) | [md](articles/防火墙/2019-12-28-Don-t-Ruck-Us-Too-Hard-攻破-Ruckus-无线-AP-与控制器-3-个-pre-auth-RCE.md) | 36C3 |
 | 2019-12-28 | 芯片安全 | [TrustZone-M(eh)：打破 ARMv8-M 的安全世界（36C3）](https://media.ccc.de/v/36c3-10859-trustzone-m_eh_breaking_armv8-m_s_security) | [md](articles/芯片安全/2019-12-28-TrustZone-M-eh-打破-ARMv8-M-的安全世界-36C3.md) | 36C3 |
+| 2019-12-28 | 工业控制 | [发电厂汽轮机控制系统的不安全本质（36C3）](https://media.ccc.de/v/36c3-10689-on_the_insecure_nature_of_turbine_control_systems_in_power_generation) | [md](articles/工业控制/2019-12-28-发电厂汽轮机控制系统的不安全本质-36C3.md) | 36C3 |
 | 2019-12-27 | 芯片安全 | [Plundervolt：不用 Rowhammer，用软件改电压翻比特（CVE-2019-11157）](https://media.ccc.de/v/36c3-10883-plundervolt_flipping_bits_from_software_without_rowhammer) | [md](articles/芯片安全/2019-12-27-Plundervolt-不用-Rowhammer-用软件改电压翻比特-CVE-2019-11157.md) | 36C3 |
 | 2019-12-27 | 机器人 | [How (not) to build autonomous robots：配送机器人背后的工程与安全债](https://media.ccc.de/v/36c3-10601-how_not_to_build_autonomous_robots) | [md](articles/机器人/2019-12-27-How-not-to-build-autonomous-robots-配送机器人背后的工程与安全债.md) | 36C3 |
+| 2019-12-27 | 工业控制 | [A Deep Dive Into Unconstrained Code Execution on Siemens S7 PLCs（36C3）](https://media.ccc.de/v/36c3-10709-a_deep_dive_into_unconstrained_code_execution_on_siemens_s7_plcs) | [md](articles/工业控制/2019-12-27-A-Deep-Dive-Into-Unconstrained-Code-Execution-on-Siemens-S7.md) | 36C3 |
 | 2019-12-27 | 基站 | [SIM card technology from A-Z：SIM/eSIM 攻击面全景](https://media.ccc.de/v/36c3-10737-sim_card_technology_from_a-z) | [md](articles/基站/2019-12-27-SIM-card-technology-from-A-Z-SIM-eSIM-攻击面全景.md) | 36C3 |
 | 2019-10-11 | 芯片安全 | [Hardware Security Evaluation of MAX 10 FPGA](http://arxiv.org/abs/1910.05086v1) | [md](articles/芯片安全/2019-10-11-Hardware-Security-Evaluation-of-MAX-10-FPGA.md) | arXiv |
 | 2019-09-01 | 故障注入 | [ESP32 全安全模式双毛刺：绕过 Secure Boot 并读出 FEK/SBK（CVE-2019-15894 / CVE-2019-17391）](https://limitedresults.com/results/pwn-the-esp32-secure-boot) | [md](articles/故障注入/2019-09-01-ESP32-全安全模式双毛刺-绕过-Secure-Boot-并读出-FEK-SBK-CVE-2019-15894-CVE.md) | LimitedResults |
@@ -207,6 +213,7 @@
 | 2018-01-03 | 芯片安全 | [Meltdown：利用乱序执行与权限检查时序泄露内核内存](https://meltdownattack.com/meltdown.pdf) | [md](articles/芯片安全/2018-01-03-Meltdown-利用乱序执行与权限检查时序泄露内核内存.md) | Meltdown 团队（USENIX Sec 2018） |
 | 2018-01-01 | 故障注入 | [RHme2 / RHme3 故障注入挑战解题合集（Riscure CTF）](https://github.com/Riscure/Rhme-2016) | [md](articles/故障注入/2018-01-01-RHme2-RHme3-故障注入挑战解题合集-Riscure-CTF.md) | Riscure / 社区 writeups |
 | 2017-12-30 | 芯片安全 | [TrustZone is not enough：用 CoreSight 调试组件补足嵌入式安全](https://media.ccc.de/v/34c3-8831-trustzone_is_not_enough) | [md](articles/芯片安全/2017-12-30-TrustZone-is-not-enough-用-CoreSight-调试组件补足嵌入式安全.md) | 34C3 |
+| 2017-12-30 | 工业控制 | [SCADA - Gateway to (s)hell：现场总线网关的固件与加密（34C3）](https://media.ccc.de/v/34c3-8956-scada_-_gateway_to_s_hell) | [md](articles/工业控制/2017-12-30-SCADA-Gateway-to-s-hell-现场总线网关的固件与加密-34C3.md) | 34C3 |
 | 2017-12-28 | 基站 | [Mobile Data Interception from the Interconnection Link：Diameter 也能被滥用](https://media.ccc.de/v/34c3-8879-mobile_data_interception_from_the_interconnection_link) | [md](articles/基站/2017-12-28-Mobile-Data-Interception-from-the-Interconnection-Link-Diame.md) | 34C3 |
 | 2017-12-28 | 协议安全 | [Hoermann BiSecur：AES-128 双向无线门控被攻破](https://media.ccc.de/v/34c3-9029-uncovering_vulnerabilities_in_hoermann_bisecur) | [md](articles/协议安全/2017-12-28-Hoermann-BiSecur-AES-128-双向无线门控被攻破.md) | 34C3 |
 | 2017-12-27 | 芯片安全 | [Microarchitectural Attacks on Trusted Execution Environments（34C3）](https://media.ccc.de/v/34c3-8950-microarchitectural_attacks_on_trusted_execution_environments) | [md](articles/芯片安全/2017-12-27-Microarchitectural-Attacks-on-Trusted-Execution-Environments.md) | 34C3 |
@@ -225,7 +232,9 @@
 | 2016-05-22 | 芯片安全 | [Dedup Est Machina：用 Rowhammer 翻转指针窃取机密（S&P 2016）](https://arxiv.org/abs/1610.02829) | [md](articles/芯片安全/2016-05-22-Dedup-Est-Machina-用-Rowhammer-翻转指针窃取机密-S-P-2016.md) | Bosman et al. |
 | 2016-03-15 | 无人机 | [315 晚会曝光：大疆无人机被劫持始末](https://www.leiphone.com/category/zixun/aeqQVEI2hvyRBPDh.html) | [md](articles/无人机/2016-03-15-315-晚会曝光-大疆无人机被劫持始末.md) | 雷锋网 / CCTV 315 |
 | 2015-12-29 | 固件解密 | [(In)Security of Embedded Devices' Firmware：大规模固件安全分析](https://media.ccc.de/v/32c3-7252-in_security_of_embedded_devices_firmware_-_fast_and_furious_at_large_scale) | [md](articles/固件解密/2015-12-29-In-Security-of-Embedded-Devices-Firmware-大规模固件安全分析.md) | 32C3 |
+| 2015-12-28 | 医疗设备 | [Unpatchable：当植入式医疗设备无法打补丁（32C3）](https://media.ccc.de/v/32c3-7273-unpatchable) | [md](articles/医疗设备/2015-12-28-Unpatchable-当植入式医疗设备无法打补丁-32C3.md) | 32C3 |
 | 2015-12-27 | 杂项 | [Beyond your cable modem：运营商 CPE 背后的数万终端与号码暴露面](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem) | [md](articles/杂项/2015-12-27-Beyond-your-cable-modem-运营商-CPE-背后的数万终端与号码暴露面.md) | 32C3 |
+| 2015-12-27 | 工业控制 | [PLC-Blaster：只活在 PLC 里的蠕虫（32C3）](https://media.ccc.de/v/32c3-7229-plc-blaster) | [md](articles/工业控制/2015-12-27-PLC-Blaster-只活在-PLC-里的蠕虫-32C3.md) | 32C3 |
 | 2015-08-05 | 车机 | [Remote Car Hacking：Jeep Cherokee 攻击面白皮书（Miller & Valasek）](https://ioactive.com/wp-content/uploads/2018/05/IOActive_Remote_Car_Hacking-1.pdf) | [md](articles/车机/2015-08-05-Remote-Car-Hacking-Jeep-Cherokee-攻击面白皮书-Miller-Valasek.md) | IOActive / Black Hat 2015 |
 | 2015-05-12 | 芯片安全 | [Rowhammer.js：用 JavaScript 在浏览器里触发 Rowhammer（DIMVA 2015）](https://arxiv.org/abs/1505.02573) | [md](articles/芯片安全/2015-05-12-Rowhammer-js-用-JavaScript-在浏览器里触发-Rowhammer-DIMVA-2015.md) | Gruss et al. |
 | 2014-12-29 | 安全启动 | [Thunderstrike：MacBook EFI 固件 bootkit 与 Thunderbolt 攻击面](https://trmm.net/Thunderstrike/) | [md](articles/安全启动/2014-12-29-Thunderstrike-MacBook-EFI-固件-bootkit-与-Thunderbolt-攻击面.md) | Trammell Hudson |
