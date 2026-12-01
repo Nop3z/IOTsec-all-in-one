@@ -14,7 +14,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 7 | [无人机](#无人机) | 20 |
 | [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [智能家居](#智能家居) | 11 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 7 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 253 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 254 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -40,6 +40,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 日期 | 板块 | 文章 |
 |:--|:--|:--|
+| 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) |
 | 2026-11-23 | 杂项 | [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](articles/杂项/2026-11-23-VirtualBox-Process-Hardening-2026.md) |
 | 2026-11-20 | 协议安全 | [一条 SIP MESSAGE 打穿 FreeSWITCH：CVE-2026-116779 远程命令执行复现](articles/协议安全/2026-11-20-一条-SIP-MESSAGE-打穿-FreeSWITCH-CVE-2026-116779-远程命令执行复现.md) |
 | 2026-11-19 | 芯片安全 | [利用AVX-512越界写漏洞CVE-2026-114938实现Java Base64解码远程代码执行](articles/芯片安全/2026-11-19-利用AVX-512越界写漏洞CVE-2026-114938实现Java-Base64解码远程代码执行.md) |
@@ -47,7 +48,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-11-19 | 杂项 | [CVE-2026-53676：ThingsBoard 远程 JS 执行器沙箱逃逸漏洞分析](articles/杂项/2026-11-19-CVE-2026-53676-ThingsBoard-远程-JS-执行器沙箱逃逸漏洞分析.md) |
 | 2026-11-19 | FUZZ | [从一千多个“漏洞”到三处没修完的补丁：给 AI agent 做固件审计工具的经验](articles/FUZZ/2026-11-19-从一千多个-漏洞-到三处没修完的补丁-给-AI-agent-做固件审计工具的经验.md) |
 | 2026-11-17 | 芯片安全 | [Manipulating AI Models from the Hardware Up：从硬件层篡改 AI 计算基础设施](articles/芯片安全/2026-11-17-Manipulating-AI-Models-from-the-Hardware-Up-从硬件层篡改-AI-计算基础设施.md) |
-| 2026-11-17 | 协议安全 | [QUIC and Covert：用 HTTP/3 隧道承载的 RAT 攻击东南亚政府目标](articles/协议安全/2026-11-17-QUIC-and-Covert-用-HTTP-3-隧道承载的-RAT-攻击东南亚政府目标.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -235,6 +235,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Echo Hacking Wiki：Amazon Echo 固件提取与硬件分析](articles/智能家居/2017-06-01-Echo-Hacking-Wiki-Amazon-Echo-固件提取与硬件分析.md) · [原文](https://github.com/echohacking/wiki/wiki)
 - [给小米（Yeelight）人体感应夜灯刷自定义固件](articles/智能家居/2026-11-24-给小米-Yeelight-人体感应夜灯刷自定义固件.md) · [原文](https://robocoffee.de/?p=849)
 - [Hacking washing machines：洗衣机/洗碗机的私有总线与隐藏诊断口](articles/智能家居/2025-12-27-Hacking-washing-machines-洗衣机-洗碗机的私有总线与隐藏诊断口.md) · [原文](https://media.ccc.de/v/39c3-hacking-washing-machines)
+- [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) · [原文](https://xz.aliyun.com/news/93518)
 
 ## 机器人
 
@@ -595,6 +596,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-01 · 2026-W49
+
+- [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) —— 智能家居
 
 ### 2026-12-01 · 2026-W65
 

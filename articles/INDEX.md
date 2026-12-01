@@ -1,9 +1,10 @@
 # 文章快照索引
 
-共 253 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 254 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 日期 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|
+| 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](https://xz.aliyun.com/news/93518) | [md](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) | 先知社区 |
 | 2026-11-25 | 车机 | [Xiaomi 滑板车产品谱系指南：哪些型号能刷、为什么](https://robocoffee.de/?p=424) | [md](articles/车机/2026-11-25-Xiaomi-滑板车产品谱系指南-哪些型号能刷-为什么.md) | RoboCoffee |
 | 2026-11-25 | 杂项 | [只有 strip 过的二进制时：把 8735 个函数缩到 81 条线索](https://xz.aliyun.com/news/93408) | [md](articles/杂项/2026-11-25-只有-strip-过的二进制时-把-8735-个函数缩到-81-条线索.md) | 先知社区 |
 | 2026-11-25 | 杂项 | [De'Longhi Dedica 咖啡机调校指南：把家用机改成能出好浓缩](https://robocoffee.de/?p=382) | [md](articles/杂项/2026-11-25-De-Longhi-Dedica-咖啡机调校指南-把家用机改成能出好浓缩.md) | RoboCoffee |

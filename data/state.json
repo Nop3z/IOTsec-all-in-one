@@ -804,6 +804,26 @@
    "first_seen": "2026-11-26T10:00:46.168988+08:00",
    "sha256": "a807968985c3030ccd78e6bfb2385b5619e4ed2ae0f444247183dfb3384f082c",
    "file": "03-CrowdStrike-Accelerates-the-Shift-to-the-Agentic-SOC.md"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages": {
+   "first_seen": "2026-12-01T10:00:17.134144+08:00",
+   "sha256": "c64d8802eb5909ef830c68172abd573537cddf9b042622e5c4a2462e8fe82561",
+   "file": "01-CVE-2026-125958-N-able-N-central-Privilege-Escalation-via-Un.md"
+  },
+  "https://xz.aliyun.com/news/93518": {
+   "first_seen": "2026-12-01T10:00:17.134144+08:00",
+   "sha256": "95f4242b0e0f095ecb68dd96444c68f17069edd441d92c5d63172a2e660b9618",
+   "file": "02-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md"
+  },
+  "https://xz.aliyun.com/news/93517": {
+   "first_seen": "2026-12-01T10:00:17.134144+08:00",
+   "sha256": "a740cdda72cfaa5fcdff20fc8e67cfd3cf5b8ca5f17de66e4842d6b5fcdc3db9",
+   "file": "03-JeecgBoot-框架越权提权与账号接管漏洞利用链分析.md"
+  },
+  "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
+   "first_seen": "2026-12-01T10:00:17.134144+08:00",
+   "sha256": "9f482261b01a6bb88032a1019e530caa8f73c719243e86587cf6129dd41b4aeb",
+   "file": "04-The-Evolution-of-CyberAv3ngers-Water-and-Wastewater-Systems.md"
   }
  },
  "runs": [
@@ -950,6 +970,14 @@
    "shortlist": 0,
    "downloaded": 0,
    "bytes": 0
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-01T10:00:17.134144+08:00",
+   "candidates": 19,
+   "shortlist": 4,
+   "downloaded": 4,
+   "bytes": 1262791
   }
  ]
 }
