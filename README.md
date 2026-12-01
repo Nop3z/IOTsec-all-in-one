@@ -15,8 +15,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 10 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 6 |
-| [WIFI安全](#wifi安全) | 3 | [协议安全](#协议安全) | 10 | [硬件钱包](#硬件钱包) | 13 |
+| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 7 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 246 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 253 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -337,6 +337,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [RFID 射频卡安全梳理](https://stdio.io/1345)
 - [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](https://blog.lyc8503.net/post/reverse-nju-cpu-card/)
 - [反向工程密码学 RFID 标签：MIFARE Classic 的 Crypto-1 被完整攻破（USENIX Security 2008）](articles/RFID/2008-07-31-反向工程密码学-RFID-标签-MIFARE-Classic-的-Crypto-1-被完整攻破-USENIX-Secur.md) · [原文](https://www.usenix.org/legacy/event/sec08/tech/nohl.html)
+- [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) · [原文](https://media.ccc.de/v/EH2017-8502-nfcgate_-_nfc_security_analysis_with_smartphones)
 
 **论文 / 理论综述**
 
@@ -349,6 +350,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [无线网络（WI-FI）保护协议标准WPA2漏洞综合分析报告](https://www.antiy.com/response/krack.html)
 - [KRACK：WPA2 四次握手密钥重装攻击](articles/WIFI安全/2017-10-16-KRACK-WPA2-四次握手密钥重装攻击.md) · [原文](https://www.krackattacks.com/)
 - [FragAttacks：Wi-Fi 帧聚合与分片引起的 12 个新漏洞](articles/WIFI安全/2021-05-11-FragAttacks-Wi-Fi-帧聚合与分片引起的-12-个新漏洞.md) · [原文](https://www.fragattacks.com/)
+- [NexMon：逆向手机 Wi-Fi 固件，给 Nexus 5 打开监听模式（MRMCD）](articles/WIFI安全/2016-09-02-NexMon-逆向手机-Wi-Fi-固件-给-Nexus-5-打开监听模式-MRMCD.md) · [原文](https://media.ccc.de/v/MRMCD16-7748-nexmon_-_make_wi-fi_hacking_on_smartphones_great_again)
+- [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) · [原文](https://media.ccc.de/v/39c3-cracking-open-what-makes-apple-s-low-latency-wifi-so-fast)
 
 ## 协议安全
 
@@ -364,6 +367,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [一条 SIP MESSAGE 打穿 FreeSWITCH：CVE-2026-116779 远程命令执行复现](articles/协议安全/2026-11-20-一条-SIP-MESSAGE-打穿-FreeSWITCH-CVE-2026-116779-远程命令执行复现.md) · [原文](https://xz.aliyun.com/news/93416)
 - [Hacking DOCSIS：AVM 中间 CA 私钥丢失、机顶盒 telnet 与 Modem Uncapping](articles/协议安全/2017-04-15-Hacking-DOCSIS-AVM-中间-CA-私钥丢失-机顶盒-telnet-与-Modem-Uncapping.md) · [原文](https://media.ccc.de/v/EH2017-8488-hacking_docsis)
 - [Hoermann BiSecur：AES-128 双向无线门控被攻破](articles/协议安全/2017-12-28-Hoermann-BiSecur-AES-128-双向无线门控被攻破.md) · [原文](https://media.ccc.de/v/34c3-9029-uncovering_vulnerabilities_in_hoermann_bisecur)
+- [All wireless communication stacks are equally broken：LTE/Wi-Fi/蓝牙/NFC 的统一攻击视角（36C3）](articles/协议安全/2019-12-28-All-wireless-communication-stacks-are-equally-broken-LTE-Wi.md) · [原文](https://media.ccc.de/v/36c3-10531-all_wireless_communication_stacks_are_equally_broken)
+- [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) · [原文](https://media.ccc.de/v/38c3-beyond-ble-cracking-open-the-black-box-of-rf-microcontrollers)
+- [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) · [原文](https://media.ccc.de/v/35c3-9498-dissecting_broadcom_bluetooth)
+- [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) · [原文](https://media.ccc.de/v/DiVOC-7-no_poc_no_fix_a_sad_story_about_bluetooth_security)
 
 ## 硬件钱包
 
@@ -588,6 +595,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-01 · 2026-W65
+
+- [All wireless communication stacks are equally broken：LTE/Wi-Fi/蓝牙/NFC 的统一攻击视角（36C3）](articles/协议安全/2019-12-28-All-wireless-communication-stacks-are-equally-broken-LTE-Wi.md) —— 协议安全
+- [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) —— 协议安全
+- [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) —— 协议安全
+- [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) —— 协议安全
+- [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) —— RFID
+- [NexMon：逆向手机 Wi-Fi 固件，给 Nexus 5 打开监听模式（MRMCD）](articles/WIFI安全/2016-09-02-NexMon-逆向手机-Wi-Fi-固件-给-Nexus-5-打开监听模式-MRMCD.md) —— WIFI安全
+- [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) —— WIFI安全
 
 ### 2026-11-30 · 2026-W64
 
