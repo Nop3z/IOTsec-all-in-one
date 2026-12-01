@@ -37,17 +37,23 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 ## 最新归档
 
+> 按**收录时间**排序：专题补录的经典文章原文日期可能较早，但依然属于最近一次更新。
+
 <!-- LATEST:START -->
-| 日期 | 板块 | 文章 |
-|:--|:--|:--|
-| 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) |
-| 2026-11-23 | 杂项 | [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](articles/杂项/2026-11-23-VirtualBox-Process-Hardening-2026.md) |
-| 2026-11-20 | 协议安全 | [一条 SIP MESSAGE 打穿 FreeSWITCH：CVE-2026-116779 远程命令执行复现](articles/协议安全/2026-11-20-一条-SIP-MESSAGE-打穿-FreeSWITCH-CVE-2026-116779-远程命令执行复现.md) |
-| 2026-11-19 | 芯片安全 | [利用AVX-512越界写漏洞CVE-2026-114938实现Java Base64解码远程代码执行](articles/芯片安全/2026-11-19-利用AVX-512越界写漏洞CVE-2026-114938实现Java-Base64解码远程代码执行.md) |
-| 2026-11-19 | 芯片安全 | [Java4Shell：补 Java 之前，先看处理器（AVX-512 版本差异命中不同目标）](articles/芯片安全/2026-11-19-Java4Shell-补-Java-之前-先看处理器-AVX-512-版本差异命中不同目标.md) |
-| 2026-11-19 | 杂项 | [CVE-2026-53676：ThingsBoard 远程 JS 执行器沙箱逃逸漏洞分析](articles/杂项/2026-11-19-CVE-2026-53676-ThingsBoard-远程-JS-执行器沙箱逃逸漏洞分析.md) |
-| 2026-11-19 | FUZZ | [从一千多个“漏洞”到三处没修完的补丁：给 AI agent 做固件审计工具的经验](articles/FUZZ/2026-11-19-从一千多个-漏洞-到三处没修完的补丁-给-AI-agent-做固件审计工具的经验.md) |
-| 2026-11-17 | 芯片安全 | [Manipulating AI Models from the Hardware Up：从硬件层篡改 AI 计算基础设施](articles/芯片安全/2026-11-17-Manipulating-AI-Models-from-the-Hardware-Up-从硬件层篡改-AI-计算基础设施.md) |
+| 收录 | 原文 | 板块 | 文章 |
+|:--|:--|:--|:--|
+| 2026-12-01 | 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) |
+| 2026-12-01 | 2025-12-28 | WIFI安全 | [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) |
+| 2026-12-01 | 2024-12-29 | 协议安全 | [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) |
+| 2026-12-01 | 2020-04-11 | 协议安全 | [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) |
+| 2026-12-01 | 2019-12-28 | 协议安全 | [All wireless communication stacks are equally broken：LTE/Wi-Fi/蓝牙/NFC 的统一攻击视角（36C3）](articles/协议安全/2019-12-28-All-wireless-communication-stacks-are-equally-broken-LTE-Wi.md) |
+| 2026-12-01 | 2018-12-30 | 协议安全 | [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) |
+| 2026-12-01 | 2017-04-14 | RFID | [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) |
+| 2026-12-01 | 2016-09-02 | WIFI安全 | [NexMon：逆向手机 Wi-Fi 固件，给 Nexus 5 打开监听模式（MRMCD）](articles/WIFI安全/2016-09-02-NexMon-逆向手机-Wi-Fi-固件-给-Nexus-5-打开监听模式-MRMCD.md) |
+| 2026-11-30 | 2024-12-29 | 医疗设备 | [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) |
+| 2026-11-30 | 2024-12-28 | 工业控制 | [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) |
+| 2026-11-30 | 2022-07-23 | 医疗设备 | [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) |
+| 2026-11-30 | 2021-12-28 | 医疗设备 | [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。

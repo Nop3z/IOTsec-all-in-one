@@ -207,16 +207,17 @@ def rebuild_index():
             if meta.get("status") != "published":
                 continue
             rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
-            rows.append((meta.get("published", "")[:10] or meta.get("published_at", "")[:10],
+            added = (meta.get("published_at") or "")[:10] or meta.get("published", "")[:10]
+            rows.append((added, meta.get("published", "")[:10] or added,
                          meta.get("category", "杂项"), meta.get("title", fn), rel,
-                         meta.get("source", ""), meta.get("score", ""), meta.get("url", "")))
-    rows.sort(reverse=True)
+                         meta.get("source", ""), meta.get("url", "")))
+    rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
     out = ["# 文章快照索引", "",
            "共 " + str(len(rows)) + " 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。",
-           "", "| 日期 | 板块 | 标题 | 快照 | 来源 |", "|:--|:--|:--|:--|:--|"]
-    for date, cat, title, rel, source, score, url in rows:
-        out.append("| %s | %s | [%s](%s) | [md](%s) | %s |"
-                   % (date, cat, title.replace("|", "/"), url, rel, source))
+           "", "| 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |", "|:--|:--|:--|:--|:--|:--|"]
+    for added, orig, cat, title, rel, source, url in rows:
+        out.append("| %s | %s | %s | [%s](%s) | [md](%s) | %s |"
+                   % (added or "-", orig or "-", cat, title.replace("|", "/"), url, rel, source))
     write(os.path.join(ARTICLES, "INDEX.md"), "\n".join(out) + "\n")
     return len(rows)
 
@@ -276,8 +277,12 @@ def rebuild_index_block():
     return rows
 
 
-def rebuild_latest_block(limit=8):
-    """重写 README 里 <!-- LATEST:START --> … <!-- LATEST:END --> 之间的「最新归档」表格。"""
+def rebuild_latest_block(limit=12):
+    """重写 README 里 <!-- LATEST:START --> … <!-- LATEST:END --> 之间的「最新归档」表格。
+
+    按「收录时间」(published_at) 排序——专题补录的经典文章原文日期可能很早，
+    但它们确实是最近一次更新收录的，所以必须出现在最新归档里。
+    """
     rows = []
     for dirpath, dirnames, filenames in os.walk(ARTICLES):
         for fn in sorted(filenames):
@@ -288,14 +293,16 @@ def rebuild_latest_block(limit=8):
             if meta.get("status") != "published":
                 continue
             rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
-            rows.append((meta.get("published", "")[:10], meta.get("category", "杂项"),
+            added = (meta.get("published_at") or "")[:10] or meta.get("published", "")[:10]
+            rows.append((added, meta.get("published", "")[:10], meta.get("category", "杂项"),
                          meta.get("title", fn), rel))
     if not rows:
         return 0
-    rows.sort(reverse=True)
-    out = ["| 日期 | 板块 | 文章 |", "|:--|:--|:--|"]
-    for date, cat, title, rel in rows[:limit]:
-        out.append("| %s | %s | [%s](%s) |" % (date, cat, title.replace("|", "/"), rel))
+    rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
+    out = ["| 收录 | 原文 | 板块 | 文章 |", "|:--|:--|:--|:--|"]
+    for added, orig, cat, title, rel in rows[:limit]:
+        out.append("| %s | %s | %s | [%s](%s) |"
+                   % (added or "-", orig or "-", cat, title.replace("|", "/"), rel))
     text = read(README)
     start = text.find("<!-- LATEST:START -->")
     end = text.find("<!-- LATEST:END -->")
