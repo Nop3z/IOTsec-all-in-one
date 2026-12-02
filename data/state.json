@@ -824,6 +824,11 @@
    "first_seen": "2026-12-01T10:00:17.134144+08:00",
    "sha256": "9f482261b01a6bb88032a1019e530caa8f73c719243e86587cf6129dd41b4aeb",
    "file": "04-The-Evolution-of-CyberAv3ngers-Water-and-Wastewater-Systems.md"
+  },
+  "https://www.ioactive.com/firmware-security-testing-methodology/": {
+   "first_seen": "2026-12-02T10:00:47.069981+08:00",
+   "sha256": "927cd6ed8ef5968f000d03b4e7cf7cc44b29486188d6fdfffabac05f3cbcc8ba",
+   "file": "01-Firmware-Security-Testing-Methodologies-Compared.md"
   }
  },
  "runs": [
@@ -978,6 +983,14 @@
    "shortlist": 4,
    "downloaded": 4,
    "bytes": 1262791
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-02T10:00:47.069981+08:00",
+   "candidates": 35,
+   "shortlist": 2,
+   "downloaded": 1,
+   "bytes": 185744
   }
  ]
 }
