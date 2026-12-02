@@ -11,10 +11,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 7 | [无人机](#无人机) | 20 |
+| [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 20 |
 | [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 11 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [智能家居](#智能家居) | 12 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 7 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 254 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 261 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-02 | 2026-07-17 | 智能家居 | [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) |
+| 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) |
+| 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) |
+| 2026-12-02 | 2024-12-27 | 摄像头 | [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) |
+| 2026-12-02 | 2019-05-31 | 摄像头 | [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) |
+| 2026-12-02 | 2016-10-01 | 摄像头 | [Mirai 源码：奠定 IoT 僵尸网络的经典样本](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) |
+| 2026-12-02 | 2005-12-27 | 摄像头 | [Hacking CCTV：从无线频率到摄像头弱点（22C3 经典）](articles/摄像头/2005-12-27-Hacking-CCTV-从无线频率到摄像头弱点-22C3-经典.md) |
 | 2026-12-01 | 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) |
 | 2026-12-01 | 2025-12-28 | WIFI安全 | [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) |
 | 2026-12-01 | 2024-12-29 | 协议安全 | [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) |
 | 2026-12-01 | 2020-04-11 | 协议安全 | [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) |
 | 2026-12-01 | 2019-12-28 | 协议安全 | [All wireless communication stacks are equally broken：LTE/Wi-Fi/蓝牙/NFC 的统一攻击视角（36C3）](articles/协议安全/2019-12-28-All-wireless-communication-stacks-are-equally-broken-LTE-Wi.md) |
-| 2026-12-01 | 2018-12-30 | 协议安全 | [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) |
-| 2026-12-01 | 2017-04-14 | RFID | [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) |
-| 2026-12-01 | 2016-09-02 | WIFI安全 | [NexMon：逆向手机 Wi-Fi 固件，给 Nexus 5 打开监听模式（MRMCD）](articles/WIFI安全/2016-09-02-NexMon-逆向手机-Wi-Fi-固件-给-Nexus-5-打开监听模式-MRMCD.md) |
-| 2026-11-30 | 2024-12-29 | 医疗设备 | [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) |
-| 2026-11-30 | 2024-12-28 | 工业控制 | [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) |
-| 2026-11-30 | 2022-07-23 | 医疗设备 | [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) |
-| 2026-11-30 | 2021-12-28 | 医疗设备 | [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -78,6 +78,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Exploiting a Chinese camera for fun（CVE-2024-48214）](https://medium.com/%40shenhavmor/exploiting-a-chinese-camera-for-fun-cve-2024-48214-2d56848870c2)
 - [TPLink-Tapo C310](https://sizeof.cat/post/tp-link-tapo-c310-camera/)
 - [Hikvision 摄像头后门固件分析（2017）](articles/摄像头/2017-01-01-Hikvision-摄像头后门固件分析-2017.md) · [原文](https://ipvm.com/reports/hikvision-backdoor)
+- [Hacking CCTV：从无线频率到摄像头弱点（22C3 经典）](articles/摄像头/2005-12-27-Hacking-CCTV-从无线频率到摄像头弱点-22C3-经典.md) · [原文](https://media.ccc.de/v/22C3-605-de-hacking_cctv)
+- [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) · [原文](https://media.ccc.de/v/gpn19-54-hacking-cctvs-public-space)
+- [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) · [原文](https://media.ccc.de/v/38c3-libobscura-cameras-are-difficult)
+- [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) · [原文](https://media.ccc.de/v/eh23-how-i-reverse-engineered-my-tablets-camera-driver)
+- [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) · [原文](https://media.ccc.de/v/gpn23-315--you-press-the-button-we-do-the-rest-exploring-the-material-basis-of-digital-photography-by-reverse-engineering-the-image-sensor-of-the-canon-eos-5d-mark-ii-camera)
+- [Mirai 源码：奠定 IoT 僵尸网络的经典样本](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) · [原文](https://github.com/jgamblin/Mirai-Source-Code)
 
 ## 无人机
 
@@ -242,6 +248,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [给小米（Yeelight）人体感应夜灯刷自定义固件](articles/智能家居/2026-11-24-给小米-Yeelight-人体感应夜灯刷自定义固件.md) · [原文](https://robocoffee.de/?p=849)
 - [Hacking washing machines：洗衣机/洗碗机的私有总线与隐藏诊断口](articles/智能家居/2025-12-27-Hacking-washing-machines-洗衣机-洗碗机的私有总线与隐藏诊断口.md) · [原文](https://media.ccc.de/v/39c3-hacking-washing-machines)
 - [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) · [原文](https://xz.aliyun.com/news/93518)
+- [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-220-1-internet-of-baby-the-privacy-implications-of-a-smart-nursery)
 
 ## 机器人
 
@@ -602,6 +609,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-02 · 2026-W66
+
+- [Hacking CCTV：从无线频率到摄像头弱点（22C3 经典）](articles/摄像头/2005-12-27-Hacking-CCTV-从无线频率到摄像头弱点-22C3-经典.md) —— 摄像头
+- [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) —— 摄像头
+- [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) —— 摄像头
+- [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) —— 摄像头
+- [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) —— 摄像头
+- [Mirai 源码：奠定 IoT 僵尸网络的经典样本](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) —— 摄像头
+- [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) —— 智能家居
 
 ### 2026-12-01 · 2026-W49
 

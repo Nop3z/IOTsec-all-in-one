@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 254 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 261 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-02 | 2026-07-17 | 智能家居 | [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](https://media.ccc.de/v/emf2026-220-1-internet-of-baby-the-privacy-implications-of-a-smart-nursery) | [md](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) | EMF 2026 |
+| 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](https://media.ccc.de/v/eh23-how-i-reverse-engineered-my-tablets-camera-driver) | [md](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) | Easterhegg 2023 |
+| 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](https://media.ccc.de/v/gpn23-315--you-press-the-button-we-do-the-rest-exploring-the-material-basis-of-digital-photography-by-reverse-engineering-the-image-sensor-of-the-canon-eos-5d-mark-ii-camera) | [md](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) | GPN 2023 |
+| 2026-12-02 | 2024-12-27 | 摄像头 | [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](https://media.ccc.de/v/38c3-libobscura-cameras-are-difficult) | [md](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) | 38C3 |
+| 2026-12-02 | 2019-05-31 | 摄像头 | [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](https://media.ccc.de/v/gpn19-54-hacking-cctvs-public-space) | [md](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) | GPN 2019 |
+| 2026-12-02 | 2016-10-01 | 摄像头 | [Mirai 源码：奠定 IoT 僵尸网络的经典样本](https://github.com/jgamblin/Mirai-Source-Code) | [md](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) | Mirai (2016 泄露源码) |
+| 2026-12-02 | 2005-12-27 | 摄像头 | [Hacking CCTV：从无线频率到摄像头弱点（22C3 经典）](https://media.ccc.de/v/22C3-605-de-hacking_cctv) | [md](articles/摄像头/2005-12-27-Hacking-CCTV-从无线频率到摄像头弱点-22C3-经典.md) | 22C3 |
 | 2026-12-01 | 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](https://xz.aliyun.com/news/93518) | [md](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) | 先知社区 |
 | 2026-12-01 | 2025-12-28 | WIFI安全 | [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](https://media.ccc.de/v/39c3-cracking-open-what-makes-apple-s-low-latency-wifi-so-fast) | [md](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) | 39C3 |
 | 2026-12-01 | 2024-12-29 | 协议安全 | [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](https://media.ccc.de/v/38c3-beyond-ble-cracking-open-the-black-box-of-rf-microcontrollers) | [md](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) | 38C3 |
