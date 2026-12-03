@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 261 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 268 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](https://github.com/onekey-sec/unblob) | [md](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) | ONEKEY |
+| 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](https://github.com/e-m-b-a/emba) | [md](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) | EMBA |
+| 2026-12-03 | 2020-08-12 | 虚拟机镜像 | [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](https://github.com/pr0v3rbs/FirmAE) | [md](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) | FirmAE / USENIX Security 2020 |
+| 2026-12-03 | 2019-08-01 | 虚拟机镜像 | [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](https://github.com/halucinator/halucinator) | [md](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) | Halucinator (Vanderbilt) |
+| 2026-12-03 | 2018-10-01 | 虚拟机镜像 | [OWASP IoTGoat：故意留洞的 IoT 固件靶场](https://github.com/OWASP/IoTGoat) | [md](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) | OWASP |
+| 2026-12-03 | 2017-06-01 | 虚拟机镜像 | [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](https://github.com/attify/firmware-analysis-toolkit) | [md](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) | Attify |
+| 2026-12-03 | 2016-08-01 | 虚拟机镜像 | [Firmadyne：全系统固件仿真的奠基性框架](https://github.com/firmadyne/firmadyne) | [md](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) | Firmadyne |
 | 2026-12-02 | 2026-07-17 | 智能家居 | [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](https://media.ccc.de/v/emf2026-220-1-internet-of-baby-the-privacy-implications-of-a-smart-nursery) | [md](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) | EMF 2026 |
 | 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](https://media.ccc.de/v/eh23-how-i-reverse-engineered-my-tablets-camera-driver) | [md](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) | Easterhegg 2023 |
 | 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](https://media.ccc.de/v/gpn23-315--you-press-the-button-we-do-the-rest-exploring-the-material-basis-of-digital-photography-by-reverse-engineering-the-image-sensor-of-the-canon-eos-5d-mark-ii-camera) | [md](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) | GPN 2023 |

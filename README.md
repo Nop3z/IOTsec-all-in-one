@@ -23,15 +23,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 24 | [固件解密](#固件解密) | 19 |
+| [安全启动](#安全启动) | 24 | [固件解密](#固件解密) | 21 |
 | [故障注入](#故障注入) | 38 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 0 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 261 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 29 |
+| [文章快照](articles/INDEX.md) | 268 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) |
+| 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) |
+| 2026-12-03 | 2020-08-12 | 虚拟机镜像 | [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) |
+| 2026-12-03 | 2019-08-01 | 虚拟机镜像 | [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) |
+| 2026-12-03 | 2018-10-01 | 虚拟机镜像 | [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) |
+| 2026-12-03 | 2017-06-01 | 虚拟机镜像 | [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) |
+| 2026-12-03 | 2016-08-01 | 虚拟机镜像 | [Firmadyne：全系统固件仿真的奠基性框架](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) |
 | 2026-12-02 | 2026-07-17 | 智能家居 | [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) |
 | 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) |
 | 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) |
 | 2026-12-02 | 2024-12-27 | 摄像头 | [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) |
 | 2026-12-02 | 2019-05-31 | 摄像头 | [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) |
-| 2026-12-02 | 2016-10-01 | 摄像头 | [Mirai 源码：奠定 IoT 僵尸网络的经典样本](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) |
-| 2026-12-02 | 2005-12-27 | 摄像头 | [Hacking CCTV：从无线频率到摄像头弱点（22C3 经典）](articles/摄像头/2005-12-27-Hacking-CCTV-从无线频率到摄像头弱点-22C3-经典.md) |
-| 2026-12-01 | 2026-11-28 | 智能家居 | [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) |
-| 2026-12-01 | 2025-12-28 | WIFI安全 | [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) |
-| 2026-12-01 | 2024-12-29 | 协议安全 | [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) |
-| 2026-12-01 | 2020-04-11 | 协议安全 | [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) |
-| 2026-12-01 | 2019-12-28 | 协议安全 | [All wireless communication stacks are equally broken：LTE/Wi-Fi/蓝牙/NFC 的统一攻击视角（36C3）](articles/协议安全/2019-12-28-All-wireless-communication-stacks-are-equally-broken-LTE-Wi.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -475,6 +475,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [FACT：固件分析与比较工具（Firmware Analysis and Comparison Tool）](articles/固件解密/2024-01-01-FACT-固件分析与比较工具-Firmware-Analysis-and-Comparison-Tool.md) · [原文](https://github.com/fkie-cad/FACT_core)
 - [Firmware Fat Camp：给固件“减肥”，删掉多余组件缩小攻击面](articles/固件解密/2013-12-27-Firmware-Fat-Camp-给固件-减肥-删掉多余组件缩小攻击面.md) · [原文](https://media.ccc.de/v/30C3_-_5356_-_en_-_saal_6_-_201312272300_-_firmware_fat_camp_-_angcui)
 - [(In)Security of Embedded Devices' Firmware：大规模固件安全分析](articles/固件解密/2015-12-29-In-Security-of-Embedded-Devices-Firmware-大规模固件安全分析.md) · [原文](https://media.ccc.de/v/32c3-7252-in_security_of_embedded_devices_firmware_-_fast_and_furious_at_large_scale)
+- [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) · [原文](https://github.com/e-m-b-a/emba)
+- [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) · [原文](https://github.com/onekey-sec/unblob)
 
 **论文 / 理论综述**
 
@@ -566,7 +568,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > 可直接复现的固件/仿真镜像
 
-暂无，欢迎通过 PR 补充。
+- [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) · [原文](https://github.com/pr0v3rbs/FirmAE)
+- [Firmadyne：全系统固件仿真的奠基性框架](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) · [原文](https://github.com/firmadyne/firmadyne)
+- [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) · [原文](https://github.com/attify/firmware-analysis-toolkit)
+- [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) · [原文](https://github.com/OWASP/IoTGoat)
+- [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) · [原文](https://github.com/halucinator/halucinator)
 
 ## 杂项
 
@@ -609,6 +615,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-03 · 2026-W67
+
+- [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) —— 虚拟机镜像
+- [Firmadyne：全系统固件仿真的奠基性框架](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) —— 虚拟机镜像
+- [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) —— 虚拟机镜像
+- [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) —— 虚拟机镜像
+- [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) —— 虚拟机镜像
+- [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) —— 固件解密
+- [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) —— 固件解密
 
 ### 2026-12-02 · 2026-W66
 
