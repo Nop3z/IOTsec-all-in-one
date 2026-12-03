@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 29 |
-| [文章快照](articles/INDEX.md) | 268 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 30 |
+| [文章快照](articles/INDEX.md) | 269 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-03 | 2026-11-30 | 杂项 | [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) |
 | 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) |
 | 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) |
 | 2026-12-03 | 2020-08-12 | 虚拟机镜像 | [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) |
@@ -53,7 +54,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) |
 | 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) |
 | 2026-12-02 | 2024-12-27 | 摄像头 | [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) |
-| 2026-12-02 | 2019-05-31 | 摄像头 | [Hacking CCTVS + public space：把监控摄像头变成表达渠道（gpn19）](articles/摄像头/2019-05-31-Hacking-CCTVS-public-space-把监控摄像头变成表达渠道-gpn19.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -604,6 +604,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Set-top box hacking：解锁法国 ISP 的 Freebox（路由器 + PVR）](articles/杂项/2025-12-29-Set-top-box-hacking-解锁法国-ISP-的-Freebox-路由器-PVR.md) · [原文](https://media.ccc.de/v/39c3-set-top-box-hacking-freeing-the-freebox)
 - [BE Modded：破解 Vital Bracelet 可穿戴玩具生态（NFC、OTP ROM 与自定义固件）](articles/杂项/2025-12-29-BE-Modded-破解-Vital-Bracelet-可穿戴玩具生态-NFC-OTP-ROM-与自定义固件.md) · [原文](https://media.ccc.de/v/39c3-be-modded-exploring-and-hacking-the-vital-bracelet-ecosystem)
 - [Beyond your cable modem：运营商 CPE 背后的数万终端与号码暴露面](articles/杂项/2015-12-27-Beyond-your-cable-modem-运营商-CPE-背后的数万终端与号码暴露面.md) · [原文](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem)
+- [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) · [原文](https://xz.aliyun.com/news/93541)
 
 **论文 / 理论综述**
 
@@ -615,6 +616,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-03 · 2026-W49
+
+- [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) —— 杂项
 
 ### 2026-12-03 · 2026-W67
 

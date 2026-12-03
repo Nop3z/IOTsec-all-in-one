@@ -829,6 +829,16 @@
    "first_seen": "2026-12-02T10:00:47.069981+08:00",
    "sha256": "927cd6ed8ef5968f000d03b4e7cf7cc44b29486188d6fdfffabac05f3cbcc8ba",
    "file": "01-Firmware-Security-Testing-Methodologies-Compared.md"
+  },
+  "https://xz.aliyun.com/news/93541": {
+   "first_seen": "2026-12-03T10:00:52.308241+08:00",
+   "sha256": "dedf31c857c149890eac2a49f8271475dad12c7b785feaa31571a4ea35cf9995",
+   "file": "02-CVE-2026-99362-nfsd-预认证堆越界写复现.md"
+  },
+  "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
+   "first_seen": "2026-12-03T10:00:52.308241+08:00",
+   "sha256": "a213b1d20825f49e8e77198e630e16610b1999a22bd50ebf870aade603113dba",
+   "file": "03-Neural-Override-The-Evolution-of-a-Python-RAT-That-Uses-AI-t.md"
   }
  },
  "runs": [
@@ -991,6 +1001,14 @@
    "shortlist": 2,
    "downloaded": 1,
    "bytes": 185744
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-03T10:00:52.308241+08:00",
+   "candidates": 53,
+   "shortlist": 4,
+   "downloaded": 2,
+   "bytes": 468052
   }
  ]
 }
