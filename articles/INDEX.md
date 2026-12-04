@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 269 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 276 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-04 | 2024-09-01 | RFID | [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](https://eprint.iacr.org/2024/1275) | [md](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) | IACR ePrint 2024/1275 |
+| 2026-12-04 | 2020-06-01 | RFID | [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](https://github.com/RfidResearchGroup/ChameleonMini) | [md](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) | RFID Research Group |
+| 2026-12-04 | 2019-01-01 | RFID | [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](https://github.com/RfidResearchGroup/proxmark3) | [md](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) | RFID Research Group |
+| 2026-12-04 | 2013-12-29 | RFID | [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](https://media.ccc.de/v/30C3_-_5479_-_en_-_saal_6_-_201312291215_-_building_a_safe_nfc_ticketing_system_-_bughardy_-_eagle1753) | [md](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) | 30C3 |
+| 2026-12-04 | 2010-06-01 | 车机 | [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](https://eprint.iacr.org/2010/332) | [md](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) | IACR ePrint 2010/332 |
+| 2026-12-04 | 2008-12-29 | RFID | [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](https://media.ccc.de/v/25c3-2639-en-attacking_nfc_mobile_phones) | [md](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) | 25C3 |
+| 2026-12-04 | 2007-08-10 | RFID | [Practical RFID Attacks：用 OpenPCD/OpenPICC 读写、模拟与嗅探 13.56MHz 卡片（camp 2007）](https://media.ccc.de/v/cccamp07-en-1957-Practical_RFID_Attacks) | [md](articles/RFID/2007-08-10-Practical-RFID-Attacks-用-OpenPCD-OpenPICC-读写-模拟与嗅探-13-56MHz.md) | Chaos Camp 2007 |
 | 2026-12-03 | 2026-11-30 | 杂项 | [CVE-2026-99362：nfsd 预认证堆越界写复现](https://xz.aliyun.com/news/93541) | [md](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) | 先知社区 |
 | 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](https://github.com/onekey-sec/unblob) | [md](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) | ONEKEY |
 | 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](https://github.com/e-m-b-a/emba) | [md](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) | EMBA |

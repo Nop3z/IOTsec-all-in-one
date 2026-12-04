@@ -12,10 +12,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 20 |
-| [车机](#车机) | 15 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
+| [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 12 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 7 |
+| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 13 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 30 |
-| [文章快照](articles/INDEX.md) | 269 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 276 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-04 | 2024-09-01 | RFID | [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) |
+| 2026-12-04 | 2020-06-01 | RFID | [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) |
+| 2026-12-04 | 2019-01-01 | RFID | [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) |
+| 2026-12-04 | 2013-12-29 | RFID | [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) |
+| 2026-12-04 | 2010-06-01 | 车机 | [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) |
+| 2026-12-04 | 2008-12-29 | RFID | [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) |
+| 2026-12-04 | 2007-08-10 | RFID | [Practical RFID Attacks：用 OpenPCD/OpenPICC 读写、模拟与嗅探 13.56MHz 卡片（camp 2007）](articles/RFID/2007-08-10-Practical-RFID-Attacks-用-OpenPCD-OpenPICC-读写-模拟与嗅探-13-56MHz.md) |
 | 2026-12-03 | 2026-11-30 | 杂项 | [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) |
 | 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) |
 | 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) |
 | 2026-12-03 | 2020-08-12 | 虚拟机镜像 | [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) |
 | 2026-12-03 | 2019-08-01 | 虚拟机镜像 | [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) |
-| 2026-12-03 | 2018-10-01 | 虚拟机镜像 | [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) |
-| 2026-12-03 | 2017-06-01 | 虚拟机镜像 | [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) |
-| 2026-12-03 | 2016-08-01 | 虚拟机镜像 | [Firmadyne：全系统固件仿真的奠基性框架](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) |
-| 2026-12-02 | 2026-07-17 | 智能家居 | [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) |
-| 2026-12-02 | 2026-04-03 | 摄像头 | [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) |
-| 2026-12-02 | 2025-06-21 | 摄像头 | [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) |
-| 2026-12-02 | 2024-12-27 | 摄像头 | [libobscura: Cameras are difficult：自己写一套摄像头软件栈（38C3）](articles/摄像头/2024-12-27-libobscura-Cameras-are-difficult-自己写一套摄像头软件栈-38C3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -130,6 +130,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Brightway 安全再评估：Xiaomi 4 Pro（第二代）把刷机口彻底焊死](articles/车机/2023-06-01-Brightway-安全再评估-Xiaomi-4-Pro-第二代-把刷机口彻底焊死.md) · [原文](https://robocoffee.de/?p=897)
 - [Xiaomi 滑板车产品谱系指南：哪些型号能刷、为什么](articles/车机/2026-11-25-Xiaomi-滑板车产品谱系指南-哪些型号能刷-为什么.md) · [原文](https://robocoffee.de/?p=424)
 - [Pwn My Ride：用一个 AirPlay SDK 漏洞越狱 CarPlay 车机](articles/车机/2025-11-26-Pwn-My-Ride-用一个-AirPlay-SDK-漏洞越狱-CarPlay-车机.md) · [原文](https://media.ccc.de/v/god2025-56485-pwn-my-ride-jailbreaking-c)
+- [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) · [原文](https://eprint.iacr.org/2010/332)
 
 **论文 / 理论综述**
 
@@ -352,6 +353,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](https://blog.lyc8503.net/post/reverse-nju-cpu-card/)
 - [反向工程密码学 RFID 标签：MIFARE Classic 的 Crypto-1 被完整攻破（USENIX Security 2008）](articles/RFID/2008-07-31-反向工程密码学-RFID-标签-MIFARE-Classic-的-Crypto-1-被完整攻破-USENIX-Secur.md) · [原文](https://www.usenix.org/legacy/event/sec08/tech/nohl.html)
 - [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) · [原文](https://media.ccc.de/v/EH2017-8502-nfcgate_-_nfc_security_analysis_with_smartphones)
+- [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) · [原文](https://github.com/RfidResearchGroup/proxmark3)
+- [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) · [原文](https://github.com/RfidResearchGroup/ChameleonMini)
+- [Practical RFID Attacks：用 OpenPCD/OpenPICC 读写、模拟与嗅探 13.56MHz 卡片（camp 2007）](articles/RFID/2007-08-10-Practical-RFID-Attacks-用-OpenPCD-OpenPICC-读写-模拟与嗅探-13-56MHz.md) · [原文](https://media.ccc.de/v/cccamp07-en-1957-Practical_RFID_Attacks)
+- [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5479_-_en_-_saal_6_-_201312291215_-_building_a_safe_nfc_ticketing_system_-_bughardy_-_eagle1753)
+- [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) · [原文](https://media.ccc.de/v/25c3-2639-en-attacking_nfc_mobile_phones)
+- [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) · [原文](https://eprint.iacr.org/2024/1275)
 
 **论文 / 理论综述**
 
@@ -616,6 +623,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-04 · 2026-W68
+
+- [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) —— RFID
+- [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) —— RFID
+- [Practical RFID Attacks：用 OpenPCD/OpenPICC 读写、模拟与嗅探 13.56MHz 卡片（camp 2007）](articles/RFID/2007-08-10-Practical-RFID-Attacks-用-OpenPCD-OpenPICC-读写-模拟与嗅探-13-56MHz.md) —— RFID
+- [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) —— RFID
+- [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) —— RFID
+- [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) —— 车机
+- [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) —— RFID
 
 ### 2026-12-03 · 2026-W49
 
