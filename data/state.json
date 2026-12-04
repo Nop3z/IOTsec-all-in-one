@@ -839,6 +839,11 @@
    "first_seen": "2026-12-03T10:00:52.308241+08:00",
    "sha256": "a213b1d20825f49e8e77198e630e16610b1999a22bd50ebf870aade603113dba",
    "file": "03-Neural-Override-The-Evolution-of-a-Python-RAT-That-Uses-AI-t.md"
+  },
+  "https://www.ioactive.com/ocp-safe-scope-1-review-uefi-signing/": {
+   "first_seen": "2026-12-04T10:00:25.487958+08:00",
+   "sha256": "bdc6d49d8496ec27388f19e8ec56b608e57bffb303943d50fcc3f505fd205588",
+   "file": "01-Your-OCP-S-A-F-E-report-is-public-Make-sure-it-s-worth-readi.md"
   }
  },
  "runs": [
@@ -1009,6 +1014,14 @@
    "shortlist": 4,
    "downloaded": 2,
    "bytes": 468052
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-04T10:00:25.487958+08:00",
+   "candidates": 46,
+   "shortlist": 3,
+   "downloaded": 1,
+   "bytes": 162435
   }
  ]
 }
