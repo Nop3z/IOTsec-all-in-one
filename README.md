@@ -15,7 +15,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 12 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 5 | [芯片安全](#芯片安全) | 42 | [RFID](#rfid) | 13 |
+| [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -23,15 +23,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 24 | [固件解密](#固件解密) | 21 |
-| [故障注入](#故障注入) | 38 | [绕过ASLR](#绕过aslr) | 5 |
+| [安全启动](#安全启动) | 25 | [固件解密](#固件解密) | 21 |
+| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 30 |
-| [文章快照](articles/INDEX.md) | 276 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
+| [文章快照](articles/INDEX.md) | 283 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-05 | 2025-12-27 | 故障注入 | [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) |
+| 2026-12-05 | 2025-12-27 | 杂项 | [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) |
+| 2026-12-05 | 2025-12-27 | 芯片安全 | [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) |
+| 2026-12-05 | 2019-12-29 | 芯片安全 | [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) |
+| 2026-12-05 | 2017-12-27 | 安全启动 | [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) |
+| 2026-12-05 | 2017-12-27 | 芯片安全 | [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) |
+| 2026-12-05 | 2015-12-27 | 工业控制 | [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) |
 | 2026-12-04 | 2024-09-01 | RFID | [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) |
 | 2026-12-04 | 2020-06-01 | RFID | [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) |
 | 2026-12-04 | 2019-01-01 | RFID | [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) |
 | 2026-12-04 | 2013-12-29 | RFID | [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) |
 | 2026-12-04 | 2010-06-01 | 车机 | [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) |
-| 2026-12-04 | 2008-12-29 | RFID | [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) |
-| 2026-12-04 | 2007-08-10 | RFID | [Practical RFID Attacks：用 OpenPCD/OpenPICC 读写、模拟与嗅探 13.56MHz 卡片（camp 2007）](articles/RFID/2007-08-10-Practical-RFID-Attacks-用-OpenPCD-OpenPICC-读写-模拟与嗅探-13-56MHz.md) |
-| 2026-12-03 | 2026-11-30 | 杂项 | [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) |
-| 2026-12-03 | 2022-06-01 | 固件解密 | [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) |
-| 2026-12-03 | 2021-06-01 | 固件解密 | [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) |
-| 2026-12-03 | 2020-08-12 | 虚拟机镜像 | [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) |
-| 2026-12-03 | 2019-08-01 | 虚拟机镜像 | [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -292,6 +292,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [SCADA - Gateway to (s)hell：现场总线网关的固件与加密（34C3）](articles/工业控制/2017-12-30-SCADA-Gateway-to-s-hell-现场总线网关的固件与加密-34C3.md) · [原文](https://media.ccc.de/v/34c3-8956-scada_-_gateway_to_s_hell)
 - [发电厂汽轮机控制系统的不安全本质（36C3）](articles/工业控制/2019-12-28-发电厂汽轮机控制系统的不安全本质-36C3.md) · [原文](https://media.ccc.de/v/36c3-10689-on_the_insecure_nature_of_turbine_control_systems_in_power_generation)
 - [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) · [原文](https://media.ccc.de/v/38c3-blinkencity-radio-controlling-street-lamps-and-power-plants)
+- [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) · [原文](https://media.ccc.de/v/32c3-7490-the_great_train_cyber_robbery)
 
 ## 芯片安全
 
@@ -316,6 +317,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Microarchitectural Attacks on Trusted Execution Environments（34C3）](articles/芯片安全/2017-12-27-Microarchitectural-Attacks-on-Trusted-Execution-Environments.md) · [原文](https://media.ccc.de/v/34c3-8950-microarchitectural_attacks_on_trusted_execution_environments)
 - [Ramming Enclave Gates：TEE 屏蔽运行时的系统性漏洞评估（rC3）](articles/芯片安全/2020-12-29-Ramming-Enclave-Gates-TEE-屏蔽运行时的系统性漏洞评估-rC3.md) · [原文](https://media.ccc.de/v/rc3-11366-ramming_enclave_gates_a_systematic_vulnerability_assessment_of_tee_shielding_runtimes)
 - [Plundervolt：不用 Rowhammer，用软件改电压翻比特（CVE-2019-11157）](articles/芯片安全/2019-12-27-Plundervolt-不用-Rowhammer-用软件改电压翻比特-CVE-2019-11157.md) · [原文](https://media.ccc.de/v/36c3-10883-plundervolt_flipping_bits_from_software_without_rowhammer)
+- [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) · [原文](https://media.ccc.de/v/39c3-from-silicon-to-darude-sand-storm-breaking-famous-synthesizer-dsps)
+- [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) · [原文](https://media.ccc.de/v/34c3-8784-emmc_hacking_or_how_i_fixed_long-dead_galaxy_s3_phones)
+- [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) · [原文](https://media.ccc.de/v/36c3-10564-hacking_with_a_tpm)
 
 **论文 / 理论综述**
 
@@ -455,6 +459,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [RP2350 光子发射引导激光 FI：恢复被永久关闭的 Secure Debug](articles/安全启动/2026-11-13-RP2350-光子发射引导激光-FI-恢复被永久关闭的-Secure-Debug.md) · [原文](https://donjon.ledger.com/blog/rp2350-secure-debug-laser-fault-injection/)
 - [Thunderstrike：MacBook EFI 固件 bootkit 与 Thunderbolt 攻击面](articles/安全启动/2014-12-29-Thunderstrike-MacBook-EFI-固件-bootkit-与-Thunderbolt-攻击面.md) · [原文](https://trmm.net/Thunderstrike/)
 - [Of Boot Vectors and Double Glitches：RP2350 安全启动挑战的五个攻击](articles/安全启动/2025-12-27-Of-Boot-Vectors-and-Double-Glitches-RP2350-安全启动挑战的五个攻击.md) · [原文](https://media.ccc.de/v/39c3-of-boot-vectors-and-double-glitches-bypassing-rp2350-s-secure-boot)
+- [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) · [原文](https://media.ccc.de/v/34c3-9205-bootstomp_on_the_security_of_bootloaders_in_mobile_devices)
 
 **论文 / 理论综述**
 
@@ -519,6 +524,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [SPHINCS+ 故障攻击与对策（TCHES 2023 官方 artifact）](articles/故障注入/2023-06-01-SPHINCS-故障攻击与对策-TCHES-2023-官方-artifact.md) · [原文](https://github.com/AymericGenet/SPHINCSplus-FA)
 - [RHme2 / RHme3 故障注入挑战解题合集（Riscure CTF）](articles/故障注入/2018-01-01-RHme2-RHme3-故障注入挑战解题合集-Riscure-CTF.md) · [原文](https://github.com/Riscure/Rhme-2016)
 - [把故障注入仿真塞进开发流（Ledger Donjon：rust_fi + Rainbow + CI）](articles/故障注入/2026-11-14-把故障注入仿真塞进开发流-Ledger-Donjon-rust_fi-Rainbow-CI.md) · [原文](https://github.com/Ledger-Donjon/fault_injection_checks_demo)
+- [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) · [原文](https://media.ccc.de/v/39c3-laser-beams-light-streams-letting-hackers-go-pew-pew-building-affordable-light-based-hardware-security-tooling)
 
 **论文 / 理论综述**
 
@@ -612,6 +618,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [BE Modded：破解 Vital Bracelet 可穿戴玩具生态（NFC、OTP ROM 与自定义固件）](articles/杂项/2025-12-29-BE-Modded-破解-Vital-Bracelet-可穿戴玩具生态-NFC-OTP-ROM-与自定义固件.md) · [原文](https://media.ccc.de/v/39c3-be-modded-exploring-and-hacking-the-vital-bracelet-ecosystem)
 - [Beyond your cable modem：运营商 CPE 背后的数万终端与号码暴露面](articles/杂项/2015-12-27-Beyond-your-cable-modem-运营商-CPE-背后的数万终端与号码暴露面.md) · [原文](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem)
 - [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) · [原文](https://xz.aliyun.com/news/93541)
+- [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) · [原文](https://media.ccc.de/v/39c3-bitunlocker-leveraging-windows-recovery-to-extract-bitlocker-secrets)
 
 **论文 / 理论综述**
 
@@ -623,6 +630,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-05 · 2026-W69
+
+- [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) —— 故障注入
+- [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) —— 芯片安全
+- [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) —— 安全启动
+- [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) —— 芯片安全
+- [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) —— 芯片安全
+- [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) —— 工业控制
+- [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) —— 杂项
 
 ### 2026-12-04 · 2026-W68
 

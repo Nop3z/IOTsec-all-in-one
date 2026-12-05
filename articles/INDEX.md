@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 276 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 283 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-05 | 2025-12-27 | 故障注入 | [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](https://media.ccc.de/v/39c3-laser-beams-light-streams-letting-hackers-go-pew-pew-building-affordable-light-based-hardware-security-tooling) | [md](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) | 39C3 |
+| 2026-12-05 | 2025-12-27 | 杂项 | [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](https://media.ccc.de/v/39c3-bitunlocker-leveraging-windows-recovery-to-extract-bitlocker-secrets) | [md](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) | 39C3 |
+| 2026-12-05 | 2025-12-27 | 芯片安全 | [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](https://media.ccc.de/v/39c3-from-silicon-to-darude-sand-storm-breaking-famous-synthesizer-dsps) | [md](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) | 39C3 |
+| 2026-12-05 | 2019-12-29 | 芯片安全 | [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](https://media.ccc.de/v/36c3-10564-hacking_with_a_tpm) | [md](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) | 36C3 |
+| 2026-12-05 | 2017-12-27 | 安全启动 | [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](https://media.ccc.de/v/34c3-9205-bootstomp_on_the_security_of_bootloaders_in_mobile_devices) | [md](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) | 34C3 |
+| 2026-12-05 | 2017-12-27 | 芯片安全 | [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](https://media.ccc.de/v/34c3-8784-emmc_hacking_or_how_i_fixed_long-dead_galaxy_s3_phones) | [md](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) | 34C3 |
+| 2026-12-05 | 2015-12-27 | 工业控制 | [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](https://media.ccc.de/v/32c3-7490-the_great_train_cyber_robbery) | [md](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) | 32C3 |
 | 2026-12-04 | 2024-09-01 | RFID | [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](https://eprint.iacr.org/2024/1275) | [md](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) | IACR ePrint 2024/1275 |
 | 2026-12-04 | 2020-06-01 | RFID | [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](https://github.com/RfidResearchGroup/ChameleonMini) | [md](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) | RFID Research Group |
 | 2026-12-04 | 2019-01-01 | RFID | [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](https://github.com/RfidResearchGroup/proxmark3) | [md](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) | RFID Research Group |
