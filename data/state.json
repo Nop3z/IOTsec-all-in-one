@@ -844,6 +844,16 @@
    "first_seen": "2026-12-04T10:00:25.487958+08:00",
    "sha256": "bdc6d49d8496ec27388f19e8ec56b608e57bffb303943d50fcc3f505fd205588",
    "file": "01-Your-OCP-S-A-F-E-report-is-public-Make-sure-it-s-worth-readi.md"
+  },
+  "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/": {
+   "first_seen": "2026-12-05T10:00:19.455145+08:00",
+   "sha256": "cd4171231b472b5661b44117b2fbd12e27f3068595828f46a21cd8d04dab2662",
+   "file": "03-Hidden-Infostealers-in-Browser-Extensions-A-YouTube-Campaign.md"
+  },
+  "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release": {
+   "first_seen": "2026-12-05T10:00:19.455145+08:00",
+   "sha256": "30af4543a77b5eed00dbe3b496651aa2dac3ba1d12d3a6a68f27a5e8928bfe4a",
+   "file": "04-Cisco-Atlassian-and-Zimbra-ETR-coverage-in-a-15-module-relea.md"
   }
  },
  "runs": [
@@ -1022,6 +1032,14 @@
    "shortlist": 3,
    "downloaded": 1,
    "bytes": 162435
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-05T10:00:19.455145+08:00",
+   "candidates": 43,
+   "shortlist": 4,
+   "downloaded": 2,
+   "bytes": 767562
   }
  ]
 }
