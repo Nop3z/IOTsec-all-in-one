@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 283 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 290 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](https://media.ccc.de/v/dhcp26-126-taking-apart-a-telekom-router) | [md](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) | DHCP 2026 |
+| 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](https://media.ccc.de/v/2025-537-exploring-tp-link-m7350-porting-rayhunter) | [md](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) | 2025-09-13 |
+| 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](https://media.ccc.de/v/why2025-99-from-wan-to-nas-a-pwn2own-journey-through-the-soho-attack-surface) | [md](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) | why2025 |
+| 2026-12-06 | 2018-12-28 | 智能家居 | [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](https://media.ccc.de/v/35c3-9723-smart_home_-_smart_hack) | [md](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) | 35C3 |
+| 2026-12-06 | 2018-08-26 | Openwrt | [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](https://media.ccc.de/v/froscon2018-2104-turris_secure_open_source_router) | [md](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) | FrOSCon 2018 |
+| 2026-12-06 | 2007-12-29 | 固件解密 | [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](https://media.ccc.de/v/24c3-2166-en-embedded_devices_reverse_engineering) | [md](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) | 24C3 |
+| 2026-12-06 | 2005-12-27 | Openwrt | [Hacking OpenWRT：把家用无线路由变成可定制的 Linux 盒子（22C3 经典）](https://media.ccc.de/v/22C3-1099-en-hacking_openwrt) | [md](articles/Openwrt/2005-12-27-Hacking-OpenWRT-把家用无线路由变成可定制的-Linux-盒子-22C3-经典.md) | 22C3 |
 | 2026-12-05 | 2025-12-27 | 故障注入 | [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](https://media.ccc.de/v/39c3-laser-beams-light-streams-letting-hackers-go-pew-pew-building-affordable-light-based-hardware-security-tooling) | [md](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) | 39C3 |
 | 2026-12-05 | 2025-12-27 | 杂项 | [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](https://media.ccc.de/v/39c3-bitunlocker-leveraging-windows-recovery-to-extract-bitlocker-secrets) | [md](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) | 39C3 |
 | 2026-12-05 | 2025-12-27 | 芯片安全 | [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](https://media.ccc.de/v/39c3-from-silicon-to-darude-sand-storm-breaking-famous-synthesizer-dsps) | [md](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) | 39C3 |

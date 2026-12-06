@@ -1040,6 +1040,14 @@
    "shortlist": 4,
    "downloaded": 2,
    "bytes": 767562
+  },
+  {
+   "week": "2026-W49",
+   "at": "2026-12-06T10:00:20.632704+08:00",
+   "candidates": 23,
+   "shortlist": 1,
+   "downloaded": 0,
+   "bytes": 0
   }
  ]
 }

@@ -11,10 +11,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 4 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 20 |
-| [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 13 |
+| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 20 |
+| [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 12 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [智能家居](#智能家居) | 13 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
@@ -23,7 +23,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 25 | [固件解密](#固件解密) | 21 |
+| [安全启动](#安全启动) | 25 | [固件解密](#固件解密) | 22 |
 | [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 283 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 290 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) |
+| 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) |
+| 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) |
+| 2026-12-06 | 2018-12-28 | 智能家居 | [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) |
+| 2026-12-06 | 2018-08-26 | Openwrt | [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) |
+| 2026-12-06 | 2007-12-29 | 固件解密 | [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) |
+| 2026-12-06 | 2005-12-27 | Openwrt | [Hacking OpenWRT：把家用无线路由变成可定制的 Linux 盒子（22C3 经典）](articles/Openwrt/2005-12-27-Hacking-OpenWRT-把家用无线路由变成可定制的-Linux-盒子-22C3-经典.md) |
 | 2026-12-05 | 2025-12-27 | 故障注入 | [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) |
 | 2026-12-05 | 2025-12-27 | 杂项 | [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) |
 | 2026-12-05 | 2025-12-27 | 芯片安全 | [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) |
 | 2026-12-05 | 2019-12-29 | 芯片安全 | [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) |
 | 2026-12-05 | 2017-12-27 | 安全启动 | [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) |
-| 2026-12-05 | 2017-12-27 | 芯片安全 | [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) |
-| 2026-12-05 | 2015-12-27 | 工业控制 | [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) |
-| 2026-12-04 | 2024-09-01 | RFID | [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) |
-| 2026-12-04 | 2020-06-01 | RFID | [ChameleonMini / ChameleonUltra：卡片模拟与克隆的开源方案](articles/RFID/2020-06-01-ChameleonMini-ChameleonUltra-卡片模拟与克隆的开源方案.md) |
-| 2026-12-04 | 2019-01-01 | RFID | [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) |
-| 2026-12-04 | 2013-12-29 | RFID | [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) |
-| 2026-12-04 | 2010-06-01 | 车机 | [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -66,6 +66,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [小米路由器 Root 技术研究](https://blog.thalium.re/posts/rooting-xiaomi-wifi-routers/)
 - [浅析 LuCI 系统的漏洞挖掘技术](https://mp.weixin.qq.com/s/kBOfQhNHZCFNNzu_euLIgA)
 - [Vulnerability REsearch using VulHunt](articles/Openwrt/2026-02-20-Vulnerability-REsearch-using-VulHunt.md) · [原文](https://www.binarly.io/blog/vulnerability-research-using-vulhunt)
+- [Hacking OpenWRT：把家用无线路由变成可定制的 Linux 盒子（22C3 经典）](articles/Openwrt/2005-12-27-Hacking-OpenWRT-把家用无线路由变成可定制的-Linux-盒子-22C3-经典.md) · [原文](https://media.ccc.de/v/22C3-1099-en-hacking_openwrt)
+- [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) · [原文](https://media.ccc.de/v/why2025-99-from-wan-to-nas-a-pwn2own-journey-through-the-soho-attack-surface)
+- [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) · [原文](https://media.ccc.de/v/dhcp26-126-taking-apart-a-telekom-router)
+- [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2104-turris_secure_open_source_router)
 
 ## 摄像头
 
@@ -166,6 +170,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [OpenRAN – 5G hacking just got a lot more interesting](articles/基站/2022-07-23-OpenRAN-5G-hacking-just-got-a-lot-more-interesting.md) · [原文](https://media.ccc.de/v/mch2022-273-openran-5g-hacking-just-got-a-lot-more-interesting)
 - [Analyzing Cellular Basebands with FirmWire：开源基带分析平台](articles/基站/2023-08-17-Analyzing-Cellular-Basebands-with-FirmWire-开源基带分析平台.md) · [原文](https://media.ccc.de/v/camp2023-57330-analyzing_cellular_basebands_with_firmwire)
 - [Over-The-Air Baseband Exploit：5G 手机上的远程基带 RCE（Black Hat USA 2021）](articles/基站/2021-08-04-Over-The-Air-Baseband-Exploit-5G-手机上的远程基带-RCE-Black-Hat-USA.md) · [原文](https://i.blackhat.com/USA21/Wednesday-Handouts/us-21-Over-The-Air-Baseband-Exploit-Gaining-Remote-Code-Execution-On-5G-Smartphones-wp.pdf)
+- [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) · [原文](https://media.ccc.de/v/2025-537-exploring-tp-link-m7350-porting-rayhunter)
 
 ## 防火墙
 
@@ -250,6 +255,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Hacking washing machines：洗衣机/洗碗机的私有总线与隐藏诊断口](articles/智能家居/2025-12-27-Hacking-washing-machines-洗衣机-洗碗机的私有总线与隐藏诊断口.md) · [原文](https://media.ccc.de/v/39c3-hacking-washing-machines)
 - [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) · [原文](https://xz.aliyun.com/news/93518)
 - [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-220-1-internet-of-baby-the-privacy-implications-of-a-smart-nursery)
+- [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) · [原文](https://media.ccc.de/v/35c3-9723-smart_home_-_smart_hack)
 
 ## 机器人
 
@@ -489,6 +495,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [(In)Security of Embedded Devices' Firmware：大规模固件安全分析](articles/固件解密/2015-12-29-In-Security-of-Embedded-Devices-Firmware-大规模固件安全分析.md) · [原文](https://media.ccc.de/v/32c3-7252-in_security_of_embedded_devices_firmware_-_fast_and_furious_at_large_scale)
 - [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) · [原文](https://github.com/e-m-b-a/emba)
 - [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) · [原文](https://github.com/onekey-sec/unblob)
+- [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) · [原文](https://media.ccc.de/v/24c3-2166-en-embedded_devices_reverse_engineering)
 
 **论文 / 理论综述**
 
@@ -630,6 +637,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-06 · 2026-W70
+
+- [Hacking OpenWRT：把家用无线路由变成可定制的 Linux 盒子（22C3 经典）](articles/Openwrt/2005-12-27-Hacking-OpenWRT-把家用无线路由变成可定制的-Linux-盒子-22C3-经典.md) —— Openwrt
+- [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) —— Openwrt
+- [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) —— Openwrt
+- [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) —— Openwrt
+- [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) —— 固件解密
+- [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) —— 基站
+- [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) —— 智能家居
 
 ### 2026-12-05 · 2026-W69
 
