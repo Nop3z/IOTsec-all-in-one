@@ -277,7 +277,7 @@ def rebuild_index_block():
     return rows
 
 
-def rebuild_latest_block(limit=12):
+def rebuild_latest_block(limit=16):
     """重写 README 里 <!-- LATEST:START --> … <!-- LATEST:END --> 之间的「最新归档」表格。
 
     按「收录时间」(published_at) 排序——专题补录的经典文章原文日期可能很早，
