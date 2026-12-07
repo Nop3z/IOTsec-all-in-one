@@ -23,7 +23,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 25 | [固件解密](#固件解密) | 22 |
+| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 36 |
 | [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 296 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 311 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-07 | 2026-09-13 | 固件解密 | [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) |
+| 2026-12-07 | 2024-09-05 | 固件解密 | [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) |
+| 2026-12-07 | 2024-01-01 | 固件解密 | [D-Link 固件漏洞分析（看雪）](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) |
+| 2026-12-07 | 2024-01-01 | 固件解密 | [破解乐鑫（Espressif）Flash 加密：从理论到实操](articles/固件解密/2024-01-01-破解乐鑫-Espressif-Flash-加密-从理论到实操.md) |
 | 2026-12-07 | 2023-08-18 | 无人机 | [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) |
 | 2026-12-07 | 2023-02-01 | 无人机 | [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) |
 | 2026-12-07 | 2023-01-01 | 无人机 | [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) |
 | 2026-12-07 | 2022-06-01 | 无人机 | [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) |
-| 2026-12-07 | 2020-01-01 | 无人机 | [DroneSploit：无人机渗透测试框架](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) |
-| 2026-12-07 | 2019-12-29 | 无人机 | [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) |
-| 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) |
-| 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) |
-| 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) |
-| 2026-12-06 | 2018-12-28 | 智能家居 | [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) |
-| 2026-12-06 | 2018-08-26 | Openwrt | [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) |
-| 2026-12-06 | 2007-12-29 | 固件解密 | [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) |
+| 2026-12-07 | 2022-02-08 | 固件解密 | [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) |
+| 2026-12-07 | 2022-01-01 | 固件解密 | [Lexmark 固件分析：打印机的固件安全与密钥处理](articles/固件解密/2022-01-01-Lexmark-固件分析-打印机的固件安全与密钥处理.md) |
+| 2026-12-07 | 2022-01-01 | 固件解密 | [Linksys 固件漏洞分析：从解密到漏洞复现](articles/固件解密/2022-01-01-Linksys-固件漏洞分析-从解密到漏洞复现.md) |
+| 2026-12-07 | 2021-02-01 | 固件解密 | [D-Link DIR3060 固件加密破解（Part 2）：算法还原与解包](articles/固件解密/2021-02-01-D-Link-DIR3060-固件加密破解-Part-2-算法还原与解包.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -472,6 +472,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Thunderstrike：MacBook EFI 固件 bootkit 与 Thunderbolt 攻击面](articles/安全启动/2014-12-29-Thunderstrike-MacBook-EFI-固件-bootkit-与-Thunderbolt-攻击面.md) · [原文](https://trmm.net/Thunderstrike/)
 - [Of Boot Vectors and Double Glitches：RP2350 安全启动挑战的五个攻击](articles/安全启动/2025-12-27-Of-Boot-Vectors-and-Double-Glitches-RP2350-安全启动挑战的五个攻击.md) · [原文](https://media.ccc.de/v/39c3-of-boot-vectors-and-double-glitches-bypassing-rp2350-s-secure-boot)
 - [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) · [原文](https://media.ccc.de/v/34c3-9205-bootstomp_on_the_security_of_bootloaders_in_mobile_devices)
+- [The One Weird Trick SecureROM Hates：用 UAF 从零构建 iOS 越狱（36C3）](articles/安全启动/2019-12-29-The-One-Weird-Trick-SecureROM-Hates-用-UAF-从零构建-iOS-越狱-36C3.md) · [原文](https://media.ccc.de/v/36c3-11238-the_one_weird_trick_securerom_hates)
 
 **论文 / 理论综述**
 
@@ -502,6 +503,20 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) · [原文](https://github.com/e-m-b-a/emba)
 - [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) · [原文](https://github.com/onekey-sec/unblob)
 - [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) · [原文](https://media.ccc.de/v/24c3-2166-en-embedded_devices_reverse_engineering)
+- [D-Link 固件漏洞研究：从解包到漏洞定位](articles/固件解密/2019-09-18-D-Link-固件漏洞研究-从解包到漏洞定位.md) · [原文](https://wzt.ac.cn/2019/09/18/D-Link_BUG/)
+- [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) · [原文](https://wzt.ac.cn/2022/02/08/sonicwall_dec1/)
+- [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) · [原文](https://wzt.ac.cn/2024/09/05/sonicwall_dec2/)
+- [D-Link 固件漏洞分析（看雪）](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) · [原文](https://bbs.kanxue.com/thread-281043.htm)
+- [dlink-decrypt：D-Link 加密固件的自动解密脚本](articles/固件解密/2020-01-01-dlink-decrypt-D-Link-加密固件的自动解密脚本.md) · [原文](https://github.com/0xricksanchez/dlink-decrypt)
+- [Linksys 固件漏洞分析：从解密到漏洞复现](articles/固件解密/2022-01-01-Linksys-固件漏洞分析-从解密到漏洞复现.md) · [原文](https://www.anquanke.com/post/id/246659)
+- [D-Link DIR3060 固件加密破解（Part 1）：解密例程静态分析](articles/固件解密/2021-01-01-D-Link-DIR3060-固件加密破解-Part-1-解密例程静态分析.md) · [原文](https://0x00sec.org/t/breaking-the-d-link-dir3060-firmware-encryption-static-analysis-of-the-decryption-routine-part-2-1/22099)
+- [D-Link DIR3060 固件加密破解（Part 2）：算法还原与解包](articles/固件解密/2021-02-01-D-Link-DIR3060-固件加密破解-Part-2-算法还原与解包.md) · [原文](https://0x00sec.org/t/breaking-the-d-link-dir3060-firmware-encryption-static-analysis-of-the-decryption-routine-part-2-2/22260)
+- [Lexmark 固件分析：打印机的固件安全与密钥处理](articles/固件解密/2022-01-01-Lexmark-固件分析-打印机的固件安全与密钥处理.md) · [原文](https://haxx.in/posts/wtm-wtf/)
+- [破解乐鑫（Espressif）Flash 加密：从理论到实操](articles/固件解密/2024-01-01-破解乐鑫-Espressif-Flash-加密-从理论到实操.md) · [原文](https://courk.cc/breaking-flash-encryption-of-espressif-parts)
+- [用机器学习解密固件：从熵到密钥的推断](articles/固件解密/2021-01-01-用机器学习解密固件-从熵到密钥的推断.md) · [原文](https://something.fromnothing.blog/posts/something-from-nothing/)
+- [摄像头逆向分析之旅：固件提取与程序还原](articles/固件解密/2021-01-01-摄像头逆向分析之旅-固件提取与程序还原.md) · [原文](https://blog.nsfocus.net/lot-flash/)
+- [Self-encrypting deception：SSD 硬件全盘加密的固件级破解（35C3）](articles/固件解密/2018-12-29-Self-encrypting-deception-SSD-硬件全盘加密的固件级破解-35C3.md) · [原文](https://media.ccc.de/v/35c3-9671-self-encrypting_deception)
+- [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) · [原文](https://media.ccc.de/v/2026-757-faceb13d-exploit-liberating-the-a100-beast-inside-nvidia-s-cmp-170hx-e-waste)
 
 **论文 / 理论综述**
 
@@ -643,6 +658,24 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-07 · 2026-W72
+
+- [D-Link 固件漏洞研究：从解包到漏洞定位](articles/固件解密/2019-09-18-D-Link-固件漏洞研究-从解包到漏洞定位.md) —— 固件解密
+- [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) —— 固件解密
+- [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) —— 固件解密
+- [D-Link 固件漏洞分析（看雪）](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) —— 固件解密
+- [dlink-decrypt：D-Link 加密固件的自动解密脚本](articles/固件解密/2020-01-01-dlink-decrypt-D-Link-加密固件的自动解密脚本.md) —— 固件解密
+- [Linksys 固件漏洞分析：从解密到漏洞复现](articles/固件解密/2022-01-01-Linksys-固件漏洞分析-从解密到漏洞复现.md) —— 固件解密
+- [D-Link DIR3060 固件加密破解（Part 1）：解密例程静态分析](articles/固件解密/2021-01-01-D-Link-DIR3060-固件加密破解-Part-1-解密例程静态分析.md) —— 固件解密
+- [D-Link DIR3060 固件加密破解（Part 2）：算法还原与解包](articles/固件解密/2021-02-01-D-Link-DIR3060-固件加密破解-Part-2-算法还原与解包.md) —— 固件解密
+- [Lexmark 固件分析：打印机的固件安全与密钥处理](articles/固件解密/2022-01-01-Lexmark-固件分析-打印机的固件安全与密钥处理.md) —— 固件解密
+- [破解乐鑫（Espressif）Flash 加密：从理论到实操](articles/固件解密/2024-01-01-破解乐鑫-Espressif-Flash-加密-从理论到实操.md) —— 固件解密
+- [用机器学习解密固件：从熵到密钥的推断](articles/固件解密/2021-01-01-用机器学习解密固件-从熵到密钥的推断.md) —— 固件解密
+- [摄像头逆向分析之旅：固件提取与程序还原](articles/固件解密/2021-01-01-摄像头逆向分析之旅-固件提取与程序还原.md) —— 固件解密
+- [Self-encrypting deception：SSD 硬件全盘加密的固件级破解（35C3）](articles/固件解密/2018-12-29-Self-encrypting-deception-SSD-硬件全盘加密的固件级破解-35C3.md) —— 固件解密
+- [The One Weird Trick SecureROM Hates：用 UAF 从零构建 iOS 越狱（36C3）](articles/安全启动/2019-12-29-The-One-Weird-Trick-SecureROM-Hates-用-UAF-从零构建-iOS-越狱-36C3.md) —— 安全启动
+- [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) —— 固件解密
 
 ### 2026-12-07 · 2026-W71
 

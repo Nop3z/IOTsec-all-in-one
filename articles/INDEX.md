@@ -1,15 +1,30 @@
 # 文章快照索引
 
-共 296 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 311 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-07 | 2026-09-13 | 固件解密 | [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](https://media.ccc.de/v/2026-757-faceb13d-exploit-liberating-the-a100-beast-inside-nvidia-s-cmp-170hx-e-waste) | [md](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) | 2026 |
+| 2026-12-07 | 2024-09-05 | 固件解密 | [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](https://wzt.ac.cn/2024/09/05/sonicwall_dec2/) | [md](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) | wzt.ac.cn |
+| 2026-12-07 | 2024-01-01 | 固件解密 | [D-Link 固件漏洞分析（看雪）](https://bbs.kanxue.com/thread-281043.htm) | [md](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) | 看雪论坛 |
+| 2026-12-07 | 2024-01-01 | 固件解密 | [破解乐鑫（Espressif）Flash 加密：从理论到实操](https://courk.cc/breaking-flash-encryption-of-espressif-parts) | [md](articles/固件解密/2024-01-01-破解乐鑫-Espressif-Flash-加密-从理论到实操.md) | courk.cc |
 | 2026-12-07 | 2023-08-18 | 无人机 | [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](https://media.ccc.de/v/camp2023-57063-wtf_dji_uav_ctf) | [md](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) | camp2023 |
 | 2026-12-07 | 2023-02-01 | 无人机 | [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-2-vulnerability-analysis) | [md](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) | Nozomi Networks |
 | 2026-12-07 | 2023-01-01 | 无人机 | [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-1-firmware-analysis) | [md](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) | Nozomi Networks |
 | 2026-12-07 | 2022-06-01 | 无人机 | [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](https://icanhack.nl/blog/dji-rm500-privilege-escalation/) | [md](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) | icanhack.nl |
+| 2026-12-07 | 2022-02-08 | 固件解密 | [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](https://wzt.ac.cn/2022/02/08/sonicwall_dec1/) | [md](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) | wzt.ac.cn |
+| 2026-12-07 | 2022-01-01 | 固件解密 | [Lexmark 固件分析：打印机的固件安全与密钥处理](https://haxx.in/posts/wtm-wtf/) | [md](articles/固件解密/2022-01-01-Lexmark-固件分析-打印机的固件安全与密钥处理.md) | haxx.in |
+| 2026-12-07 | 2022-01-01 | 固件解密 | [Linksys 固件漏洞分析：从解密到漏洞复现](https://www.anquanke.com/post/id/246659) | [md](articles/固件解密/2022-01-01-Linksys-固件漏洞分析-从解密到漏洞复现.md) | 安全客 |
+| 2026-12-07 | 2021-02-01 | 固件解密 | [D-Link DIR3060 固件加密破解（Part 2）：算法还原与解包](https://0x00sec.org/t/breaking-the-d-link-dir3060-firmware-encryption-static-analysis-of-the-decryption-routine-part-2-2/22260) | [md](articles/固件解密/2021-02-01-D-Link-DIR3060-固件加密破解-Part-2-算法还原与解包.md) | 0x00sec |
+| 2026-12-07 | 2021-01-01 | 固件解密 | [D-Link DIR3060 固件加密破解（Part 1）：解密例程静态分析](https://0x00sec.org/t/breaking-the-d-link-dir3060-firmware-encryption-static-analysis-of-the-decryption-routine-part-2-1/22099) | [md](articles/固件解密/2021-01-01-D-Link-DIR3060-固件加密破解-Part-1-解密例程静态分析.md) | 0x00sec |
+| 2026-12-07 | 2021-01-01 | 固件解密 | [摄像头逆向分析之旅：固件提取与程序还原](https://blog.nsfocus.net/lot-flash/) | [md](articles/固件解密/2021-01-01-摄像头逆向分析之旅-固件提取与程序还原.md) | 绿盟科技 |
+| 2026-12-07 | 2021-01-01 | 固件解密 | [用机器学习解密固件：从熵到密钥的推断](https://something.fromnothing.blog/posts/something-from-nothing/) | [md](articles/固件解密/2021-01-01-用机器学习解密固件-从熵到密钥的推断.md) | something.fromnothing.blog |
+| 2026-12-07 | 2020-01-01 | 固件解密 | [dlink-decrypt：D-Link 加密固件的自动解密脚本](https://github.com/0xricksanchez/dlink-decrypt) | [md](articles/固件解密/2020-01-01-dlink-decrypt-D-Link-加密固件的自动解密脚本.md) | 0xricksanchez (GitHub) |
 | 2026-12-07 | 2020-01-01 | 无人机 | [DroneSploit：无人机渗透测试框架](https://github.com/dhondta/dronesploit) | [md](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) | dhondta (GitHub) |
+| 2026-12-07 | 2019-12-29 | 安全启动 | [The One Weird Trick SecureROM Hates：用 UAF 从零构建 iOS 越狱（36C3）](https://media.ccc.de/v/36c3-11238-the_one_weird_trick_securerom_hates) | [md](articles/安全启动/2019-12-29-The-One-Weird-Trick-SecureROM-Hates-用-UAF-从零构建-iOS-越狱-36C3.md) | 36C3 |
 | 2026-12-07 | 2019-12-29 | 无人机 | [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](https://media.ccc.de/v/36c3-10630-wifibroadcast) | [md](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) | 36C3 |
+| 2026-12-07 | 2019-09-18 | 固件解密 | [D-Link 固件漏洞研究：从解包到漏洞定位](https://wzt.ac.cn/2019/09/18/D-Link_BUG/) | [md](articles/固件解密/2019-09-18-D-Link-固件漏洞研究-从解包到漏洞定位.md) | wzt.ac.cn |
+| 2026-12-07 | 2018-12-29 | 固件解密 | [Self-encrypting deception：SSD 硬件全盘加密的固件级破解（35C3）](https://media.ccc.de/v/35c3-9671-self-encrypting_deception) | [md](articles/固件解密/2018-12-29-Self-encrypting-deception-SSD-硬件全盘加密的固件级破解-35C3.md) | 35C3 |
 | 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](https://media.ccc.de/v/dhcp26-126-taking-apart-a-telekom-router) | [md](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) | DHCP 2026 |
 | 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](https://media.ccc.de/v/2025-537-exploring-tp-link-m7350-porting-rayhunter) | [md](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) | 2025-09-13 |
 | 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](https://media.ccc.de/v/why2025-99-from-wan-to-nas-a-pwn2own-journey-through-the-soho-attack-surface) | [md](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) | why2025 |
