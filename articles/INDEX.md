@@ -1,9 +1,15 @@
 # 文章快照索引
 
-共 290 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 296 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-07 | 2023-08-18 | 无人机 | [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](https://media.ccc.de/v/camp2023-57063-wtf_dji_uav_ctf) | [md](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) | camp2023 |
+| 2026-12-07 | 2023-02-01 | 无人机 | [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-2-vulnerability-analysis) | [md](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) | Nozomi Networks |
+| 2026-12-07 | 2023-01-01 | 无人机 | [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-1-firmware-analysis) | [md](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) | Nozomi Networks |
+| 2026-12-07 | 2022-06-01 | 无人机 | [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](https://icanhack.nl/blog/dji-rm500-privilege-escalation/) | [md](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) | icanhack.nl |
+| 2026-12-07 | 2020-01-01 | 无人机 | [DroneSploit：无人机渗透测试框架](https://github.com/dhondta/dronesploit) | [md](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) | dhondta (GitHub) |
+| 2026-12-07 | 2019-12-29 | 无人机 | [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](https://media.ccc.de/v/36c3-10630-wifibroadcast) | [md](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) | 36C3 |
 | 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](https://media.ccc.de/v/dhcp26-126-taking-apart-a-telekom-router) | [md](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) | DHCP 2026 |
 | 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](https://media.ccc.de/v/2025-537-exploring-tp-link-m7350-porting-rayhunter) | [md](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) | 2025-09-13 |
 | 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](https://media.ccc.de/v/why2025-99-from-wan-to-nas-a-pwn2own-journey-through-the-soho-attack-surface) | [md](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) | why2025 |

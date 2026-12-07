@@ -11,7 +11,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 20 |
+| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 26 |
 | [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 13 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 290 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 296 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,18 +42,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-07 | 2023-08-18 | 无人机 | [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) |
+| 2026-12-07 | 2023-02-01 | 无人机 | [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) |
+| 2026-12-07 | 2023-01-01 | 无人机 | [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) |
+| 2026-12-07 | 2022-06-01 | 无人机 | [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) |
+| 2026-12-07 | 2020-01-01 | 无人机 | [DroneSploit：无人机渗透测试框架](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) |
+| 2026-12-07 | 2019-12-29 | 无人机 | [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) |
 | 2026-12-06 | 2026-10-31 | Openwrt | [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) |
 | 2026-12-06 | 2025-09-13 | 基站 | [Exploring TP-Link m7350 & porting rayhunter：便携路由改造与 IMSI Catcher 检测](articles/基站/2025-09-13-Exploring-TP-Link-m7350-porting-rayhunter-便携路由改造与-IMSI-Catch.md) |
 | 2026-12-06 | 2025-08-09 | Openwrt | [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) |
 | 2026-12-06 | 2018-12-28 | 智能家居 | [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) |
 | 2026-12-06 | 2018-08-26 | Openwrt | [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) |
 | 2026-12-06 | 2007-12-29 | 固件解密 | [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) |
-| 2026-12-06 | 2005-12-27 | Openwrt | [Hacking OpenWRT：把家用无线路由变成可定制的 Linux 盒子（22C3 经典）](articles/Openwrt/2005-12-27-Hacking-OpenWRT-把家用无线路由变成可定制的-Linux-盒子-22C3-经典.md) |
-| 2026-12-05 | 2025-12-27 | 故障注入 | [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) |
-| 2026-12-05 | 2025-12-27 | 杂项 | [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) |
-| 2026-12-05 | 2025-12-27 | 芯片安全 | [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) |
-| 2026-12-05 | 2019-12-29 | 芯片安全 | [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) |
-| 2026-12-05 | 2017-12-27 | 安全启动 | [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -111,6 +111,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [攻防速写｜击穿DJI大疆控制设备的致命漏洞](https://www.ctfiot.com/232771.html)
 - [基于模糊测试的小型多旋翼无人机漏洞分析](https://xz.aliyun.com/course-view?id=11)
 - [315 晚会曝光：大疆无人机被劫持始末](articles/无人机/2016-03-15-315-晚会曝光-大疆无人机被劫持始末.md) · [原文](https://www.leiphone.com/category/zixun/aeqQVEI2hvyRBPDh.html)
+- [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) · [原文](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-1-firmware-analysis)
+- [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) · [原文](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-2-vulnerability-analysis)
+- [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) · [原文](https://icanhack.nl/blog/dji-rm500-privilege-escalation/)
+- [DroneSploit：无人机渗透测试框架](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) · [原文](https://github.com/dhondta/dronesploit)
+- [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) · [原文](https://media.ccc.de/v/camp2023-57063-wtf_dji_uav_ctf)
+- [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) · [原文](https://media.ccc.de/v/36c3-10630-wifibroadcast)
 
 **论文 / 理论综述**
 
@@ -637,6 +643,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-07 · 2026-W71
+
+- [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) —— 无人机
+- [DJI Mavic 3 漏洞分析（Part 2）：从固件缺陷到实际影响](articles/无人机/2023-02-01-DJI-Mavic-3-漏洞分析-Part-2-从固件缺陷到实际影响.md) —— 无人机
+- [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) —— 无人机
+- [DroneSploit：无人机渗透测试框架](articles/无人机/2020-01-01-DroneSploit-无人机渗透测试框架.md) —— 无人机
+- [WTF DJI, UAV CTF?!：把 DJI Mini 系列打到自定义固件（camp2023）](articles/无人机/2023-08-18-WTF-DJI-UAV-CTF-把-DJI-Mini-系列打到自定义固件-camp2023.md) —— 无人机
+- [Wifibroadcast：改造廉价网卡做远距离无人机图传（36C3）](articles/无人机/2019-12-29-Wifibroadcast-改造廉价网卡做远距离无人机图传-36C3.md) —— 无人机
 
 ### 2026-12-06 · 2026-W70
 
