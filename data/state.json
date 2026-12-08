@@ -854,6 +854,46 @@
    "first_seen": "2026-12-05T10:00:19.455145+08:00",
    "sha256": "30af4543a77b5eed00dbe3b496651aa2dac3ba1d12d3a6a68f27a5e8928bfe4a",
    "file": "04-Cisco-Atlassian-and-Zimbra-ETR-coverage-in-a-15-module-relea.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-open-doors/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "e15cdcc01c835c2d9ac2a867ccadc2f294138ae1274b4231b8630e4b15318e9f",
+   "file": "01-Open-Doors-Smart-Home-Session-Tokens-in-the-Clear.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "220fb637bce1de02ffa939561cc834de295189b9abd3434231d6e5aa9cfc1577",
+   "file": "02-Agents-Prepared-Humans-Decided-Inside-the-Cisco-Live-APJC-20.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-scan/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "32bc2a598cc2b3e22b668b2dc08961f6df34ca07a3c617ae122e26b141c1ff90",
+   "file": "03-High-Volume-Reconnaissance-Analyzing-a-Massive-16-Scan.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "be3e1389d936be12e4703782de2a303634f40ea16848b452e1e59e17b13c0b21",
+   "file": "04-When-Encrypted-Traffic-Speaks-Cisco-Corelight-at-Cisco-Live.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "998054a999e8a4d277c290b8aa7a8592a5e95464512b91e4719f60b0cc979d61",
+   "file": "05-Automating-Access-Control-Maintenance-at-Cisco-Live-AJPC-202.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-tier1/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "915736125933c52646be9afc029179002dfe298daf9593172cc07fe301295e80",
+   "file": "06-From-Alert-to-Report-in-Minutes-AI-driven-SecOps-at-Cisco-Li.md"
+  },
+  "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "de4ed694e64caf2bf5b4cbe7598ab53ae329443ceaeef8157b7f886b87a7be7b",
+   "file": "07-Palo-Alto-Networks-AI-Security-Research-Accepted-to-the-Neur.md"
+  },
+  "https://blogs.cisco.com/security/clapjc-agentic-soc-mailboxes/": {
+   "first_seen": "2026-12-08T10:00:17.067901+08:00",
+   "sha256": "34c2ee90102448732243ff01700d9509e63bee3042980c90baa417f93ad3f323",
+   "file": "08-Mail-in-the-Clear-Five-Mailboxes-One-Unencrypted-Connection.md"
   }
  },
  "runs": [
@@ -1056,6 +1096,14 @@
    "shortlist": 1,
    "downloaded": 0,
    "bytes": 0
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-08T10:00:17.067901+08:00",
+   "candidates": 18,
+   "shortlist": 9,
+   "downloaded": 8,
+   "bytes": 932532
   }
  ]
 }
