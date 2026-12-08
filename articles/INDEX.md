@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 311 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 318 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-08 | 2025-08-11 | 智能家居 | [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](https://media.ccc.de/v/why2025-101-hacking-the-aeotec-smart-hub-the-little-hub-that-could) | [md](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) | why2025 |
+| 2026-12-08 | 2023-01-01 | 智能家居 | [Hack the Channel：DVB 接收机安全深度分析](https://www.synacktiv.com/en/publications/hack-the-channel-a-deep-dive-into-dvb-receiver-security) | [md](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) | Synacktiv |
+| 2026-12-08 | 2022-07-26 | 智能家居 | [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](https://media.ccc.de/v/mch2022-191-a-smart-light-hacking-journey) | [md](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) | mch2022 |
+| 2026-12-08 | 2022-01-01 | 智能家居 | [Pwning Millions of Smart Weighing Machines：API 与硬件双路攻破体脂秤](https://spaceraccoon.dev/pwning-millions-smart-weighing-machines-api-hardware-hacking/) | [md](articles/智能家居/2022-01-01-Pwning-Millions-of-Smart-Weighing-Machines-API-与硬件双路攻破体脂秤.md) | spaceraccoon.dev |
+| 2026-12-08 | 2018-01-01 | 智能家居 | [谷歌智能音箱安全分析：从语音助手设备到云端链路](https://security.tencent.com/index.php/blog/msg/141) | [md](articles/智能家居/2018-01-01-谷歌智能音箱安全分析-从语音助手设备到云端链路.md) | 腾讯安全 |
+| 2026-12-08 | 2017-12-27 | 智能家居 | [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](https://media.ccc.de/v/34c3-9147-unleash_your_smart-home_devices_vacuum_cleaning_robot_hacking) | [md](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) | 34C3 |
+| 2026-12-08 | 2015-04-14 | 协议安全 | [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](https://media.ccc.de/v/dg50-ZigBee) | [md](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) | DG50 |
 | 2026-12-07 | 2026-09-13 | 固件解密 | [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](https://media.ccc.de/v/2026-757-faceb13d-exploit-liberating-the-a100-beast-inside-nvidia-s-cmp-170hx-e-waste) | [md](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) | 2026 |
 | 2026-12-07 | 2024-09-05 | 固件解密 | [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](https://wzt.ac.cn/2024/09/05/sonicwall_dec2/) | [md](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) | wzt.ac.cn |
 | 2026-12-07 | 2024-01-01 | 固件解密 | [D-Link 固件漏洞分析（看雪）](https://bbs.kanxue.com/thread-281043.htm) | [md](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) | 看雪论坛 |

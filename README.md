@@ -14,9 +14,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 26 |
 | [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 13 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [智能家居](#智能家居) | 19 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 14 | [硬件钱包](#硬件钱包) | 13 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 15 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 311 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 318 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,13 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-08 | 2025-08-11 | 智能家居 | [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) |
+| 2026-12-08 | 2023-01-01 | 智能家居 | [Hack the Channel：DVB 接收机安全深度分析](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) |
+| 2026-12-08 | 2022-07-26 | 智能家居 | [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) |
+| 2026-12-08 | 2022-01-01 | 智能家居 | [Pwning Millions of Smart Weighing Machines：API 与硬件双路攻破体脂秤](articles/智能家居/2022-01-01-Pwning-Millions-of-Smart-Weighing-Machines-API-与硬件双路攻破体脂秤.md) |
+| 2026-12-08 | 2018-01-01 | 智能家居 | [谷歌智能音箱安全分析：从语音助手设备到云端链路](articles/智能家居/2018-01-01-谷歌智能音箱安全分析-从语音助手设备到云端链路.md) |
+| 2026-12-08 | 2017-12-27 | 智能家居 | [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) |
+| 2026-12-08 | 2015-04-14 | 协议安全 | [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) |
 | 2026-12-07 | 2026-09-13 | 固件解密 | [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) |
 | 2026-12-07 | 2024-09-05 | 固件解密 | [SonicOS 固件解密分析（2024）：新一代加密方案的跟进](articles/固件解密/2024-09-05-SonicOS-固件解密分析-2024-新一代加密方案的跟进.md) |
 | 2026-12-07 | 2024-01-01 | 固件解密 | [D-Link 固件漏洞分析（看雪）](articles/固件解密/2024-01-01-D-Link-固件漏洞分析-看雪.md) |
@@ -51,13 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-07 | 2023-01-01 | 无人机 | [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) |
 | 2026-12-07 | 2022-06-01 | 无人机 | [DJI RM500 遥控器提权漏洞：从遥控器打进无人机链路](articles/无人机/2022-06-01-DJI-RM500-遥控器提权漏洞-从遥控器打进无人机链路.md) |
 | 2026-12-07 | 2022-02-08 | 固件解密 | [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) |
-| 2026-12-07 | 2022-01-01 | 固件解密 | [Lexmark 固件分析：打印机的固件安全与密钥处理](articles/固件解密/2022-01-01-Lexmark-固件分析-打印机的固件安全与密钥处理.md) |
-| 2026-12-07 | 2022-01-01 | 固件解密 | [Linksys 固件漏洞分析：从解密到漏洞复现](articles/固件解密/2022-01-01-Linksys-固件漏洞分析-从解密到漏洞复现.md) |
-| 2026-12-07 | 2021-02-01 | 固件解密 | [D-Link DIR3060 固件加密破解（Part 2）：算法还原与解包](articles/固件解密/2021-02-01-D-Link-DIR3060-固件加密破解-Part-2-算法还原与解包.md) |
-| 2026-12-07 | 2021-01-01 | 固件解密 | [D-Link DIR3060 固件加密破解（Part 1）：解密例程静态分析](articles/固件解密/2021-01-01-D-Link-DIR3060-固件加密破解-Part-1-解密例程静态分析.md) |
-| 2026-12-07 | 2021-01-01 | 固件解密 | [摄像头逆向分析之旅：固件提取与程序还原](articles/固件解密/2021-01-01-摄像头逆向分析之旅-固件提取与程序还原.md) |
-| 2026-12-07 | 2021-01-01 | 固件解密 | [用机器学习解密固件：从熵到密钥的推断](articles/固件解密/2021-01-01-用机器学习解密固件-从熵到密钥的推断.md) |
-| 2026-12-07 | 2020-01-01 | 固件解密 | [dlink-decrypt：D-Link 加密固件的自动解密脚本](articles/固件解密/2020-01-01-dlink-decrypt-D-Link-加密固件的自动解密脚本.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -266,6 +266,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [利用任意文件写入与容器逃逸攻陷Home Assistant智能设备通过.pth注入与Supervisor API劫持](articles/智能家居/2026-11-28-利用任意文件写入与容器逃逸攻陷Home-Assistant智能设备通过-pth注入与Supervisor-API劫持.md) · [原文](https://xz.aliyun.com/news/93518)
 - [Internet of Baby：智能婴儿监视器的隐私影响（EMF 2026）](articles/智能家居/2026-07-17-Internet-of-Baby-智能婴儿监视器的隐私影响-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-220-1-internet-of-baby-the-privacy-implications-of-a-smart-nursery)
 - [Smart Home - Smart Hack：一家平台的漏洞如何波及数百万设备（35C3）](articles/智能家居/2018-12-28-Smart-Home-Smart-Hack-一家平台的漏洞如何波及数百万设备-35C3.md) · [原文](https://media.ccc.de/v/35c3-9723-smart_home_-_smart_hack)
+- [谷歌智能音箱安全分析：从语音助手设备到云端链路](articles/智能家居/2018-01-01-谷歌智能音箱安全分析-从语音助手设备到云端链路.md) · [原文](https://security.tencent.com/index.php/blog/msg/141)
+- [Pwning Millions of Smart Weighing Machines：API 与硬件双路攻破体脂秤](articles/智能家居/2022-01-01-Pwning-Millions-of-Smart-Weighing-Machines-API-与硬件双路攻破体脂秤.md) · [原文](https://spaceraccoon.dev/pwning-millions-smart-weighing-machines-api-hardware-hacking/)
+- [Hack the Channel：DVB 接收机安全深度分析](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) · [原文](https://www.synacktiv.com/en/publications/hack-the-channel-a-deep-dive-into-dvb-receiver-security)
+- [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) · [原文](https://media.ccc.de/v/34c3-9147-unleash_your_smart-home_devices_vacuum_cleaning_robot_hacking)
+- [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-191-a-smart-light-hacking-journey)
+- [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) · [原文](https://media.ccc.de/v/why2025-101-hacking-the-aeotec-smart-hub-the-little-hub-that-could)
 
 ## 机器人
 
@@ -412,6 +418,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Beyond BLE：拆开低成本 RF 单片机的黑盒（38C3）](articles/协议安全/2024-12-29-Beyond-BLE-拆开低成本-RF-单片机的黑盒-38C3.md) · [原文](https://media.ccc.de/v/38c3-beyond-ble-cracking-open-the-black-box-of-rf-microcontrollers)
 - [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) · [原文](https://media.ccc.de/v/35c3-9498-dissecting_broadcom_bluetooth)
 - [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) · [原文](https://media.ccc.de/v/DiVOC-7-no_poc_no_fix_a_sad_story_about_bluetooth_security)
+- [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) · [原文](https://media.ccc.de/v/dg50-ZigBee)
 
 ## 硬件钱包
 
@@ -662,6 +669,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-08 · 2026-W73
+
+- [谷歌智能音箱安全分析：从语音助手设备到云端链路](articles/智能家居/2018-01-01-谷歌智能音箱安全分析-从语音助手设备到云端链路.md) —— 智能家居
+- [Pwning Millions of Smart Weighing Machines：API 与硬件双路攻破体脂秤](articles/智能家居/2022-01-01-Pwning-Millions-of-Smart-Weighing-Machines-API-与硬件双路攻破体脂秤.md) —— 智能家居
+- [Hack the Channel：DVB 接收机安全深度分析](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) —— 智能家居
+- [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) —— 智能家居
+- [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) —— 智能家居
+- [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) —— 智能家居
+- [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) —— 协议安全
 
 ### 2026-12-07 · 2026-W72
 
