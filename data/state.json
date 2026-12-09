@@ -894,6 +894,41 @@
    "first_seen": "2026-12-08T10:00:17.067901+08:00",
    "sha256": "34c2ee90102448732243ff01700d9509e63bee3042980c90baa417f93ad3f323",
    "file": "08-Mail-in-the-Clear-Five-Mailboxes-One-Unencrypted-Connection.md"
+  },
+  "https://xz.aliyun.com/news/93625": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "294030e5eae45cc483245851ab03f793b1445c1af435237a3c479ec0b6326b9c",
+   "file": "01-应急案例-某企业被AI盗走数百万元人民币.md"
+  },
+  "https://arxiv.org/abs/2612.08231": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "b98fc77b56bcebf81eb015e1fd18fb9626b2c091be0bdaa526073ddc682f0ba8",
+   "file": "02-Q-PACE-Quorum-Controlled-Private-Aggregate-Release-for-Decen.md"
+  },
+  "https://arxiv.org/abs/2612.08779": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "dcb8174e52f9defa4985021071d6ea55f893e24161ed18ca00469c6aa7407890",
+   "file": "03-ConfAuto-Securing-GUI-Agent-Interaction-on-Untrusted-Mobile.md"
+  },
+  "https://arxiv.org/abs/2612.08973": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "88ed529edee3d212fa500d29cf4f9803f1b3f7206cabb50e6c3b1fe02fa6a212",
+   "file": "04-Hijacking-Output-Channels-of-Tool-Using-LLM-Agents-for-Priva.md"
+  },
+  "https://arxiv.org/abs/2612.08262": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "82a128b5edc78506196c0179d97b2f7ad8be3dd4e0f923eebb7744038d374ad7",
+   "file": "05-Encrypted-State-Supervisory-Control-of-Production-Systems-vi.md"
+  },
+  "https://arxiv.org/abs/2612.09055": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "2847cb22d18bd93306bbd5ef98a34501b461fafdd0c66253b02c2b1624dbe925",
+   "file": "06-IoT-and-Enterprise-Architecture-Synergy-Driving-Industrial-P.md"
+  },
+  "https://arxiv.org/abs/2612.09115": {
+   "first_seen": "2026-12-09T10:00:19.350620+08:00",
+   "sha256": "3a98e0041574af7038679a7eae7537762b2255ca67adf6fb77182d0ef6e2ec94",
+   "file": "07-SPECPLC-Hardware-Aware-Safety-Specification-Generation-and-V.md"
   }
  },
  "runs": [
@@ -1104,6 +1139,14 @@
    "shortlist": 9,
    "downloaded": 8,
    "bytes": 932532
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-09T10:00:19.350620+08:00",
+   "candidates": 60,
+   "shortlist": 7,
+   "downloaded": 7,
+   "bytes": 392841
   }
  ]
 }

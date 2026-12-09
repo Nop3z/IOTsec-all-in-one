@@ -97,22 +97,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > 固件、协议、APP 与遥控链路
 
-- [无人机安全简介](https://payatu.com/blog/flying-securely-an-introduction-to-drone-security/)
-- [DJI Mavic 3 固件研究（Part 1）](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-1-firmware-analysis)
-- [DJI Mavic 3 固件研究（Part 2）](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-2-vulnerability-analysis)
-- [DJI RM500 遥控器提权漏洞](https://icanhack.nl/blog/dji-rm500-privilege-escalation/)
-- [无人机常见攻击方式](https://www.anquanke.com/post/id/82761)
-- [DroneSploit 渗透测试框架](https://github.com/dhondta/dronesploit)
-- [通过 Wireshark 解析无人机数据包](https://hackernoon.com/lang/zh/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%95%B0%E6%8D%AE%E5%8C%85%E8%A7%A3%E5%89%96%E4%BD%BF%E7%94%A8-wireshark-%E5%AF%B9%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%9B%E8%A1%8C%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B)
 - [绿盟 2023 无人机安全报告](https://book.yunzhan365.com/tkgd/ghoo/mobile/index.html)
 - [绿盟 2024 无人机安全报告](https://book.yunzhan365.com/tkgd/gmpv/mobile/index.html)
-- [某无人机APP逆向分析](https://v5le0n9.github.io/posts/ac4cb042.html)
-- [某无人机漏洞挖掘](https://v5le0n9.github.io/posts/8a5081f6.html)
-- [315晚会报道的无人机是怎么被劫持的？](https://security.tencent.com/index.php/blog/msg/103)
 - [针对基于mavlink协议的无人机进行攻击](https://mp.weixin.qq.com/s/HfFqgQcgOyA_rmb3UFXhww)
 - [无人机mavlink中间人攻击](https://mp.weixin.qq.com/s/gfzdWSlzBkc14fvG1n36Cg)
 - [无人机MAVLINK协议安全剖析](https://mp.weixin.qq.com/s/WEivJpxTBSVcmAa5QvvDxQ)
-- [攻防速写｜击穿DJI大疆控制设备的致命漏洞](https://www.ctfiot.com/232771.html)
 - [基于模糊测试的小型多旋翼无人机漏洞分析](https://xz.aliyun.com/course-view?id=11)
 - [315 晚会曝光：大疆无人机被劫持始末](articles/无人机/2016-03-15-315-晚会曝光-大疆无人机被劫持始末.md) · [原文](https://www.leiphone.com/category/zixun/aeqQVEI2hvyRBPDh.html)
 - [DJI Mavic 3 固件研究（Part 1）：固件提取与架构分析](articles/无人机/2023-01-01-DJI-Mavic-3-固件研究-Part-1-固件提取与架构分析.md) · [原文](https://www.nozominetworks.com/blog/dji-mavic-3-drone-research-part-1-firmware-analysis)
@@ -131,7 +120,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 **论文 / 理论综述**
 
-- [针对 DJI 无人机的安全研究（NDSS 2023）](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f217_paper.pdf)
 - [几种小型UAV安全漏洞研究](https://ndxb.imu.edu.cn/__local/8/16/3D/02E8C65FA6BC939DC5776397BCE_8849FAC7_67446D.pdf)
 - [针对 DJI 无人机的安全研究（NDSS 2023 论文）](articles/无人机/2023-02-27-针对-DJI-无人机的安全研究-NDSS-2023-论文.md) · [原文](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f217_paper.pdf)
 
