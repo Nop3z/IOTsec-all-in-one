@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 318 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 326 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-09 | 2024-01-01 | 无人机 | [攻防速写｜击穿 DJI 大疆控制设备的致命漏洞](https://www.ctfiot.com/232771.html) | [md](articles/无人机/2024-01-01-攻防速写-击穿-DJI-大疆控制设备的致命漏洞.md) | CTF IoT |
+| 2026-12-09 | 2023-02-27 | 无人机 | [针对 DJI 无人机的安全研究（NDSS 2023 论文）](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f217_paper.pdf) | [md](articles/无人机/2023-02-27-针对-DJI-无人机的安全研究-NDSS-2023-论文.md) | NDSS 2023 |
+| 2026-12-09 | 2022-06-01 | 无人机 | [某无人机漏洞挖掘实录：从接口到控制链路](https://v5le0n9.github.io/posts/8a5081f6.html) | [md](articles/无人机/2022-06-01-某无人机漏洞挖掘实录-从接口到控制链路.md) | v5le0n9 |
+| 2026-12-09 | 2022-01-01 | 无人机 | [无人机安全简介：攻击面、通信链路与研究入口](https://payatu.com/blog/flying-securely-an-introduction-to-drone-security/) | [md](articles/无人机/2022-01-01-无人机安全简介-攻击面-通信链路与研究入口.md) | Payatu |
+| 2026-12-09 | 2022-01-01 | 无人机 | [某无人机 APP 逆向分析：从移动端打进设备链路](https://v5le0n9.github.io/posts/ac4cb042.html) | [md](articles/无人机/2022-01-01-某无人机-APP-逆向分析-从移动端打进设备链路.md) | v5le0n9 |
+| 2026-12-09 | 2020-01-01 | 无人机 | [用 Wireshark 解析无人机数据包：图传/遥控链路的逆向入门](https://hackernoon.com/lang/zh/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%95%B0%E6%8D%AE%E5%8C%85%E8%A7%A3%E5%89%96%E4%BD%BF%E7%94%A8-wireshark-%E5%AF%B9%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%9B%E8%A1%8C%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B) | [md](articles/无人机/2020-01-01-用-Wireshark-解析无人机数据包-图传-遥控链路的逆向入门.md) | HackerNoon |
+| 2026-12-09 | 2019-01-01 | 无人机 | [无人机常见攻击方式：从信号干扰到协议劫持](https://www.anquanke.com/post/id/82761) | [md](articles/无人机/2019-01-01-无人机常见攻击方式-从信号干扰到协议劫持.md) | 安全客 |
+| 2026-12-09 | 2016-03-16 | 无人机 | [315 晚会报道的无人机是怎么被劫持的？](https://security.tencent.com/index.php/blog/msg/103) | [md](articles/无人机/2016-03-16-315-晚会报道的无人机是怎么被劫持的.md) | 腾讯安全 |
 | 2026-12-08 | 2025-08-11 | 智能家居 | [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](https://media.ccc.de/v/why2025-101-hacking-the-aeotec-smart-hub-the-little-hub-that-could) | [md](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) | why2025 |
 | 2026-12-08 | 2023-01-01 | 智能家居 | [Hack the Channel：DVB 接收机安全深度分析](https://www.synacktiv.com/en/publications/hack-the-channel-a-deep-dive-into-dvb-receiver-security) | [md](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) | Synacktiv |
 | 2026-12-08 | 2022-07-26 | 智能家居 | [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](https://media.ccc.de/v/mch2022-191-a-smart-light-hacking-journey) | [md](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) | mch2022 |
