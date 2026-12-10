@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 326 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 333 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too) | [md](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) | EMF 2026 |
+| 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf) | [md](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) | Black Hat Asia 2025 |
+| 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](https://media.ccc.de/v/camp2023-57024-horror_stories_from_the_automotive_industry) | [md](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) | camp2023 |
+| 2026-12-10 | 2022-07-24 | 车机 | [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](https://media.ccc.de/v/mch2022-252-a-brief-history-of-automotive-insecurities) | [md](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) | mch2022 |
+| 2026-12-10 | 2018-07-01 | 车机 | [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](https://sector7.computest.nl/post/2018-07-mib/) | [md](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) | Sector7 |
+| 2026-12-10 | 2018-01-01 | 车机 | [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf) | [md](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) | Tencent KeenLab |
+| 2026-12-10 | 2017-08-05 | 车机 | [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](https://media.ccc.de/v/SHA2017-168-automotive_microcontrollers_safety_security) | [md](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) | SHA2017 |
 | 2026-12-09 | 2024-01-01 | 无人机 | [攻防速写｜击穿 DJI 大疆控制设备的致命漏洞](https://www.ctfiot.com/232771.html) | [md](articles/无人机/2024-01-01-攻防速写-击穿-DJI-大疆控制设备的致命漏洞.md) | CTF IoT |
 | 2026-12-09 | 2023-02-27 | 无人机 | [针对 DJI 无人机的安全研究（NDSS 2023 论文）](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f217_paper.pdf) | [md](articles/无人机/2023-02-27-针对-DJI-无人机的安全研究-NDSS-2023-论文.md) | NDSS 2023 |
 | 2026-12-09 | 2022-06-01 | 无人机 | [某无人机漏洞挖掘实录：从接口到控制链路](https://v5le0n9.github.io/posts/8a5081f6.html) | [md](articles/无人机/2022-06-01-某无人机漏洞挖掘实录-从接口到控制链路.md) | v5le0n9 |

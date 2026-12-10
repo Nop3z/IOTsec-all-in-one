@@ -11,8 +11,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 34 |
-| [车机](#车机) | 16 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
+| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
+| [车机](#车机) | 23 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 19 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 326 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 333 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,13 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) |
+| 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) |
+| 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) |
+| 2026-12-10 | 2022-07-24 | 车机 | [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) |
+| 2026-12-10 | 2018-07-01 | 车机 | [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) |
+| 2026-12-10 | 2018-01-01 | 车机 | [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) |
+| 2026-12-10 | 2017-08-05 | 车机 | [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) |
 | 2026-12-09 | 2024-01-01 | 无人机 | [攻防速写｜击穿 DJI 大疆控制设备的致命漏洞](articles/无人机/2024-01-01-攻防速写-击穿-DJI-大疆控制设备的致命漏洞.md) |
 | 2026-12-09 | 2023-02-27 | 无人机 | [针对 DJI 无人机的安全研究（NDSS 2023 论文）](articles/无人机/2023-02-27-针对-DJI-无人机的安全研究-NDSS-2023-论文.md) |
 | 2026-12-09 | 2022-06-01 | 无人机 | [某无人机漏洞挖掘实录：从接口到控制链路](articles/无人机/2022-06-01-某无人机漏洞挖掘实录-从接口到控制链路.md) |
@@ -51,13 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-09 | 2019-01-01 | 无人机 | [无人机常见攻击方式：从信号干扰到协议劫持](articles/无人机/2019-01-01-无人机常见攻击方式-从信号干扰到协议劫持.md) |
 | 2026-12-09 | 2016-03-16 | 无人机 | [315 晚会报道的无人机是怎么被劫持的？](articles/无人机/2016-03-16-315-晚会报道的无人机是怎么被劫持的.md) |
 | 2026-12-08 | 2025-08-11 | 智能家居 | [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) |
-| 2026-12-08 | 2023-01-01 | 智能家居 | [Hack the Channel：DVB 接收机安全深度分析](articles/智能家居/2023-01-01-Hack-the-Channel-DVB-接收机安全深度分析.md) |
-| 2026-12-08 | 2022-07-26 | 智能家居 | [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) |
-| 2026-12-08 | 2022-01-01 | 智能家居 | [Pwning Millions of Smart Weighing Machines：API 与硬件双路攻破体脂秤](articles/智能家居/2022-01-01-Pwning-Millions-of-Smart-Weighing-Machines-API-与硬件双路攻破体脂秤.md) |
-| 2026-12-08 | 2018-01-01 | 智能家居 | [谷歌智能音箱安全分析：从语音助手设备到云端链路](articles/智能家居/2018-01-01-谷歌智能音箱安全分析-从语音助手设备到云端链路.md) |
-| 2026-12-08 | 2017-12-27 | 智能家居 | [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) |
-| 2026-12-08 | 2015-04-14 | 协议安全 | [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) |
-| 2026-12-07 | 2026-09-13 | 固件解密 | [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -141,11 +141,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Xiaomi 滑板车产品谱系指南：哪些型号能刷、为什么](articles/车机/2026-11-25-Xiaomi-滑板车产品谱系指南-哪些型号能刷-为什么.md) · [原文](https://robocoffee.de/?p=424)
 - [Pwn My Ride：用一个 AirPlay SDK 漏洞越狱 CarPlay 车机](articles/车机/2025-11-26-Pwn-My-Ride-用一个-AirPlay-SDK-漏洞越狱-CarPlay-车机.md) · [原文](https://media.ccc.de/v/god2025-56485-pwn-my-ride-jailbreaking-c)
 - [无钥匙进入的接力攻击：现代汽车 PKE/PKES 系统的中继攻击（eprint 2010/332）](articles/车机/2010-06-01-无钥匙进入的接力攻击-现代汽车-PKE-PKES-系统的中继攻击-eprint-2010-332.md) · [原文](https://eprint.iacr.org/2010/332)
+- [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) · [原文](https://sector7.computest.nl/post/2018-07-mib/)
+- [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) · [原文](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf)
+- [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) · [原文](https://media.ccc.de/v/SHA2017-168-automotive_microcontrollers_safety_security)
+- [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) · [原文](https://media.ccc.de/v/camp2023-57024-horror_stories_from_the_automotive_industry)
+- [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-252-a-brief-history-of-automotive-insecurities)
+- [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too)
 
 **论文 / 理论综述**
 
 - [腾讯科恩实验室对奔驰梅赛德斯车机研究](https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf)
 - [Automotive HSMs - Architectural Challenges and Security Implications](articles/车机/2026-08-25-Automotive-HSMs-Architectural-Challenges-and-Security-Implic.md) · [原文](http://arxiv.org/abs/2608.25216v1)
+- [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) · [原文](https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf)
 
 ## 充电桩
 
@@ -665,6 +672,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-10 · 2026-W75
+
+- [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) —— 车机
+- [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) —— 车机
+- [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) —— 车机
+- [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) —— 车机
+- [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) —— 车机
+- [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) —— 车机
+- [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) —— 车机
 
 ### 2026-12-09 · 2026-W74
 
