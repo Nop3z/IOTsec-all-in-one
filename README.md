@@ -12,9 +12,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 23 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
+| [车机](#车机) | 20 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 19 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 15 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 333 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 334 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-10 | 2026-12-09 | 智能家居 | [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) |
 | 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) |
 | 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) |
 | 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) |
@@ -57,7 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-09 | 2020-01-01 | 无人机 | [用 Wireshark 解析无人机数据包：图传/遥控链路的逆向入门](articles/无人机/2020-01-01-用-Wireshark-解析无人机数据包-图传-遥控链路的逆向入门.md) |
 | 2026-12-09 | 2019-01-01 | 无人机 | [无人机常见攻击方式：从信号干扰到协议劫持](articles/无人机/2019-01-01-无人机常见攻击方式-从信号干扰到协议劫持.md) |
 | 2026-12-09 | 2016-03-16 | 无人机 | [315 晚会报道的无人机是怎么被劫持的？](articles/无人机/2016-03-16-315-晚会报道的无人机是怎么被劫持的.md) |
-| 2026-12-08 | 2025-08-11 | 智能家居 | [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -127,8 +127,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > 车机、ECU、CAN 总线与整车攻击面
 
-- [大众 MMX 车机漏洞分析](https://sector7.computest.nl/post/2018-07-mib/)
-- [Black Hat Asia 2025：日产 Leaf 远程利用](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf)
 - [Mercedes 防盗器 ECU 过压毛刺：短暂恢复被熔断的 JTAG](articles/车机/2025-06-01-Mercedes-防盗器-ECU-过压毛刺-短暂恢复被熔断的-JTAG.md) · [原文](https://troopers.de/troopers25/talks/et37yq/)
 - [MC9S12/HCS12 复位安全评估窗口毛刺：解锁 BDM 读全片 flash](articles/车机/2026-11-14-MC9S12-HCS12-复位安全评估窗口毛刺-解锁-BDM-读全片-flash.md) · [原文](https://github.com/wichers/mc9s12-voltage-glitch-attack)
 - [Remote Attack to Tesla Model S：从 Wi-Fi 到 CAN 总线的远程控制（KeenLab 2016）](articles/车机/2016-09-19-Remote-Attack-to-Tesla-Model-S-从-Wi-Fi-到-CAN-总线的远程控制-KeenLab.md) · [原文](https://keenlab.tencent.com/en/2016/09/19/Keen-Security-Lab-of-Tencent-Car-Hacking-Research-Remote-Attack-to-Tesla-Cars/)
@@ -150,7 +148,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 **论文 / 理论综述**
 
-- [腾讯科恩实验室对奔驰梅赛德斯车机研究](https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf)
 - [Automotive HSMs - Architectural Challenges and Security Implications](articles/车机/2026-08-25-Automotive-HSMs-Architectural-Challenges-and-Security-Implic.md) · [原文](http://arxiv.org/abs/2608.25216v1)
 - [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) · [原文](https://keenlab.tencent.com/en/whitepapers/Mercedes_Benz_Security_Research_Report_Final.pdf)
 
@@ -275,6 +272,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Unleash your smart-home devices：扫地机器人数据流与本地化改造（34C3）](articles/智能家居/2017-12-27-Unleash-your-smart-home-devices-扫地机器人数据流与本地化改造-34C3.md) · [原文](https://media.ccc.de/v/34c3-9147-unleash_your_smart-home_devices_vacuum_cleaning_robot_hacking)
 - [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-191-a-smart-light-hacking-journey)
 - [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) · [原文](https://media.ccc.de/v/why2025-101-hacking-the-aeotec-smart-hub-the-little-hub-that-could)
+- [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) · [原文](https://arxiv.org/abs/2612.12917)
 
 ## 机器人
 
@@ -672,6 +670,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-10 · 2026-W50
+
+- [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) —— 智能家居
 
 ### 2026-12-10 · 2026-W75
 

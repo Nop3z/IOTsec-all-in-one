@@ -929,6 +929,56 @@
    "first_seen": "2026-12-09T10:00:19.350620+08:00",
    "sha256": "3a98e0041574af7038679a7eae7537762b2255ca67adf6fb77182d0ef6e2ec94",
    "file": "07-SPECPLC-Hardware-Aware-Safety-Specification-Generation-and-V.md"
+  },
+  "https://arxiv.org/abs/2612.13651": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "ff12fce16364df3828053fe4a37a3afd8405c01bd1ffc56eac5c3d4a18c437d3",
+   "file": "01-ARGOT-Detecting-Zero-Day-Vulnerabilities-via-Natural-Languag.md"
+  },
+  "https://arxiv.org/abs/2612.12917": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "1e5e1f67dd4a960c6d73b36d8bed54e6bdb6ff46c9503f65a5d813c2ebdb2bf7",
+   "file": "02-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-290": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "f797a1133e9297c292a5c8e080aecd071fcfa47833ffb3e49955fbb894b9fc3f",
+   "file": "03-Authentication-bypass-in-administrative-interface.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-292": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "5773a0c0a226cb4ba33655b6fce10d49aab59925e2e5bf3a0cbc5f0e7d5f39e3",
+   "file": "04-Concurrent-execution-using-shared-resource-with-improper-syn.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-288": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "5144dadbdabf49e9164b782e5b951de1c7f6762877a88eb9ae6d27b46084bf2e",
+   "file": "05-Denial-of-service-in-the-SSLVPN.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-291": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "7488db71543c05e6cab002756c47fbc12ce36110f6912a111bdc3215db8b0d58",
+   "file": "06-Missing-release-of-memory-after-effective-lifetime-in-iked.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-280": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "4024639a7e694bb4d20d8d38a865fbb409fbd9781903006c79f7ce44d8880da0",
+   "file": "07-Path-confusion-vulnerability-in-GUI.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-287": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "3aab4fdcc380f9fb1725fab5d773fd491fd0092347cc49e59536f817f8105679",
+   "file": "08-Session-Hijacking-via-Global-Scope-Override-in-SSLVPN-Portal.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-296": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "05ba2f292734e1888a6381cd9bdb51efadd236be3a0b4b786312143ab31096e2",
+   "file": "09-Weak-password-recovery-mechanism-for-forgotten-password.md"
+  },
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
+   "first_seen": "2026-12-10T10:00:19.209312+08:00",
+   "sha256": "d6e68e5904483ccf9b7878683e87cbe38ac7355be3d99dfcbb2425904898844f",
+   "file": "10-CVE-2026-142748-NemesIIS-and-CVE-2026-145705-IIS2Bleed.md"
   }
  },
  "runs": [
@@ -1147,6 +1197,14 @@
    "shortlist": 7,
    "downloaded": 7,
    "bytes": 392841
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-10T10:00:19.209312+08:00",
+   "candidates": 100,
+   "shortlist": 15,
+   "downloaded": 10,
+   "bytes": 860809
   }
  ]
 }

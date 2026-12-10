@@ -1,9 +1,10 @@
 # 文章快照索引
 
-共 333 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 334 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-10 | 2026-12-09 | 智能家居 | [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](https://arxiv.org/abs/2612.12917) | [md](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) | arXiv cs.CR |
 | 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too) | [md](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) | EMF 2026 |
 | 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf) | [md](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) | Black Hat Asia 2025 |
 | 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](https://media.ccc.de/v/camp2023-57024-horror_stories_from_the_automotive_industry) | [md](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) | camp2023 |
