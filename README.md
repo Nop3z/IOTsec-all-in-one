@@ -16,14 +16,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 21 | [硬件钱包](#硬件钱包) | 13 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 36 |
+| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 37 |
 | [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 342 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 344 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-11 | 2026-12-10 | 协议安全 | [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) |
+| 2026-12-11 | 2026-12-10 | 固件解密 | [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) |
 | 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) |
 | 2026-12-11 | 2025-01-01 | 协议安全 | [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) |
 | 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) |
@@ -56,8 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) |
 | 2026-12-10 | 2022-07-24 | 车机 | [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) |
 | 2026-12-10 | 2018-07-01 | 车机 | [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) |
-| 2026-12-10 | 2018-01-01 | 车机 | [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) |
-| 2026-12-10 | 2017-08-05 | 车机 | [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -407,8 +407,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > 蓝牙、无线电与通用协议栈
 
-- [DNSpooq系列漏洞分析与复现](https://www.venustech.com.cn/new_type/aqldfx/20210201/22352.html)
-- [Bluetooth-Attacks-CVE-2025-27840](https://github.com/demining/Bluetooth-Attacks-CVE-2025-27840)
 - [无线电安全攻防之蓝牙协议栈技术初探](https://mp.weixin.qq.com/s/OTSwW2E1BRHYuGg1XxAC8g)
 - [Dragonblood：WPA3 Dragonfly 握手的侧信道与降级攻击](articles/协议安全/2019-04-10-Dragonblood-WPA3-Dragonfly-握手的侧信道与降级攻击.md) · [原文](https://wpa3.mathyvanhoef.com/)
 - [Fastlane：Apple AirDrop 的协议逆向与攻击分析（USENIX Security 2021）](articles/协议安全/2021-08-11-Fastlane-Apple-AirDrop-的协议逆向与攻击分析-USENIX-Security-2021.md) · [原文](https://www.usenix.org/conference/usenixsecurity21/presentation/stute)
@@ -428,6 +426,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) · [原文](https://media.ccc.de/v/33c3-7945-decoding_the_lora_phy)
 - [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) · [原文](https://media.ccc.de/v/eh19-163-iot-6lowpan-coap-ble-rpl-dtls)
 - [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2206-mqtt)
+
+**论文 / 理论综述**
+
+- [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) · [原文](https://arxiv.org/abs/2612.15408)
 
 ## 硬件钱包
 
@@ -541,6 +543,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 **论文 / 理论综述**
 
 - [DrayTek 固件解密分析](https://www.hexacon.fr/slides/hexacon_draytek_2022_final.pdf)
+- [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) · [原文](https://arxiv.org/abs/2612.14384)
 
 ## 故障注入
 
@@ -678,6 +681,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-11 · 2026-W50
+
+- [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) —— 固件解密
+- [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) —— 协议安全
 
 ### 2026-12-11 · 2026-W76
 

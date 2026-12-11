@@ -1,9 +1,11 @@
 # 文章快照索引
 
-共 342 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 344 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-11 | 2026-12-10 | 协议安全 | [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](https://arxiv.org/abs/2612.15408) | [md](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) | arXiv cs.CR |
+| 2026-12-11 | 2026-12-10 | 固件解密 | [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](https://arxiv.org/abs/2612.14384) | [md](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) | arXiv cs.CR |
 | 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](https://media.ccc.de/v/eh23-no-magic-just-modbus-einfuehrung-in-die-ot-sicherheit) | [md](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) | eh23 |
 | 2026-12-11 | 2025-01-01 | 协议安全 | [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](https://github.com/demining/Bluetooth-Attacks-CVE-2025-27840) | [md](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) | demining (GitHub) |
 | 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](https://media.ccc.de/v/38c3-hacker-s-guide-to-meshtastic-off-grid-encrypted-lora-meshnets-for-cheap) | [md](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) | 38C3 |

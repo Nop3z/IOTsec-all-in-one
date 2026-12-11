@@ -979,6 +979,56 @@
    "first_seen": "2026-12-10T10:00:19.209312+08:00",
    "sha256": "d6e68e5904483ccf9b7878683e87cbe38ac7355be3d99dfcbb2425904898844f",
    "file": "10-CVE-2026-142748-NemesIIS-and-CVE-2026-145705-IIS2Bleed.md"
+  },
+  "https://arxiv.org/abs/2612.14384": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "76eb57e136e3b05da55da5f33912bb18eb7791bbc54487d6a773e08dfe86e78c",
+   "file": "01-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md"
+  },
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "289622875818ee5e199eba519f074a98d36642b0a0bc0ea29e664164278add52",
+   "file": "02-Microsoft-Releases-Update-to-Address-CVE-2026-105519.md"
+  },
+  "https://arxiv.org/abs/2612.15408": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "9f33b17904adc16d7678493dd0df20856439fec1429988b7096fc5b74ad03909",
+   "file": "03-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md"
+  },
+  "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "6e1d616d8bd52ac9046e0d72e2d6c79f0e03289a0de59cf1a0b2aafa7a8cb3ac",
+   "file": "05-The-December-2026-Security-Update-Review.md"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-289": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "01882d3b802c769b0f9146d53b0f7d22cd52c6cd7c6c664be16272f6c6d23a97",
+   "file": "06-Out-of-Bound-Write-in-capwap.md"
+  },
+  "https://arxiv.org/abs/2612.15320": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "004d2ec74d475402ed39717829c8f1d15ff18fe960eb88da251dbd9cc70735eb",
+   "file": "07-Anomalous-API-Request-Detection-using-LLM-Assisted-Factorize.md"
+  },
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "704c23d6d983b7ac52074cb6e0dbccf02bfe42cfcfb593f07f602ac30e6073f8",
+   "file": "08-Zero-Trust-Is-Not-Enough-for-AI-Security-How-Agents-Fail-Tog.md"
+  },
+  "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "cc10af0db1af2cb5105b3a1e0e49217953efee2e6a74fb6c4ddb8b89ce5c2f13",
+   "file": "09-Caspian-Raven-Targets-Energy-and-Defense-Across-the-Caucasus.md"
+  },
+  "https://blogs.cisco.com/security/cisco-doubles-down-on-identity/": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "68cc2f65d41f438e35cfd303f9ba79c356d443d6cfc080d87de079ccaca42454",
+   "file": "10-How-Cisco-doubled-down-on-identity-security-in-2026.md"
+  },
+  "https://blogs.cisco.com/security/cisco-secure-access-and-amazon-vpc-sse-connect/": {
+   "first_seen": "2026-12-11T10:00:23.195682+08:00",
+   "sha256": "960ad5678576d4b62866e1221f0b24bf4e90355e0c99c06f11cf9d762ce56b57",
+   "file": "11-Secure-Connectivity-Cisco-Secure-Access-and-Amazon-VPC-SSE-c.md"
   }
  },
  "runs": [
@@ -1205,6 +1255,14 @@
    "shortlist": 15,
    "downloaded": 10,
    "bytes": 860809
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-11T10:00:23.195682+08:00",
+   "candidates": 107,
+   "shortlist": 15,
+   "downloaded": 10,
+   "bytes": 1405175
   }
  ]
 }
