@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 334 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 342 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](https://media.ccc.de/v/eh23-no-magic-just-modbus-einfuehrung-in-die-ot-sicherheit) | [md](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) | eh23 |
+| 2026-12-11 | 2025-01-01 | 协议安全 | [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](https://github.com/demining/Bluetooth-Attacks-CVE-2025-27840) | [md](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) | demining (GitHub) |
+| 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](https://media.ccc.de/v/38c3-hacker-s-guide-to-meshtastic-off-grid-encrypted-lora-meshnets-for-cheap) | [md](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) | 38C3 |
+| 2026-12-11 | 2022-07-23 | 工业控制 | [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](https://media.ccc.de/v/mch2022-294-ics-stands-for-insecure-control-systems) | [md](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) | mch2022 |
+| 2026-12-11 | 2021-02-01 | 协议安全 | [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](https://www.venustech.com.cn/new_type/aqldfx/20210201/22352.html) | [md](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) | 启明星辰 |
+| 2026-12-11 | 2019-04-20 | 协议安全 | [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](https://media.ccc.de/v/eh19-163-iot-6lowpan-coap-ble-rpl-dtls) | [md](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) | eh19 |
+| 2026-12-11 | 2018-08-26 | 协议安全 | [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](https://media.ccc.de/v/froscon2018-2206-mqtt) | [md](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) | FrOSCon 2018 |
+| 2026-12-11 | 2016-12-29 | 协议安全 | [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](https://media.ccc.de/v/33c3-7945-decoding_the_lora_phy) | [md](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) | 33C3 |
 | 2026-12-10 | 2026-12-09 | 智能家居 | [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](https://arxiv.org/abs/2612.12917) | [md](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) | arXiv cs.CR |
 | 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too) | [md](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) | EMF 2026 |
 | 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf) | [md](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) | Black Hat Asia 2025 |

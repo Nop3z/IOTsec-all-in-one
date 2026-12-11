@@ -15,8 +15,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 20 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 6 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 15 | [硬件钱包](#硬件钱包) | 13 |
+| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 21 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 334 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 342 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) |
+| 2026-12-11 | 2025-01-01 | 协议安全 | [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) |
+| 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) |
+| 2026-12-11 | 2022-07-23 | 工业控制 | [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) |
+| 2026-12-11 | 2021-02-01 | 协议安全 | [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) |
+| 2026-12-11 | 2019-04-20 | 协议安全 | [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) |
+| 2026-12-11 | 2018-08-26 | 协议安全 | [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) |
+| 2026-12-11 | 2016-12-29 | 协议安全 | [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) |
 | 2026-12-10 | 2026-12-09 | 智能家居 | [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) |
 | 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) |
 | 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) |
@@ -50,14 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-10 | 2018-07-01 | 车机 | [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) |
 | 2026-12-10 | 2018-01-01 | 车机 | [腾讯科恩实验室：奔驰梅赛德斯车机安全研究](articles/车机/2018-01-01-腾讯科恩实验室-奔驰梅赛德斯车机安全研究.md) |
 | 2026-12-10 | 2017-08-05 | 车机 | [Automotive microcontrollers：安全 ≠ 功能安全（SHA2017）](articles/车机/2017-08-05-Automotive-microcontrollers-安全-功能安全-SHA2017.md) |
-| 2026-12-09 | 2024-01-01 | 无人机 | [攻防速写｜击穿 DJI 大疆控制设备的致命漏洞](articles/无人机/2024-01-01-攻防速写-击穿-DJI-大疆控制设备的致命漏洞.md) |
-| 2026-12-09 | 2023-02-27 | 无人机 | [针对 DJI 无人机的安全研究（NDSS 2023 论文）](articles/无人机/2023-02-27-针对-DJI-无人机的安全研究-NDSS-2023-论文.md) |
-| 2026-12-09 | 2022-06-01 | 无人机 | [某无人机漏洞挖掘实录：从接口到控制链路](articles/无人机/2022-06-01-某无人机漏洞挖掘实录-从接口到控制链路.md) |
-| 2026-12-09 | 2022-01-01 | 无人机 | [无人机安全简介：攻击面、通信链路与研究入口](articles/无人机/2022-01-01-无人机安全简介-攻击面-通信链路与研究入口.md) |
-| 2026-12-09 | 2022-01-01 | 无人机 | [某无人机 APP 逆向分析：从移动端打进设备链路](articles/无人机/2022-01-01-某无人机-APP-逆向分析-从移动端打进设备链路.md) |
-| 2026-12-09 | 2020-01-01 | 无人机 | [用 Wireshark 解析无人机数据包：图传/遥控链路的逆向入门](articles/无人机/2020-01-01-用-Wireshark-解析无人机数据包-图传-遥控链路的逆向入门.md) |
-| 2026-12-09 | 2019-01-01 | 无人机 | [无人机常见攻击方式：从信号干扰到协议劫持](articles/无人机/2019-01-01-无人机常见攻击方式-从信号干扰到协议劫持.md) |
-| 2026-12-09 | 2016-03-16 | 无人机 | [315 晚会报道的无人机是怎么被劫持的？](articles/无人机/2016-03-16-315-晚会报道的无人机是怎么被劫持的.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -316,6 +316,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [发电厂汽轮机控制系统的不安全本质（36C3）](articles/工业控制/2019-12-28-发电厂汽轮机控制系统的不安全本质-36C3.md) · [原文](https://media.ccc.de/v/36c3-10689-on_the_insecure_nature_of_turbine_control_systems_in_power_generation)
 - [BlinkenCity：用长波无线电遥控路灯与发电厂（38C3）](articles/工业控制/2024-12-28-BlinkenCity-用长波无线电遥控路灯与发电厂-38C3.md) · [原文](https://media.ccc.de/v/38c3-blinkencity-radio-controlling-street-lamps-and-power-plants)
 - [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) · [原文](https://media.ccc.de/v/32c3-7490-the_great_train_cyber_robbery)
+- [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) · [原文](https://media.ccc.de/v/eh23-no-magic-just-modbus-einfuehrung-in-die-ot-sicherheit)
+- [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) · [原文](https://media.ccc.de/v/mch2022-294-ics-stands-for-insecure-control-systems)
 
 ## 芯片安全
 
@@ -420,6 +422,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Dissecting Broadcom Bluetooth：从固件补丁到远程利用（35C3）](articles/协议安全/2018-12-30-Dissecting-Broadcom-Bluetooth-从固件补丁到远程利用-35C3.md) · [原文](https://media.ccc.de/v/35c3-9498-dissecting_broadcom_bluetooth)
 - [No PoC? No Fix!：蓝牙安全里的一段糟心事（DiVOC）](articles/协议安全/2020-04-11-No-PoC-No-Fix-蓝牙安全里的一段糟心事-DiVOC.md) · [原文](https://media.ccc.de/v/DiVOC-7-no_poc_no_fix_a_sad_story_about_bluetooth_security)
 - [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) · [原文](https://media.ccc.de/v/dg50-ZigBee)
+- [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) · [原文](https://www.venustech.com.cn/new_type/aqldfx/20210201/22352.html)
+- [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) · [原文](https://github.com/demining/Bluetooth-Attacks-CVE-2025-27840)
+- [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) · [原文](https://media.ccc.de/v/38c3-hacker-s-guide-to-meshtastic-off-grid-encrypted-lora-meshnets-for-cheap)
+- [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) · [原文](https://media.ccc.de/v/33c3-7945-decoding_the_lora_phy)
+- [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) · [原文](https://media.ccc.de/v/eh19-163-iot-6lowpan-coap-ble-rpl-dtls)
+- [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2206-mqtt)
 
 ## 硬件钱包
 
@@ -670,6 +678,17 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-11 · 2026-W76
+
+- [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) —— 协议安全
+- [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) —— 协议安全
+- [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) —— 工业控制
+- [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) —— 工业控制
+- [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) —— 协议安全
+- [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) —— 协议安全
+- [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) —— 协议安全
+- [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) —— 协议安全
 
 ### 2026-12-10 · 2026-W50
 
