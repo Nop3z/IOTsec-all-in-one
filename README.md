@@ -376,10 +376,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > NFC / MIFARE / 智能卡
 
-- [身边的智能卡安全么？——IC卡安全性初探](https://xz.aliyun.com/news/8265?time__1311=YqUxg7iQoDqQqGNKQrDnBCFG%3D%3DMGO3rD&u_atoken=2605ac6da9572677f351f83015d5ebad&u_asig=1a0c399817433461047984986e0046)
 - [IC卡加密方式和基本常识](https://mp.weixin.qq.com/s/MC_gsU3lbOUfmkfKK_0RTQ)
-- [RFID 射频卡安全梳理](https://stdio.io/1345)
-- [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](https://blog.lyc8503.net/post/reverse-nju-cpu-card/)
 - [反向工程密码学 RFID 标签：MIFARE Classic 的 Crypto-1 被完整攻破（USENIX Security 2008）](articles/RFID/2008-07-31-反向工程密码学-RFID-标签-MIFARE-Classic-的-Crypto-1-被完整攻破-USENIX-Secur.md) · [原文](https://www.usenix.org/legacy/event/sec08/tech/nohl.html)
 - [NFCGate：用两台安卓手机做 NFC 中继、篡改与 UID 克隆（EH2017）](articles/RFID/2017-04-14-NFCGate-用两台安卓手机做-NFC-中继-篡改与-UID-克隆-EH2017.md) · [原文](https://media.ccc.de/v/EH2017-8502-nfcgate_-_nfc_security_analysis_with_smartphones)
 - [Proxmark3：RFID 攻防的事实标准硬件与 Iceman 固件](articles/RFID/2019-01-01-Proxmark3-RFID-攻防的事实标准硬件与-Iceman-固件.md) · [原文](https://github.com/RfidResearchGroup/proxmark3)
@@ -400,7 +397,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 **论文 / 理论综述**
 
-- [MIFARE Classic: exposing the static encrypted nonce variant](https://eprint.iacr.org/2024/1275.pdf)
 
 ## WIFI安全
 

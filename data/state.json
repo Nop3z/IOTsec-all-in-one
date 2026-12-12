@@ -1029,6 +1029,21 @@
    "first_seen": "2026-12-11T10:00:23.195682+08:00",
    "sha256": "960ad5678576d4b62866e1221f0b24bf4e90355e0c99c06f11cf9d762ce56b57",
    "file": "11-Secure-Connectivity-Cisco-Secure-Access-and-Amazon-VPC-SSE-c.md"
+  },
+  "https://arxiv.org/abs/2612.15741": {
+   "first_seen": "2026-12-12T10:00:20.087820+08:00",
+   "sha256": "3c8fef3be28c5430287758be5e7e62018380bca9205ed466d4ffd7b9a1a7a834",
+   "file": "02-On-Compressed-Bitstream-Collisions-in-Neural-Image-Compressi.md"
+  },
+  "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero": {
+   "first_seen": "2026-12-12T10:00:20.087820+08:00",
+   "sha256": "51fd900b5e8e7e3b1225488c08c24c85f81e28cd28200b8caa2af416b6d18744",
+   "file": "03-Exploit-Agnostic-WebShell-Detections-How-Rapid7-Caught-Nemes.md"
+  },
+  "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you": {
+   "first_seen": "2026-12-12T10:00:20.087820+08:00",
+   "sha256": "d2a5df8d0c04382e25ece7cb02c1add287c2e1ba23a33154308f289f06ddc688",
+   "file": "04-Post-quantum-Readiness-Starts-With-Visibility-What-Rapid7-Vu.md"
   }
  },
  "runs": [
@@ -1263,6 +1278,14 @@
    "shortlist": 15,
    "downloaded": 10,
    "bytes": 1405175
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-12T10:00:20.087820+08:00",
+   "candidates": 85,
+   "shortlist": 4,
+   "downloaded": 3,
+   "bytes": 1095780
   }
  ]
 }
