@@ -1,9 +1,18 @@
 # 文章快照索引
 
-共 344 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 353 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-12 | 2024-06-01 | RFID | [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](https://media.ccc.de/v/emf2024-80-digital-skeleton-keys-we-ve-got-a-bone-to-pick) | [md](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) | EMF 2024 |
+| 2026-12-12 | 2023-08-19 | RFID | [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](https://media.ccc.de/v/camp2023-57308-curious_case_of_indian_metros) | [md](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) | camp2023 |
+| 2026-12-12 | 2023-01-01 | RFID | [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](https://blog.lyc8503.net/post/reverse-nju-cpu-card/) | [md](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) | blog.lyc8503.net |
+| 2026-12-12 | 2021-01-01 | RFID | [身边的智能卡安全么？——IC 卡安全性初探](https://xz.aliyun.com/news/8265) | [md](articles/RFID/2021-01-01-身边的智能卡安全么-IC-卡安全性初探.md) | 先知社区 |
+| 2026-12-12 | 2019-01-01 | RFID | [RFID 射频卡安全梳理：从低频到高频的攻击面](https://stdio.io/1345) | [md](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) | stdio.io |
+| 2026-12-12 | 2018-12-29 | RFID | [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](https://media.ccc.de/v/35c3-9346-in_soviet_russia_smart_card_hacks_you) | [md](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) | 35C3 |
+| 2026-12-12 | 2018-08-31 | RFID | [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](https://media.ccc.de/v/emf2018-73-cracking-hitag2-crypto) | [md](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) | EMF 2018 |
+| 2026-12-12 | 2018-05-10 | RFID | [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](https://media.ccc.de/v/gpn18-79-rfid-nfc-grundlagen-a-pentesters-perspective) | [md](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) | GPN 2018 |
+| 2026-12-12 | 2007-12-28 | RFID | [Mifare：Nohl 首次公开 MIFARE 芯片的密码学弱点（24C3）](https://media.ccc.de/v/24c3-2378-en-mifare_security) | [md](articles/RFID/2007-12-28-Mifare-Nohl-首次公开-MIFARE-芯片的密码学弱点-24C3.md) | 24C3 |
 | 2026-12-11 | 2026-12-10 | 协议安全 | [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](https://arxiv.org/abs/2612.15408) | [md](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) | arXiv cs.CR |
 | 2026-12-11 | 2026-12-10 | 固件解密 | [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](https://arxiv.org/abs/2612.14384) | [md](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) | arXiv cs.CR |
 | 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](https://media.ccc.de/v/eh23-no-magic-just-modbus-einfuehrung-in-die-ot-sicherheit) | [md](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) | eh23 |

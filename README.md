@@ -15,7 +15,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 20 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 13 |
+| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 22 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 344 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 353 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-12 | 2024-06-01 | RFID | [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) |
+| 2026-12-12 | 2023-08-19 | RFID | [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) |
+| 2026-12-12 | 2023-01-01 | RFID | [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) |
+| 2026-12-12 | 2021-01-01 | RFID | [身边的智能卡安全么？——IC 卡安全性初探](articles/RFID/2021-01-01-身边的智能卡安全么-IC-卡安全性初探.md) |
+| 2026-12-12 | 2019-01-01 | RFID | [RFID 射频卡安全梳理：从低频到高频的攻击面](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) |
+| 2026-12-12 | 2018-12-29 | RFID | [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) |
+| 2026-12-12 | 2018-08-31 | RFID | [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) |
+| 2026-12-12 | 2018-05-10 | RFID | [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) |
+| 2026-12-12 | 2007-12-28 | RFID | [Mifare：Nohl 首次公开 MIFARE 芯片的密码学弱点（24C3）](articles/RFID/2007-12-28-Mifare-Nohl-首次公开-MIFARE-芯片的密码学弱点-24C3.md) |
 | 2026-12-11 | 2026-12-10 | 协议安全 | [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) |
 | 2026-12-11 | 2026-12-10 | 固件解密 | [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) |
 | 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) |
@@ -49,15 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) |
 | 2026-12-11 | 2022-07-23 | 工业控制 | [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) |
 | 2026-12-11 | 2021-02-01 | 协议安全 | [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) |
-| 2026-12-11 | 2019-04-20 | 协议安全 | [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) |
-| 2026-12-11 | 2018-08-26 | 协议安全 | [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) |
-| 2026-12-11 | 2016-12-29 | 协议安全 | [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) |
-| 2026-12-10 | 2026-12-09 | 智能家居 | [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) |
-| 2026-12-10 | 2026-07-19 | 车机 | [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) |
-| 2026-12-10 | 2025-04-01 | 车机 | [Black Hat Asia 2025：日产 Leaf 的远程利用](articles/车机/2025-04-01-Black-Hat-Asia-2025-日产-Leaf-的远程利用.md) |
-| 2026-12-10 | 2023-08-17 | 车机 | [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) |
-| 2026-12-10 | 2022-07-24 | 车机 | [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) |
-| 2026-12-10 | 2018-07-01 | 车机 | [大众 MMX 车机（MIB）漏洞分析：从信息娱乐系统进入车内网络](articles/车机/2018-07-01-大众-MMX-车机-MIB-漏洞分析-从信息娱乐系统进入车内网络.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -388,6 +388,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5479_-_en_-_saal_6_-_201312291215_-_building_a_safe_nfc_ticketing_system_-_bughardy_-_eagle1753)
 - [Attacking NFC mobile phones：早期 NFC 手机服务的安全评估（25C3）](articles/RFID/2008-12-29-Attacking-NFC-mobile-phones-早期-NFC-手机服务的安全评估-25C3.md) · [原文](https://media.ccc.de/v/25c3-2639-en-attacking_nfc_mobile_phones)
 - [MIFARE Classic 静态加密 nonce 变体的攻破（eprint 2024/1275）](articles/RFID/2024-09-01-MIFARE-Classic-静态加密-nonce-变体的攻破-eprint-2024-1275.md) · [原文](https://eprint.iacr.org/2024/1275)
+- [身边的智能卡安全么？——IC 卡安全性初探](articles/RFID/2021-01-01-身边的智能卡安全么-IC-卡安全性初探.md) · [原文](https://xz.aliyun.com/news/8265)
+- [RFID 射频卡安全梳理：从低频到高频的攻击面](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) · [原文](https://stdio.io/1345)
+- [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) · [原文](https://blog.lyc8503.net/post/reverse-nju-cpu-card/)
+- [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) · [原文](https://media.ccc.de/v/emf2024-80-digital-skeleton-keys-we-ve-got-a-bone-to-pick)
+- [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) · [原文](https://media.ccc.de/v/emf2018-73-cracking-hitag2-crypto)
+- [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) · [原文](https://media.ccc.de/v/camp2023-57308-curious_case_of_indian_metros)
+- [Mifare：Nohl 首次公开 MIFARE 芯片的密码学弱点（24C3）](articles/RFID/2007-12-28-Mifare-Nohl-首次公开-MIFARE-芯片的密码学弱点-24C3.md) · [原文](https://media.ccc.de/v/24c3-2378-en-mifare_security)
+- [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) · [原文](https://media.ccc.de/v/35c3-9346-in_soviet_russia_smart_card_hacks_you)
+- [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) · [原文](https://media.ccc.de/v/gpn18-79-rfid-nfc-grundlagen-a-pentesters-perspective)
 
 **论文 / 理论综述**
 
@@ -681,6 +690,18 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-12 · 2026-W77
+
+- [身边的智能卡安全么？——IC 卡安全性初探](articles/RFID/2021-01-01-身边的智能卡安全么-IC-卡安全性初探.md) —— RFID
+- [RFID 射频卡安全梳理：从低频到高频的攻击面](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) —— RFID
+- [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) —— RFID
+- [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) —— RFID
+- [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) —— RFID
+- [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) —— RFID
+- [Mifare：Nohl 首次公开 MIFARE 芯片的密码学弱点（24C3）](articles/RFID/2007-12-28-Mifare-Nohl-首次公开-MIFARE-芯片的密码学弱点-24C3.md) —— RFID
+- [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) —— RFID
+- [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) —— RFID
 
 ### 2026-12-11 · 2026-W50
 
