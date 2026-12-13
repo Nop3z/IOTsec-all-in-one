@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 353 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 361 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](https://xz.aliyun.com/news/17402) | [md](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) | 先知社区 |
+| 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view) | [md](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) | Google Drive |
+| 2026-12-13 | 2021-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](https://voidstarsec.com/blog/brushing-up-part-3) | [md](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) | VoidStar Security |
+| 2026-12-13 | 2021-01-01 | 杂项 | [Secure Hardware Design（MIT 课程）：硬件安全设计基础](https://shd.mit.edu/home/) | [md](articles/杂项/2021-01-01-Secure-Hardware-Design-MIT-课程-硬件安全设计基础.md) | MIT |
+| 2026-12-13 | 2021-01-01 | 杂项 | [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](https://www.iotsec-zone.com/article/319) | [md](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) | iotsec-zone |
+| 2026-12-13 | 2020-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](https://voidstarsec.com/blog/brushing-up-part-2) | [md](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) | VoidStar Security |
+| 2026-12-13 | 2020-01-01 | 杂项 | [嵌入式设备后门与 shellcode 生成工具](https://bbs.kanxue.com/thread-275619.htm) | [md](articles/杂项/2020-01-01-嵌入式设备后门与-shellcode-生成工具.md) | 看雪论坛 |
+| 2026-12-13 | 2019-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](https://voidstarsec.com/blog/brushing-up-part-1) | [md](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) | VoidStar Security |
 | 2026-12-12 | 2024-06-01 | RFID | [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](https://media.ccc.de/v/emf2024-80-digital-skeleton-keys-we-ve-got-a-bone-to-pick) | [md](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) | EMF 2024 |
 | 2026-12-12 | 2023-08-19 | RFID | [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](https://media.ccc.de/v/camp2023-57308-curious_case_of_indian_metros) | [md](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) | camp2023 |
 | 2026-12-12 | 2023-01-01 | RFID | [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](https://blog.lyc8503.net/post/reverse-nju-cpu-card/) | [md](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) | blog.lyc8503.net |

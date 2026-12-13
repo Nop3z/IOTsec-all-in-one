@@ -15,7 +15,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 20 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 22 |
+| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 13 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 31 |
-| [文章快照](articles/INDEX.md) | 353 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 39 |
+| [文章快照](articles/INDEX.md) | 361 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) |
+| 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) |
+| 2026-12-13 | 2021-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) |
+| 2026-12-13 | 2021-01-01 | 杂项 | [Secure Hardware Design（MIT 课程）：硬件安全设计基础](articles/杂项/2021-01-01-Secure-Hardware-Design-MIT-课程-硬件安全设计基础.md) |
+| 2026-12-13 | 2021-01-01 | 杂项 | [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) |
+| 2026-12-13 | 2020-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) |
+| 2026-12-13 | 2020-01-01 | 杂项 | [嵌入式设备后门与 shellcode 生成工具](articles/杂项/2020-01-01-嵌入式设备后门与-shellcode-生成工具.md) |
+| 2026-12-13 | 2019-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) |
 | 2026-12-12 | 2024-06-01 | RFID | [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) |
 | 2026-12-12 | 2023-08-19 | RFID | [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) |
 | 2026-12-12 | 2023-01-01 | RFID | [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) |
@@ -50,14 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-12 | 2018-12-29 | RFID | [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) |
 | 2026-12-12 | 2018-08-31 | RFID | [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) |
 | 2026-12-12 | 2018-05-10 | RFID | [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) |
-| 2026-12-12 | 2007-12-28 | RFID | [Mifare：Nohl 首次公开 MIFARE 芯片的密码学弱点（24C3）](articles/RFID/2007-12-28-Mifare-Nohl-首次公开-MIFARE-芯片的密码学弱点-24C3.md) |
-| 2026-12-11 | 2026-12-10 | 协议安全 | [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) |
-| 2026-12-11 | 2026-12-10 | 固件解密 | [When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code](articles/固件解密/2026-12-10-When-Firmware-Analysis-Gets-Taint-Wrong-LLM-Guided-Taint-Ana.md) |
-| 2026-12-11 | 2026-04-05 | 工业控制 | [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) |
-| 2026-12-11 | 2025-01-01 | 协议安全 | [蓝牙攻击论文集：CVE-2025-27840 与相关 PoC](articles/协议安全/2025-01-01-蓝牙攻击论文集-CVE-2025-27840-与相关-PoC.md) |
-| 2026-12-11 | 2024-12-29 | 协议安全 | [Hacker's Guide to Meshtastic：低成本离网加密 LoRa 组网（38C3）](articles/协议安全/2024-12-29-Hacker-s-Guide-to-Meshtastic-低成本离网加密-LoRa-组网-38C3.md) |
-| 2026-12-11 | 2022-07-23 | 工业控制 | [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) |
-| 2026-12-11 | 2021-02-01 | 协议安全 | [DNSpooq 系列漏洞分析与复现：dnsmasq 的七个洞](articles/协议安全/2021-02-01-DNSpooq-系列漏洞分析与复现-dnsmasq-的七个洞.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -675,6 +675,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Beyond your cable modem：运营商 CPE 背后的数万终端与号码暴露面](articles/杂项/2015-12-27-Beyond-your-cable-modem-运营商-CPE-背后的数万终端与号码暴露面.md) · [原文](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem)
 - [CVE-2026-99362：nfsd 预认证堆越界写复现](articles/杂项/2026-11-30-CVE-2026-99362-nfsd-预认证堆越界写复现.md) · [原文](https://xz.aliyun.com/news/93541)
 - [BitUnlocker：用 Windows 恢复环境提取 BitLocker 密钥（39C3）](articles/杂项/2025-12-27-BitUnlocker-用-Windows-恢复环境提取-BitLocker-密钥-39C3.md) · [原文](https://media.ccc.de/v/39c3-bitunlocker-leveraging-windows-recovery-to-extract-bitlocker-secrets)
+- [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) · [原文](https://www.iotsec-zone.com/article/319)
+- [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-2)
+- [嵌入式设备后门与 shellcode 生成工具](articles/杂项/2020-01-01-嵌入式设备后门与-shellcode-生成工具.md) · [原文](https://bbs.kanxue.com/thread-275619.htm)
+- [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) · [原文](https://xz.aliyun.com/news/17402)
+- [Secure Hardware Design（MIT 课程）：硬件安全设计基础](articles/杂项/2021-01-01-Secure-Hardware-Design-MIT-课程-硬件安全设计基础.md) · [原文](https://shd.mit.edu/home/)
+- [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) · [原文](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view)
+- [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-1)
+- [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-3)
 
 **论文 / 理论综述**
 
@@ -686,6 +694,17 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-13 · 2026-W78
+
+- [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) —— 杂项
+- [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) —— 杂项
+- [嵌入式设备后门与 shellcode 生成工具](articles/杂项/2020-01-01-嵌入式设备后门与-shellcode-生成工具.md) —— 杂项
+- [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) —— 杂项
+- [Secure Hardware Design（MIT 课程）：硬件安全设计基础](articles/杂项/2021-01-01-Secure-Hardware-Design-MIT-课程-硬件安全设计基础.md) —— 杂项
+- [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) —— 杂项
+- [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) —— 杂项
+- [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) —— 杂项
 
 ### 2026-12-12 · 2026-W77
 
