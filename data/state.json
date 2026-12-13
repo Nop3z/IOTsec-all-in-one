@@ -1044,6 +1044,21 @@
    "first_seen": "2026-12-12T10:00:20.087820+08:00",
    "sha256": "d2a5df8d0c04382e25ece7cb02c1add287c2e1ba23a33154308f289f06ddc688",
    "file": "04-Post-quantum-Readiness-Starts-With-Visibility-What-Rapid7-Vu.md"
+  },
+  "https://www.4hou.com/posts/DrkK": {
+   "first_seen": "2026-12-13T10:00:20.816885+08:00",
+   "sha256": "5efe92c7117308ac1dc739c91923713998a2ba1c5579aa26e3281899293f4158",
+   "file": "01-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md"
+  },
+  "https://www.4hou.com/posts/Rn6E": {
+   "first_seen": "2026-12-13T10:00:20.816885+08:00",
+   "sha256": "39c6b66ee9cfa369ab3bf6b3fd7fe7ffb2d6c71e2cfca44ad4486b32454429a0",
+   "file": "02-白宫收缴了从中国返程记者的手机.md"
+  },
+  "https://www.4hou.com/posts/Mg8G": {
+   "first_seen": "2026-12-13T10:00:20.816885+08:00",
+   "sha256": "6e133118cdc549ddc329f06d50b4ee20167b9abea54cc2fc56c84416159de2cb",
+   "file": "04-AI时代商业窃密-先从OpenAI高管会议室开始.md"
   }
  },
  "runs": [
@@ -1286,6 +1301,14 @@
    "shortlist": 4,
    "downloaded": 3,
    "bytes": 1095780
+  },
+  {
+   "week": "2026-W50",
+   "at": "2026-12-13T10:00:20.816885+08:00",
+   "candidates": 35,
+   "shortlist": 4,
+   "downloaded": 3,
+   "bytes": 280774
   }
  ]
 }

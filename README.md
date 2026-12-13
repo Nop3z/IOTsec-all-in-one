@@ -16,7 +16,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 13 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 39 |
-| [文章快照](articles/INDEX.md) | 361 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 33 |
+| [文章快照](articles/INDEX.md) | 362 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,6 +42,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-13 | 2026-12-12 | 硬件钱包 | [Ledger硬件钱包事件 / 悄然伸向Web3圈的黑手](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) |
 | 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) |
 | 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) |
 | 2026-12-13 | 2021-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) |
@@ -57,7 +58,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-12 | 2019-01-01 | RFID | [RFID 射频卡安全梳理：从低频到高频的攻击面](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) |
 | 2026-12-12 | 2018-12-29 | RFID | [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) |
 | 2026-12-12 | 2018-08-31 | RFID | [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) |
-| 2026-12-12 | 2018-05-10 | RFID | [RFID/NFC-Grundlagen：从渗透测试者视角看 RFID/NFC 选型（gpn18）](articles/RFID/2018-05-10-RFID-NFC-Grundlagen-从渗透测试者视角看-RFID-NFC-选型-gpn18.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -452,6 +452,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Why Secure Elements make a crucial difference：安全元件与钱包设计取舍](articles/硬件钱包/2025-01-01-Why-Secure-Elements-make-a-crucial-difference-安全元件与钱包设计取舍.md) · [原文](https://www.ledger.com/why-secure-elements-make-a-crucial-difference-to-hardware-wallet-security)
 - [Lessons from Building an Open-Architecture Secure Element（39C3）](articles/硬件钱包/2025-12-28-Lessons-from-Building-an-Open-Architecture-Secure-Element-39.md) · [原文](https://media.ccc.de/v/39c3-lessons-from-building-an-open-architecture-secure-element)
 - [OpenPGP 智能卡横向评测：机械强度、防护能力与开放度](articles/硬件钱包/2019-06-15-OpenPGP-智能卡横向评测-机械强度-防护能力与开放度.md) · [原文](https://media.ccc.de/v/cosin-16-openpgp-smartcard-vergleich)
+- [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) · [原文](https://www.4hou.com/posts/DrkK)
 
 **论文 / 理论综述**
 
@@ -647,15 +648,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 > 逆向工具、白皮书与其他资料
 
-- [浅析 CGI 与 Lighttpd 之间的调用过程](https://www.iotsec-zone.com/article/319)
 - [史上最全 U-Boot 命令解析](https://cloud.tencent.com/developer/article/2102295)
 - [通过 WIFI 修改加热器固件](https://blog.includesecurity.com/2025/02/replacing-a-space-heater-firmware-over-wifi/)
-- [Brushing Up on Hardware Hacking Part 2 - SPI, UART, Pulseview, and Flashrom](https://voidstarsec.com/blog/brushing-up-part-2)
-- [嵌入式设备后门与shellcode生成工具](https://bbs.kanxue.com/thread-275619.htm)
 - [IOT设备常见配置文件加解密分析总结](https://mp.weixin.qq.com/s/vik2Xp459afeV0e3xcihHQ)
-- [企业安全设备漏洞研究](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view)
-- [深入剖析路由器FOTA固件升级流程：从解包到逆向分析](https://xz.aliyun.com/news/17402?time__1311=eqUxn7DQG%3DekD%2Fb043aDBDRxQqiKN%3D3x&u_atoken=410984a321fcdb00f210c49c794f8cb1&u_asig=1a0c380917440179029383912e00f0)
-- [Secure Hardware Design](https://shd.mit.edu/home/)
 - [VxWorks固件系统研究技术总结二](https://mp.weixin.qq.com/s/SnooEM6NLLPIz8u2t4_MOw)
 - [BinQL: a CodeQL extension for binary formats](articles/杂项/2026-11-13-BinQL-a-CodeQL-extension-for-binary-formats.md) · [原文](https://blog.thalium.re/posts/binql-a-codeql-extension-for-binary-formats/)
 - [Exploiting the Synology DiskStation with Null-byte Writes](articles/杂项/2025-04-23-Exploiting-the-Synology-DiskStation-with-Null-byte-Writes.md) · [原文](https://blog.ret2.io/2025/04/23/pwn2own-soho-2024-diskstation/)
@@ -694,6 +689,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-13 · 2026-W50
+
+- [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) —— 硬件钱包
 
 ### 2026-12-13 · 2026-W78
 

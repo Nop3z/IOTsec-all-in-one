@@ -1,9 +1,10 @@
 # 文章快照索引
 
-共 361 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 362 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-13 | 2026-12-12 | 硬件钱包 | [Ledger硬件钱包事件 / 悄然伸向Web3圈的黑手](https://www.4hou.com/posts/DrkK) | [md](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) | 4hou |
 | 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](https://xz.aliyun.com/news/17402) | [md](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) | 先知社区 |
 | 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view) | [md](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) | Google Drive |
 | 2026-12-13 | 2021-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](https://voidstarsec.com/blog/brushing-up-part-3) | [md](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) | VoidStar Security |
