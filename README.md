@@ -11,12 +11,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 20 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
-| [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
+| [Openwrt](#openwrt) | 10 | [摄像头](#摄像头) | 17 | [无人机](#无人机) | 22 |
+| [车机](#车机) | 20 | [充电桩](#充电桩) | 9 | [基站](#基站) | 14 |
+| [防火墙](#防火墙) | 31 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
 | [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
+| [WIFI安全](#wifi安全) | 6 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -24,14 +24,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
 | [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 37 |
-| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
+| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 8 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 362 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 378 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -42,22 +42,22 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
-| 2026-12-13 | 2026-12-12 | 硬件钱包 | [Ledger硬件钱包事件 / 悄然伸向Web3圈的黑手](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) |
-| 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) |
-| 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) |
-| 2026-12-13 | 2021-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) |
-| 2026-12-13 | 2021-01-01 | 杂项 | [Secure Hardware Design（MIT 课程）：硬件安全设计基础](articles/杂项/2021-01-01-Secure-Hardware-Design-MIT-课程-硬件安全设计基础.md) |
-| 2026-12-13 | 2021-01-01 | 杂项 | [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) |
-| 2026-12-13 | 2020-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) |
-| 2026-12-13 | 2020-01-01 | 杂项 | [嵌入式设备后门与 shellcode 生成工具](articles/杂项/2020-01-01-嵌入式设备后门与-shellcode-生成工具.md) |
-| 2026-12-13 | 2019-01-01 | 杂项 | [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) |
-| 2026-12-12 | 2024-06-01 | RFID | [Digital Skeleton Keys：离线门禁系统的万能卡（EMF 2024）](articles/RFID/2024-06-01-Digital-Skeleton-Keys-离线门禁系统的万能卡-EMF-2024.md) |
-| 2026-12-12 | 2023-08-19 | RFID | [Curious case of Indian metros：印度地铁票卡的 NFC 漏洞（camp2023）](articles/RFID/2023-08-19-Curious-case-of-Indian-metros-印度地铁票卡的-NFC-漏洞-camp2023.md) |
-| 2026-12-12 | 2023-01-01 | RFID | [逆向破解南京大学纯 CPU SAK28 FM1208 NFC 校园卡](articles/RFID/2023-01-01-逆向破解南京大学纯-CPU-SAK28-FM1208-NFC-校园卡.md) |
-| 2026-12-12 | 2021-01-01 | RFID | [身边的智能卡安全么？——IC 卡安全性初探](articles/RFID/2021-01-01-身边的智能卡安全么-IC-卡安全性初探.md) |
-| 2026-12-12 | 2019-01-01 | RFID | [RFID 射频卡安全梳理：从低频到高频的攻击面](articles/RFID/2019-01-01-RFID-射频卡安全梳理-从低频到高频的攻击面.md) |
-| 2026-12-12 | 2018-12-29 | RFID | [In Soviet Russia Smart Card Hacks You：智能卡驱动把攻击者送进系统（35C3）](articles/RFID/2018-12-29-In-Soviet-Russia-Smart-Card-Hacks-You-智能卡驱动把攻击者送进系统-35C3.md) |
-| 2026-12-12 | 2018-08-31 | RFID | [Cracking HiTag2 Crypto：破解 125kHz 双向认证加密标签（EMF 2018）](articles/RFID/2018-08-31-Cracking-HiTag2-Crypto-破解-125kHz-双向认证加密标签-EMF-2018.md) |
+| 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) |
+| 2026-12-14 | 2025-01-09 | 防火墙 | [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) |
+| 2026-12-14 | 2024-11-01 | 防火墙 | [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) |
+| 2026-12-14 | 2024-07-24 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) |
+| 2026-12-14 | 2024-07-17 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) |
+| 2026-12-14 | 2024-05-30 | 防火墙 | [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) |
+| 2026-12-14 | 2024-01-05 | 摄像头 | [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) |
+| 2026-12-14 | 2023-01-01 | Openwrt | [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) |
+| 2026-12-14 | 2023-01-01 | 摄像头 | [TP-Link Tapo 系列研究合集：多个型号的漏洞与利用](articles/摄像头/2023-01-01-TP-Link-Tapo-系列研究合集-多个型号的漏洞与利用.md) |
+| 2026-12-14 | 2023-01-01 | 绕过ASLR | [Pwn2Own WAN-to-LAN：改 sendsize 触发 DNS 查询泄露地址](articles/绕过ASLR/2023-01-01-Pwn2Own-WAN-to-LAN-改-sendsize-触发-DNS-查询泄露地址.md) |
+| 2026-12-14 | 2023-01-01 | 绕过ASLR | [通过文件包含漏洞绕过 ASLR：从 LFI 到 RCE 的 ROP 之路](articles/绕过ASLR/2023-01-01-通过文件包含漏洞绕过-ASLR-从-LFI-到-RCE-的-ROP-之路.md) |
+| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) |
+| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE 完整分析](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) |
+| 2026-12-14 | 2021-01-01 | Openwrt | [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) |
+| 2026-12-14 | 2020-01-01 | 绕过ASLR | [使用栈上 gadget 绕过 ASLR：没有信息泄露时的思路](articles/绕过ASLR/2020-01-01-使用栈上-gadget-绕过-ASLR-没有信息泄露时的思路.md) |
+| 2026-12-14 | 2017-10-17 | WIFI安全 | [WPA2 KRACK 漏洞综合分析报告（安天）](articles/WIFI安全/2017-10-17-WPA2-KRACK-漏洞综合分析报告-安天.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -74,6 +74,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [From WAN to NAS：Pwn2Own 的 SOHO 攻击面之旅（QNAP 路由 → TrueNAS）](articles/Openwrt/2025-08-09-From-WAN-to-NAS-Pwn2Own-的-SOHO-攻击面之旅-QNAP-路由-TrueNAS.md) · [原文](https://media.ccc.de/v/why2025-99-from-wan-to-nas-a-pwn2own-journey-through-the-soho-attack-surface)
 - [Taking Apart A Telekom Router：Speedport Smart 3 固件提取与改机](articles/Openwrt/2026-10-31-Taking-Apart-A-Telekom-Router-Speedport-Smart-3-固件提取与改机.md) · [原文](https://media.ccc.de/v/dhcp26-126-taking-apart-a-telekom-router)
 - [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2104-turris_secure_open_source_router)
+- [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) · [原文](https://bbs.kanxue.com/thread-277386.htm)
+- [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) · [原文](https://blog.thalium.re/posts/rooting-xiaomi-wifi-routers/)
 
 ## 摄像头
 
@@ -92,6 +94,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [逆向平板电脑的摄像头驱动：ACPI、寄存器与内核开发（eh23）](articles/摄像头/2026-04-03-逆向平板电脑的摄像头驱动-ACPI-寄存器与内核开发-eh23.md) · [原文](https://media.ccc.de/v/eh23-how-i-reverse-engineered-my-tablets-camera-driver)
 - [拆开单反：逆向 Canon EOS 5D Mark II 的图像传感器（gpn23）](articles/摄像头/2025-06-21-拆开单反-逆向-Canon-EOS-5D-Mark-II-的图像传感器-gpn23.md) · [原文](https://media.ccc.de/v/gpn23-315--you-press-the-button-we-do-the-rest-exploring-the-material-basis-of-digital-photography-by-reverse-engineering-the-image-sensor-of-the-canon-eos-5d-mark-ii-camera)
 - [Mirai 源码：奠定 IoT 僵尸网络的经典样本](articles/摄像头/2016-10-01-Mirai-源码-奠定-IoT-僵尸网络的经典样本.md) · [原文](https://github.com/jgamblin/Mirai-Source-Code)
+- [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) · [原文](https://github.com/hacefresko/CVE-2021-4045)
+- [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) · [原文](https://pwner.gg/blog/2024-01-05-tp-link-tapo-c100)
+- [TP-Link Tapo 系列研究合集：多个型号的漏洞与利用](articles/摄像头/2023-01-01-TP-Link-Tapo-系列研究合集-多个型号的漏洞与利用.md) · [原文](https://drmnsamoliu.github.io/index.html)
+- [TP-Link Tapo C200 未授权 RCE 完整分析](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) · [原文](https://www.hacefresko.com/posts/tp-link-tapo-c200-unauthenticated-rce)
 
 ## 无人机
 
@@ -162,6 +168,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Pwn2Own Automotive 2024: Hacking the Autel MaxiCharger](articles/充电桩/2024-09-05-Pwn2Own-Automotive-2024-Hacking-the-Autel-MaxiCharger.md) · [原文](https://defion.security/en/research-labs/pwn2own-automotive-2024-hacking-the-autel-maxicharger/)
 - [Pwn2Own Automotive 2024: Hacking the JuiceBox 40](articles/充电桩/2024-08-29-Pwn2Own-Automotive-2024-Hacking-the-JuiceBox-40.md) · [原文](https://defion.security/en/research-labs/pwn2own-automotive-2024-hacking-the-juicebox-40/)
 - [Pwn2Own Automotive 2024: Hacking the ChargePoint Home Flex (and their cloud...)](articles/充电桩/2024-08-08-Pwn2Own-Automotive-2024-Hacking-the-ChargePoint-Home-Flex-an.md) · [原文](https://defion.security/en/research-labs/pwn2own-automotive-2024-hacking-the-chargepoint-home-flex-and-their-cloud/)
+- [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) · [原文](https://blog.ret2.io/2024/07/17/pwn2own-auto-2024-charx-bugs/)
+- [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) · [原文](https://blog.ret2.io/2024/07/24/pwn2own-auto-2024-charx-exploit/)
 
 ## 基站
 
@@ -213,6 +221,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Don't Ruck Us Too Hard：攻破 Ruckus 无线 AP 与控制器（3 个 pre-auth RCE）](articles/防火墙/2019-12-28-Don-t-Ruck-Us-Too-Hard-攻破-Ruckus-无线-AP-与控制器-3-个-pre-auth-RCE.md) · [原文](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices)
 - [Router and Infrastructure Hacking：基础设施设备攻击方法论（2006 经典）](articles/防火墙/2006-12-28-Router-and-Infrastructure-Hacking-基础设施设备攻击方法论-2006-经典.md) · [原文](https://media.ccc.de/v/23C3-1700-en-router_and_infrastructure_hacking)
 - [Defeating planned obsolescence：为 Cisco Meraki 交换机自研开源固件](articles/防火墙/2023-08-18-Defeating-planned-obsolescence-为-Cisco-Meraki-交换机自研开源固件.md) · [原文](https://media.ccc.de/v/camp2023-57142-defeating_planned_obsolescence_for_cisco_meraki_switches)
+- [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) · [原文](https://labs.watchtowr.com/exploitation-walkthrough-and-techniques-ivanti-connect-secure-rce-cve-2025-0282/)
+- [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) · [原文](https://slcyber.io/blog/nginx-apache-path-confusion-to-auth-bypass-in-pan-os/)
+- [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) · [原文](https://labs.watchtowr.com/check-point-wrong-check-point-cve-2024-24919/)
+- [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) · [原文](https://attackerkb.com/topics/0ybGQIkHzR/cve-2025-22457/rapid7-analysis)
 
 ## 卫星安全
 
@@ -407,6 +419,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [FragAttacks：Wi-Fi 帧聚合与分片引起的 12 个新漏洞](articles/WIFI安全/2021-05-11-FragAttacks-Wi-Fi-帧聚合与分片引起的-12-个新漏洞.md) · [原文](https://www.fragattacks.com/)
 - [NexMon：逆向手机 Wi-Fi 固件，给 Nexus 5 打开监听模式（MRMCD）](articles/WIFI安全/2016-09-02-NexMon-逆向手机-Wi-Fi-固件-给-Nexus-5-打开监听模式-MRMCD.md) · [原文](https://media.ccc.de/v/MRMCD16-7748-nexmon_-_make_wi-fi_hacking_on_smartphones_great_again)
 - [Cracking open what makes Apple's Low-Latency WiFi so fast（39C3）](articles/WIFI安全/2025-12-28-Cracking-open-what-makes-Apple-s-Low-Latency-WiFi-so-fast-39.md) · [原文](https://media.ccc.de/v/39c3-cracking-open-what-makes-apple-s-low-latency-wifi-so-fast)
+- [WPA2 KRACK 漏洞综合分析报告（安天）](articles/WIFI安全/2017-10-17-WPA2-KRACK-漏洞综合分析报告-安天.md) · [原文](https://www.antiy.com/response/krack.html)
 
 ## 协议安全
 
@@ -606,6 +619,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [修改 sendsize 触发 DNS 查询泄露地址](https://claroty.com/team82/research/pwn2own-wan-to-lan-exploit-showcase?ref=blog.exploits.club)
 - [通过文件包含漏洞绕过 ASLR](https://modzero.com/en/blog/roping-our-way-to-rce/)
 - [How CVE-2015-7547 (GLIBC getaddrinfo) Can Bypass ASLR](https://mp.weixin.qq.com/s/AEOc49tz_WlDABXucmVPNw)
+- [使用栈上 gadget 绕过 ASLR：没有信息泄露时的思路](articles/绕过ASLR/2020-01-01-使用栈上-gadget-绕过-ASLR-没有信息泄露时的思路.md) · [原文](https://www.anquanke.com/post/id/180252)
+- [Pwn2Own WAN-to-LAN：改 sendsize 触发 DNS 查询泄露地址](articles/绕过ASLR/2023-01-01-Pwn2Own-WAN-to-LAN-改-sendsize-触发-DNS-查询泄露地址.md) · [原文](https://claroty.com/team82/research/pwn2own-wan-to-lan-exploit-showcase)
+- [通过文件包含漏洞绕过 ASLR：从 LFI 到 RCE 的 ROP 之路](articles/绕过ASLR/2023-01-01-通过文件包含漏洞绕过-ASLR-从-LFI-到-RCE-的-ROP-之路.md) · [原文](https://modzero.com/en/blog/roping-our-way-to-rce/)
 
 **论文 / 理论综述**
 
@@ -689,6 +705,25 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-14 · 2026-W79
+
+- [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) —— 防火墙
+- [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) —— 防火墙
+- [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) —— 防火墙
+- [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) —— 防火墙
+- [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) —— 摄像头
+- [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) —— 摄像头
+- [TP-Link Tapo 系列研究合集：多个型号的漏洞与利用](articles/摄像头/2023-01-01-TP-Link-Tapo-系列研究合集-多个型号的漏洞与利用.md) —— 摄像头
+- [TP-Link Tapo C200 未授权 RCE 完整分析](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) —— 摄像头
+- [使用栈上 gadget 绕过 ASLR：没有信息泄露时的思路](articles/绕过ASLR/2020-01-01-使用栈上-gadget-绕过-ASLR-没有信息泄露时的思路.md) —— 绕过ASLR
+- [Pwn2Own WAN-to-LAN：改 sendsize 触发 DNS 查询泄露地址](articles/绕过ASLR/2023-01-01-Pwn2Own-WAN-to-LAN-改-sendsize-触发-DNS-查询泄露地址.md) —— 绕过ASLR
+- [通过文件包含漏洞绕过 ASLR：从 LFI 到 RCE 的 ROP 之路](articles/绕过ASLR/2023-01-01-通过文件包含漏洞绕过-ASLR-从-LFI-到-RCE-的-ROP-之路.md) —— 绕过ASLR
+- [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) —— 充电桩
+- [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) —— 充电桩
+- [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) —— Openwrt
+- [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) —— Openwrt
+- [WPA2 KRACK 漏洞综合分析报告（安天）](articles/WIFI安全/2017-10-17-WPA2-KRACK-漏洞综合分析报告-安天.md) —— WIFI安全
 
 ### 2026-12-13 · 2026-W50
 

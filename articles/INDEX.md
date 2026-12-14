@@ -1,9 +1,25 @@
 # 文章快照索引
 
-共 362 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 378 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](https://attackerkb.com/topics/0ybGQIkHzR/cve-2025-22457/rapid7-analysis) | [md](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) | AttackerKB / Rapid7 |
+| 2026-12-14 | 2025-01-09 | 防火墙 | [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](https://labs.watchtowr.com/exploitation-walkthrough-and-techniques-ivanti-connect-secure-rce-cve-2025-0282/) | [md](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) | watchTowr Labs |
+| 2026-12-14 | 2024-11-01 | 防火墙 | [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](https://slcyber.io/blog/nginx-apache-path-confusion-to-auth-bypass-in-pan-os/) | [md](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) | Security Lab by Slcyber |
+| 2026-12-14 | 2024-07-24 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](https://blog.ret2.io/2024/07/24/pwn2own-auto-2024-charx-exploit/) | [md](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) | ret2 Systems |
+| 2026-12-14 | 2024-07-17 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](https://blog.ret2.io/2024/07/17/pwn2own-auto-2024-charx-bugs/) | [md](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) | ret2 Systems |
+| 2026-12-14 | 2024-05-30 | 防火墙 | [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](https://labs.watchtowr.com/check-point-wrong-check-point-cve-2024-24919/) | [md](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) | watchTowr Labs |
+| 2026-12-14 | 2024-01-05 | 摄像头 | [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](https://pwner.gg/blog/2024-01-05-tp-link-tapo-c100) | [md](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) | pwner.gg |
+| 2026-12-14 | 2023-01-01 | Openwrt | [Ruijie 路由器漏洞分析（看雪）](https://bbs.kanxue.com/thread-277386.htm) | [md](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) | 看雪论坛 |
+| 2026-12-14 | 2023-01-01 | 摄像头 | [TP-Link Tapo 系列研究合集：多个型号的漏洞与利用](https://drmnsamoliu.github.io/index.html) | [md](articles/摄像头/2023-01-01-TP-Link-Tapo-系列研究合集-多个型号的漏洞与利用.md) | drmnsamoliu |
+| 2026-12-14 | 2023-01-01 | 绕过ASLR | [Pwn2Own WAN-to-LAN：改 sendsize 触发 DNS 查询泄露地址](https://claroty.com/team82/research/pwn2own-wan-to-lan-exploit-showcase) | [md](articles/绕过ASLR/2023-01-01-Pwn2Own-WAN-to-LAN-改-sendsize-触发-DNS-查询泄露地址.md) | Claroty Team82 |
+| 2026-12-14 | 2023-01-01 | 绕过ASLR | [通过文件包含漏洞绕过 ASLR：从 LFI 到 RCE 的 ROP 之路](https://modzero.com/en/blog/roping-our-way-to-rce/) | [md](articles/绕过ASLR/2023-01-01-通过文件包含漏洞绕过-ASLR-从-LFI-到-RCE-的-ROP-之路.md) | Modzero |
+| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](https://github.com/hacefresko/CVE-2021-4045) | [md](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) | hacefresko (GitHub) |
+| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE 完整分析](https://www.hacefresko.com/posts/tp-link-tapo-c200-unauthenticated-rce) | [md](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) | hacefresko |
+| 2026-12-14 | 2021-01-01 | Openwrt | [小米路由器 Root 技术研究：从固件到持久化控制](https://blog.thalium.re/posts/rooting-xiaomi-wifi-routers/) | [md](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) | Thalium |
+| 2026-12-14 | 2020-01-01 | 绕过ASLR | [使用栈上 gadget 绕过 ASLR：没有信息泄露时的思路](https://www.anquanke.com/post/id/180252) | [md](articles/绕过ASLR/2020-01-01-使用栈上-gadget-绕过-ASLR-没有信息泄露时的思路.md) | 安全客 |
+| 2026-12-14 | 2017-10-17 | WIFI安全 | [WPA2 KRACK 漏洞综合分析报告（安天）](https://www.antiy.com/response/krack.html) | [md](articles/WIFI安全/2017-10-17-WPA2-KRACK-漏洞综合分析报告-安天.md) | 安天 |
 | 2026-12-13 | 2026-12-12 | 硬件钱包 | [Ledger硬件钱包事件 / 悄然伸向Web3圈的黑手](https://www.4hou.com/posts/DrkK) | [md](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) | 4hou |
 | 2026-12-13 | 2023-01-01 | 杂项 | [深入剖析路由器 FOTA 固件升级流程：从解包到逆向分析](https://xz.aliyun.com/news/17402) | [md](articles/杂项/2023-01-01-深入剖析路由器-FOTA-固件升级流程-从解包到逆向分析.md) | 先知社区 |
 | 2026-12-13 | 2022-01-01 | 杂项 | [企业安全设备漏洞研究（共享资料）](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view) | [md](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) | Google Drive |
