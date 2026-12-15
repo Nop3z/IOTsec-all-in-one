@@ -1059,6 +1059,11 @@
    "first_seen": "2026-12-13T10:00:20.816885+08:00",
    "sha256": "6e133118cdc549ddc329f06d50b4ee20167b9abea54cc2fc56c84416159de2cb",
    "file": "04-AI时代商业窃密-先从OpenAI高管会议室开始.md"
+  },
+  "https://blogs.cisco.com/security/secure-every-connection-without-slowing-education/": {
+   "first_seen": "2026-12-15T10:00:20.176702+08:00",
+   "sha256": "04437ed4874bc2610af75689da08f759996038d3645851000fbcb2f12bb7383c",
+   "file": "01-Secure-Every-Connection-Without-Slowing-Education.md"
   }
  },
  "runs": [
@@ -1317,6 +1322,14 @@
    "shortlist": 0,
    "downloaded": 0,
    "bytes": 0
+  },
+  {
+   "week": "2026-W51",
+   "at": "2026-12-15T10:00:20.176702+08:00",
+   "candidates": 19,
+   "shortlist": 1,
+   "downloaded": 1,
+   "bytes": 104031
   }
  ]
 }

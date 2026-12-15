@@ -1,9 +1,11 @@
 # 文章快照索引
 
-共 378 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 380 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](https://media.ccc.de/v/37c3-11993-toniebox_reverse_engineering) | [md](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) | 37C3 |
+| 2026-12-15 | 2023-12-27 | 车机 | [Unlocking the Road Ahead：汽车数字取证（37C3）](https://media.ccc.de/v/37c3-11935-unlocking_the_road_ahead_automotive_digital_forensics) | [md](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) | 37C3 |
 | 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](https://attackerkb.com/topics/0ybGQIkHzR/cve-2025-22457/rapid7-analysis) | [md](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) | AttackerKB / Rapid7 |
 | 2026-12-14 | 2025-01-09 | 防火墙 | [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](https://labs.watchtowr.com/exploitation-walkthrough-and-techniques-ivanti-connect-secure-rce-cve-2025-0282/) | [md](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) | watchTowr Labs |
 | 2026-12-14 | 2024-11-01 | 防火墙 | [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](https://slcyber.io/blog/nginx-apache-path-confusion-to-auth-bypass-in-pan-os/) | [md](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) | Security Lab by Slcyber |

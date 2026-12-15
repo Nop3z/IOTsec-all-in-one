@@ -11,12 +11,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 10 | [摄像头](#摄像头) | 17 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 20 | [充电桩](#充电桩) | 9 | [基站](#基站) | 14 |
-| [防火墙](#防火墙) | 31 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 20 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
+| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
+| [车机](#车机) | 21 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
+| [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
+| [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
 | [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 6 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -24,16 +24,77 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
 | [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 37 |
-| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 8 |
+| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 378 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 380 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
+
+## 学习路径
+
+> 按依赖关系排的七步：**先能拆机读固件 → 再做静态分析/仿真 → 上靶场练手 → 挖 Web/协议 → 破加密拿密钥 → 做物理攻击 → 最后啃信任根**。
+> 全部链接指向仓库内的本地快照，可直接读。
+
+### ① 工程底子：拆机与固件接触
+
+- [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) —— 拆机、找测试点、定位 UART/JTAG
+- [Brushing Up on Hardware Hacking Part 2：SPI、UART、PulseView 与 Flashrom](articles/杂项/2020-01-01-Brushing-Up-on-Hardware-Hacking-Part-2-SPI-UART-PulseView-与.md) —— SPI 抓包、UART shell、Flashrom 读固件
+- [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) —— 从固件提取走到漏洞发现
+- [Reverse Engineering of Embedded Devices：拆解市售 SOHO 路由（24C3 经典）](articles/固件解密/2007-12-29-Reverse-Engineering-of-Embedded-Devices-拆解市售-SOHO-路由-24C3-经典.md) —— SOHO 路由拆解与固件逆向的标准流程
+
+### ② 固件解包、分析与仿真
+
+- [unblob：新一代固件解包器，处理嵌套与未知格式](articles/固件解密/2022-06-01-unblob-新一代固件解包器-处理嵌套与未知格式.md) —— 新一代解包器，处理嵌套与私有头
+- [Binwalk：固件逆向与文件系统提取的事实标准工具](articles/固件解密/2023-06-01-Binwalk-固件逆向与文件系统提取的事实标准工具.md) —— 固件分析的事实标准入口
+- [Firmware Fat Camp：给固件“减肥”，删掉多余组件缩小攻击面](articles/固件解密/2013-12-27-Firmware-Fat-Camp-给固件-减肥-删掉多余组件缩小攻击面.md) —— 裁剪固件、缩小攻击面
+- [EMBA：面向固件安全分析的自动化流水线](articles/固件解密/2021-06-01-EMBA-面向固件安全分析的自动化流水线.md) —— 端到端固件审计流水线
+- [FirmAE：给固件仿真打进“可执行”补丁的自动化框架（USENIX Sec 2020）](articles/虚拟机镜像/2020-08-12-FirmAE-给固件仿真打进-可执行-补丁的自动化框架-USENIX-Sec-2020.md) —— 把跑不起来的固件自动修到可执行
+- [Firmadyne：全系统固件仿真的奠基性框架](articles/虚拟机镜像/2016-08-01-Firmadyne-全系统固件仿真的奠基性框架.md) —— 全系统仿真奠基框架
+
+### ③ 靶场与复现环境
+
+- [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) —— 故意留洞的固件靶场
+- [RHme2 / RHme3 故障注入挑战解题合集（Riscure CTF）](articles/故障注入/2018-01-01-RHme2-RHme3-故障注入挑战解题合集-Riscure-CTF.md) —— 故障注入/侧信道 CTF 题集
+- [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) —— MCU 固件重宿主
+- [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) —— 解包 + 仿真一条命令
+
+### ④ 设备 Web 面与协议
+
+- [浅析 CGI 与 Lighttpd 之间的调用过程：路由器 Web 服务的攻击面入口](articles/杂项/2021-01-01-浅析-CGI-与-Lighttpd-之间的调用过程-路由器-Web-服务的攻击面入口.md) —— 路由器 Web 服务的调用链
+- [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) —— 国产路由器固件漏洞分析实例
+- [DG50: ZigBee：IEEE 802.15.4 上的无线协议与安全模型（2015）](articles/协议安全/2015-04-14-DG50-ZigBee-IEEE-802-15-4-上的无线协议与安全模型-2015.md) —— ZigBee 安全模型与入网流程
+- [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) —— IoT 最主流协议的认证与主题权限
+- [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) —— LoRa 嗅探与注入
+
+### ⑤ 固件加密与密钥恢复
+
+- [SonicOS 固件解密分析（2022）：企业防火墙的固件加密怎么破](articles/固件解密/2022-02-08-SonicOS-固件解密分析-2022-企业防火墙的固件加密怎么破.md) —— 企业防火墙固件解密
+- [D-Link DIR3060 固件加密破解（Part 1）：解密例程静态分析](articles/固件解密/2021-01-01-D-Link-DIR3060-固件加密破解-Part-1-解密例程静态分析.md) —— 解密例程静态分析
+- [破解乐鑫（Espressif）Flash 加密：从理论到实操](articles/固件解密/2024-01-01-破解乐鑫-Espressif-Flash-加密-从理论到实操.md) —— XTS-AES + eFuse 密钥体系
+- [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) —— 猜调试密钥 → 解固件 → 找洞
+- [Self-encrypting deception：SSD 硬件全盘加密的固件级破解（35C3）](articles/固件解密/2018-12-29-Self-encrypting-deception-SSD-硬件全盘加密的固件级破解-35C3.md) —— 自加密 SSD 的固件级破解
+
+### ⑥ 物理攻击：故障注入与侧信道
+
+- [ChipWhisperer 官方 Tips & Tricks：毛刺硬件选型、亚周期精度与触发排障](articles/故障注入/2026-11-14-ChipWhisperer-官方-Tips-Tricks-毛刺硬件选型-亚周期精度与触发排障.md) —— 毛刺选型、精度与触发排障
+- [findus / fault-injection-library：Pico Glitcher 软件框架 + 12 个 MCU 靶项目](articles/故障注入/2026-11-14-findus-fault-injection-library-Pico-Glitcher-软件框架-12-个-MCU-靶.md) —— 参数空间工程化与热图
+- [ESP32 全安全模式双毛刺：绕过 Secure Boot 并读出 FEK/SBK（CVE-2019-15894 / CVE-2019-17391）](articles/故障注入/2019-09-01-ESP32-全安全模式双毛刺-绕过-Secure-Boot-并读出-FEK-SBK-CVE-2019-15894-CVE.md) —— 双电源域绕过 Secure Boot
+- [RP2350 OTP 毛刺：割断 USB_OTP_VDD 后在 ~1.75ms 窗口篡改 OTP](articles/故障注入/2026-11-14-RP2350-OTP-毛刺-割断-USB_OTP_VDD-后在-1-75ms-窗口篡改-OTP.md) —— 割线 + 1.75ms 窗口
+- [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) —— 自制低成本光攻击台架
+- [ATECC608A 安全元件：两发激光故障读出 PIN hash（Coldcard Mk3 种子可窃）](articles/故障注入/2021-06-01-ATECC608A-安全元件-两发激光故障读出-PIN-hash-Coldcard-Mk3-种子可窃.md) —— 两发激光读 PIN hash
+
+### ⑦ 启动链与信任根
+
+- [Unfit to Boot: Breaking U-Boot's FIT Signature Verification](articles/安全启动/2026-07-09-Unfit-to-Boot-Breaking-U-Boot-s-FIT-Signature-Verification.md) —— U-Boot FIT 签名校验的 6 个漏洞
+- [潜伏16年的UEFI漏洞：开机那几秒，你的所有防线都还没上线](articles/安全启动/2026-11-05-潜伏16年的UEFI漏洞-开机那几秒-你的所有防线都还没上线.md) —— Secure Boot 校验前执行代码
+- [The One Weird Trick SecureROM Hates：用 UAF 从零构建 iOS 越狱（36C3）](articles/安全启动/2019-12-29-The-One-Weird-Trick-SecureROM-Hates-用-UAF-从零构建-iOS-越狱-36C3.md) —— checkm8：不可修复的启动链漏洞
+- [Zynq-7000 Secure Boot：故障注入攻破 RSA 位流认证（WOOT'24）](articles/安全启动/2024-08-13-Zynq-7000-Secure-Boot-故障注入攻破-RSA-位流认证-WOOT-24.md) —— FPGA SoC 的 RSA 验签攻击
+- [Not To Be Trusted：Android TEE 里的一串设计问题（39C3）](articles/芯片安全/2025-12-27-Not-To-Be-Trusted-Android-TEE-里的一串设计问题-39C3.md) —— Android TEE 的设计问题
 
 ## 最新归档
 
@@ -42,6 +103,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) |
+| 2026-12-15 | 2023-12-27 | 车机 | [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) |
 | 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) |
 | 2026-12-14 | 2025-01-09 | 防火墙 | [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) |
 | 2026-12-14 | 2024-11-01 | 防火墙 | [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) |
@@ -56,8 +119,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) |
 | 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE 完整分析](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) |
 | 2026-12-14 | 2021-01-01 | Openwrt | [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) |
-| 2026-12-14 | 2020-01-01 | 绕过ASLR | [使用栈上 gadget 绕过 ASLR：没有信息泄露时的思路](articles/绕过ASLR/2020-01-01-使用栈上-gadget-绕过-ASLR-没有信息泄露时的思路.md) |
-| 2026-12-14 | 2017-10-17 | WIFI安全 | [WPA2 KRACK 漏洞综合分析报告（安天）](articles/WIFI安全/2017-10-17-WPA2-KRACK-漏洞综合分析报告-安天.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -145,6 +206,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Horror Stories from the Automotive Industry：50+ 汽车渗透测试中的真实问题（camp2023）](articles/车机/2023-08-17-Horror-Stories-from-the-Automotive-Industry-50-汽车渗透测试中的真实问题.md) · [原文](https://media.ccc.de/v/camp2023-57024-horror_stories_from_the_automotive_industry)
 - [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-252-a-brief-history-of-automotive-insecurities)
 - [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too)
+- [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) · [原文](https://media.ccc.de/v/37c3-11935-unlocking_the_road_ahead_automotive_digital_forensics)
 
 **论文 / 理论综述**
 
@@ -273,6 +335,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [A Smart Light Hacking Journey：攻破 Tuya 白牌智能灯（mch2022）](articles/智能家居/2022-07-26-A-Smart-Light-Hacking-Journey-攻破-Tuya-白牌智能灯-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-191-a-smart-light-hacking-journey)
 - [Hacking the Aeotec Smart Hub：加密 Flash、Secure Boot 与密钥恢复（why2025）](articles/智能家居/2025-08-11-Hacking-the-Aeotec-Smart-Hub-加密-Flash-Secure-Boot-与密钥恢复-why2.md) · [原文](https://media.ccc.de/v/why2025-101-hacking-the-aeotec-smart-hub-the-little-hub-that-could)
 - [MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic](articles/智能家居/2026-12-09-MatterProbe-Directed-Greybox-Fuzzing-of-Vendor-Specific-Firm.md) · [原文](https://arxiv.org/abs/2612.12917)
+- [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) · [原文](https://media.ccc.de/v/37c3-11993-toniebox_reverse_engineering)
 
 ## 机器人
 
@@ -689,6 +752,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-15 · 2026-W80
+
+- [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) —— 智能家居
+- [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) —— 车机
 
 ### 2026-12-14 · 2026-W79
 
