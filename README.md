@@ -14,8 +14,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
 | [车机](#车机) | 21 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
-| [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 4 |
-| [工业控制](#工业控制) | 8 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
+| [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
+| [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 380 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 387 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -103,6 +103,13 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) |
+| 2026-12-16 | 2019-08-22 | 医疗设备 | [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) |
+| 2026-12-16 | 2016-09-02 | 医疗设备 | [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) |
+| 2026-12-16 | 2013-12-28 | 工业控制 | [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) |
+| 2026-12-16 | 2013-09-08 | 医疗设备 | [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) |
+| 2026-12-16 | 2011-12-27 | 工业控制 | [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) |
+| 2026-12-16 | 2007-12-28 | 工业控制 | [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) |
 | 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) |
 | 2026-12-15 | 2023-12-27 | 车机 | [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) |
 | 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) |
@@ -112,13 +119,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-14 | 2024-07-17 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) |
 | 2026-12-14 | 2024-05-30 | 防火墙 | [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) |
 | 2026-12-14 | 2024-01-05 | 摄像头 | [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) |
-| 2026-12-14 | 2023-01-01 | Openwrt | [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) |
-| 2026-12-14 | 2023-01-01 | 摄像头 | [TP-Link Tapo 系列研究合集：多个型号的漏洞与利用](articles/摄像头/2023-01-01-TP-Link-Tapo-系列研究合集-多个型号的漏洞与利用.md) |
-| 2026-12-14 | 2023-01-01 | 绕过ASLR | [Pwn2Own WAN-to-LAN：改 sendsize 触发 DNS 查询泄露地址](articles/绕过ASLR/2023-01-01-Pwn2Own-WAN-to-LAN-改-sendsize-触发-DNS-查询泄露地址.md) |
-| 2026-12-14 | 2023-01-01 | 绕过ASLR | [通过文件包含漏洞绕过 ASLR：从 LFI 到 RCE 的 ROP 之路](articles/绕过ASLR/2023-01-01-通过文件包含漏洞绕过-ASLR-从-LFI-到-RCE-的-ROP-之路.md) |
-| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE（CVE-2021-4045）PoC](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-CVE-2021-4045-PoC.md) |
-| 2026-12-14 | 2021-09-01 | 摄像头 | [TP-Link Tapo C200 未授权 RCE 完整分析](articles/摄像头/2021-09-01-TP-Link-Tapo-C200-未授权-RCE-完整分析.md) |
-| 2026-12-14 | 2021-01-01 | Openwrt | [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -367,6 +367,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Listen to Your Heart：植入式心脏设备的安全与隐私（rC3）](articles/医疗设备/2021-12-28-Listen-to-Your-Heart-植入式心脏设备的安全与隐私-rC3.md) · [原文](https://media.ccc.de/v/rc3-2021-cwtv-272-listen-to-your-heart-s)
 - [医疗设备行业的“静默风暴”：网络安全何时才被当回事（38C3）](articles/医疗设备/2024-12-29-医疗设备行业的-静默风暴-网络安全何时才被当回事-38C3.md) · [原文](https://media.ccc.de/v/38c3-the-ongoing-silent-storm-in-the-medical-devices-industry-and-since-when-cybersecurity-is-a-thing)
 - [Respirators, Runtime Errors, Regulations：医疗软件实现之路（mch2022）](articles/医疗设备/2022-07-23-Respirators-Runtime-Errors-Regulations-医疗软件实现之路-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-179-respirators-runtime-errors-regulations-a-journey-into-medical-software-realization)
+- [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) · [原文](https://media.ccc.de/v/MRMCD2013_-_5209_-_de_-_gate_104_-_201309081123_-_hacking_medical_devices_-_flo)
+- [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) · [原文](https://media.ccc.de/v/Camp2019-10288-500_000_recalled_pacemakers_2_billion_stock_value_loss)
+- [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) · [原文](https://media.ccc.de/v/MRMCD16-7742-medical_security_nightmares)
+- [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) · [原文](https://media.ccc.de/v/36c3-10924-the_sustainability_of_safety_security_and_privacy)
 
 
 ## 工业控制
@@ -381,6 +385,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [The Great Train Cyber Robbery：从 SCADA 到铁路安全的连锁后果（32C3）](articles/工业控制/2015-12-27-The-Great-Train-Cyber-Robbery-从-SCADA-到铁路安全的连锁后果-32C3.md) · [原文](https://media.ccc.de/v/32c3-7490-the_great_train_cyber_robbery)
 - [No Magic, Just Modbus：OT 安全入门与攻击结构化分析（eh23）](articles/工业控制/2026-04-05-No-Magic-Just-Modbus-OT-安全入门与攻击结构化分析-eh23.md) · [原文](https://media.ccc.de/v/eh23-no-magic-just-modbus-einfuehrung-in-die-ot-sicherheit)
 - [ICS stands for Insecure Control Systems：Pwn2Own Miami 五个 ICS 0day（mch2022）](articles/工业控制/2022-07-23-ICS-stands-for-Insecure-Control-Systems-Pwn2Own-Miami-五个-ICS.md) · [原文](https://media.ccc.de/v/mch2022-294-ics-stands-for-insecure-control-systems)
+- [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5582_-_en_-_saal_2_-_201312282300_-_scada_strangelove_2_-_repdet_-_sgordey)
+- [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) · [原文](https://media.ccc.de/v/24c3-2227-en-hacking_scada)
+- [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) · [原文](https://media.ccc.de/v/28c3-4661-en-scade_and_plc_vulnerabilities_in_correctional_facilities)
 
 ## 芯片安全
 
@@ -752,6 +759,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-16 · 2026-W81
+
+- [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) —— 医疗设备
+- [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) —— 医疗设备
+- [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) —— 医疗设备
+- [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) —— 医疗设备
+- [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) —— 工业控制
+- [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) —— 工业控制
+- [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) —— 工业控制
 
 ### 2026-12-15 · 2026-W80
 

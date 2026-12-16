@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 380 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 387 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](https://media.ccc.de/v/36c3-10924-the_sustainability_of_safety_security_and_privacy) | [md](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) | 36C3 |
+| 2026-12-16 | 2019-08-22 | 医疗设备 | [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](https://media.ccc.de/v/Camp2019-10288-500_000_recalled_pacemakers_2_billion_stock_value_loss) | [md](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) | Camp 2019 |
+| 2026-12-16 | 2016-09-02 | 医疗设备 | [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](https://media.ccc.de/v/MRMCD16-7742-medical_security_nightmares) | [md](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) | MRMCD 2016 |
+| 2026-12-16 | 2013-12-28 | 工业控制 | [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](https://media.ccc.de/v/30C3_-_5582_-_en_-_saal_2_-_201312282300_-_scada_strangelove_2_-_repdet_-_sgordey) | [md](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) | 30C3 |
+| 2026-12-16 | 2013-09-08 | 医疗设备 | [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](https://media.ccc.de/v/MRMCD2013_-_5209_-_de_-_gate_104_-_201309081123_-_hacking_medical_devices_-_flo) | [md](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) | MRMCD 2013 |
+| 2026-12-16 | 2011-12-27 | 工业控制 | [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](https://media.ccc.de/v/28c3-4661-en-scade_and_plc_vulnerabilities_in_correctional_facilities) | [md](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) | 28C3 |
+| 2026-12-16 | 2007-12-28 | 工业控制 | [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](https://media.ccc.de/v/24c3-2227-en-hacking_scada) | [md](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) | 24C3 |
 | 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](https://media.ccc.de/v/37c3-11993-toniebox_reverse_engineering) | [md](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) | 37C3 |
 | 2026-12-15 | 2023-12-27 | 车机 | [Unlocking the Road Ahead：汽车数字取证（37C3）](https://media.ccc.de/v/37c3-11935-unlocking_the_road_ahead_automotive_digital_forensics) | [md](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) | 37C3 |
 | 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](https://attackerkb.com/topics/0ybGQIkHzR/cve-2025-22457/rapid7-analysis) | [md](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) | AttackerKB / Rapid7 |
