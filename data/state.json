@@ -1064,6 +1064,16 @@
    "first_seen": "2026-12-15T10:00:20.176702+08:00",
    "sha256": "04437ed4874bc2610af75689da08f759996038d3645851000fbcb2f12bb7383c",
    "file": "01-Secure-Every-Connection-Without-Slowing-Education.md"
+  },
+  "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+   "first_seen": "2026-12-16T10:00:33.122146+08:00",
+   "sha256": "09a2cfe576f68e53fb5403188c19bf2264a3859bca9ff948d39d0279fb03aaa8",
+   "file": "01-Blockchain-Powered-Malware-How-16-Open-VSX-Extensions-Turned.md"
+  },
+  "https://xz.aliyun.com/news/93671": {
+   "first_seen": "2026-12-16T10:00:33.122146+08:00",
+   "sha256": "a5485dddf4d98e547353bf22302a27a3d41e7b22cf526b64f2b9807e1be4c347",
+   "file": "02-从工程视角下拆解-RLHF-如何把-意图判定-写进残差流与安全护栏底层机制.md"
   }
  },
  "runs": [
@@ -1330,6 +1340,14 @@
    "shortlist": 1,
    "downloaded": 1,
    "bytes": 104031
+  },
+  {
+   "week": "2026-W51",
+   "at": "2026-12-16T10:00:33.122146+08:00",
+   "candidates": 31,
+   "shortlist": 2,
+   "downloaded": 2,
+   "bytes": 794231
   }
  ]
 }
