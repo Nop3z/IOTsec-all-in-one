@@ -16,7 +16,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
 | [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 21 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 7 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 395 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 33 |
+| [文章快照](articles/INDEX.md) | 397 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -103,6 +103,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) |
+| 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) |
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
 | 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) |
 | 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) |
@@ -117,8 +119,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-16 | 2013-12-28 | 工业控制 | [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) |
 | 2026-12-16 | 2013-09-08 | 医疗设备 | [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) |
 | 2026-12-16 | 2011-12-27 | 工业控制 | [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) |
-| 2026-12-16 | 2007-12-28 | 工业控制 | [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) |
-| 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -511,6 +511,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 **论文 / 理论综述**
 
 - [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](articles/协议安全/2026-12-10-Bluetooth-Low-Energy-in-the-Crosshairs-An-Open-Advertising-L.md) · [原文](https://arxiv.org/abs/2612.15408)
+- [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) · [原文](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 
 ## 硬件钱包
 
@@ -721,6 +722,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) · [原文](https://github.com/halucinator/halucinator)
 - [avatar²：二进制固件动态插桩与分析框架（34C3）](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) · [原文](https://media.ccc.de/v/34c3-9195-avatar)
 - [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) · [原文](https://github.com/panda-re/panda)
+- [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) · [原文](https://xz.aliyun.com/news/93634)
 
 ## 杂项
 
@@ -767,6 +769,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-21 · 2026-W52
+
+- [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) —— 协议安全
+- [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) —— 虚拟机镜像
 
 ### 2026-12-21 · 2026-W82
 

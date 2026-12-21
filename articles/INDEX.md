@@ -1,9 +1,11 @@
 # 文章快照索引
 
-共 395 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 397 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html) | [md](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) | Google Project Zero |
+| 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](https://xz.aliyun.com/news/93634) | [md](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) | 先知社区 |
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](https://media.ccc.de/v/glt26-693-implementing-ocpp-1-6-centralsystem-for-fun-and-profit) | [md](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) | GLT 2026 |
 | 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](https://media.ccc.de/v/why2025-100-low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth) | [md](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) | why2025 |
 | 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](https://github.com/panda-re/panda) | [md](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) | panda-re (GitHub) |

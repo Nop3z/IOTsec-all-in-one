@@ -1074,6 +1074,41 @@
    "first_seen": "2026-12-16T10:00:33.122146+08:00",
    "sha256": "a5485dddf4d98e547353bf22302a27a3d41e7b22cf526b64f2b9807e1be4c347",
    "file": "02-从工程视角下拆解-RLHF-如何把-意图判定-写进残差流与安全护栏底层机制.md"
+  },
+  "https://projectzero.google/2026/12/linux-ip-concurrency.html": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "4699488904b85551669b635b18ac9297f4960db72ff6226916ecea5da03258f8",
+   "file": "01-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md"
+  },
+  "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "5768f4c847cecbb9b7924083a8e539a3d4bc912a0beff75f826617ba9600579d",
+   "file": "02-CVE-2026-131524-Critical-RCE-Vulnerability-in-Cisco-ASA-and.md"
+  },
+  "https://xz.aliyun.com/news/93710": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "7e9fbcc4117e2ac58cd025e5e72c90b7249d0b458e9e09f28fc29a9957da5189",
+   "file": "03-Git-LFS-lfsconfig-伪装键绕过-恶意仓库一次-clone-即执行任意命令-CVE-2026-105803.md"
+  },
+  "https://xz.aliyun.com/news/93634": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "071a8352534834db12fd5dcb88218ffb66fbc361c72b3e9918b6b9c83ef52e17",
+   "file": "04-两层-QEMU-固件仿真环境搭建与调试.md"
+  },
+  "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "2371e6a0023df966a6102d59e0523e86ba41f0d71c7a969c2f1d82f4893f9323",
+   "file": "05-Four-Roads-to-Root-Local-Privilege-Escalation-in-Zimbra-Part.md"
+  },
+  "https://www.pentestpartners.com/security-blog/ptps-next-chapter-entering-the-public-markets/": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "a5cfbcc7147a51436625cf4c0055b81fdbe5b9faebb2addb62d08f4ac2a3bb06",
+   "file": "06-PTP-s-next-chapter-entering-the-public-markets.md"
+  },
+  "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/": {
+   "first_seen": "2026-12-21T14:33:45.540689+08:00",
+   "sha256": "40ccf1ab23a4f0e0bd1da75d165c2a5f2f1aff1247e1b7a7f61ce81497ef532c",
+   "file": "07-Do-Your-Agents-MCP-Servers-Pass-the-New-CIS-Benchmark-Test-T.md"
   }
  },
  "runs": [
@@ -1348,6 +1383,14 @@
    "shortlist": 2,
    "downloaded": 2,
    "bytes": 794231
+  },
+  {
+   "week": "2026-W52",
+   "at": "2026-12-21T14:33:45.540689+08:00",
+   "candidates": 52,
+   "shortlist": 7,
+   "downloaded": 7,
+   "bytes": 1627657
   }
  ]
 }
