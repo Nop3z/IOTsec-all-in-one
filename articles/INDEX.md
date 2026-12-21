@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 387 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 395 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](https://media.ccc.de/v/glt26-693-implementing-ocpp-1-6-centralsystem-for-fun-and-profit) | [md](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) | GLT 2026 |
+| 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](https://media.ccc.de/v/why2025-100-low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth) | [md](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) | why2025 |
+| 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](https://github.com/panda-re/panda) | [md](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) | panda-re (GitHub) |
+| 2026-12-21 | 2018-12-27 | 打印机 | [What The Fax?!：传真机作为内网入侵入口（35C3）](https://media.ccc.de/v/35c3-9462-what_the_fax) | [md](articles/打印机/2018-12-27-What-The-Fax-传真机作为内网入侵入口-35C3.md) | 35C3 |
+| 2026-12-21 | 2017-12-29 | 虚拟机镜像 | [avatar²：二进制固件动态插桩与分析框架（34C3）](https://media.ccc.de/v/34c3-9195-avatar) | [md](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) | 34C3 |
+| 2026-12-21 | 2017-12-27 | 充电桩 | [Ladeinfrastruktur für Elektroautos：充电基础设施扩张与安全缺失（34C3）](https://media.ccc.de/v/34c3-9092-ladeinfrastruktur_fur_elektroautos_ausbau_statt_sicherheit) | [md](articles/充电桩/2017-12-27-Ladeinfrastruktur-f-r-Elektroautos-充电基础设施扩张与安全缺失-34C3.md) | 34C3 |
+| 2026-12-21 | 2011-12-29 | 打印机 | [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](https://media.ccc.de/v/28c3-4780-en-print_me_if_you_dare) | [md](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) | 28C3 |
+| 2026-12-21 | 2011-12-28 | 打印机 | [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](https://media.ccc.de/v/28c3-4871-en-hacking_mfps) | [md](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) | 28C3 |
 | 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](https://media.ccc.de/v/36c3-10924-the_sustainability_of_safety_security_and_privacy) | [md](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) | 36C3 |
 | 2026-12-16 | 2019-08-22 | 医疗设备 | [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](https://media.ccc.de/v/Camp2019-10288-500_000_recalled_pacemakers_2_billion_stock_value_loss) | [md](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) | Camp 2019 |
 | 2026-12-16 | 2016-09-02 | 医疗设备 | [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](https://media.ccc.de/v/MRMCD16-7742-medical_security_nightmares) | [md](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) | MRMCD 2016 |

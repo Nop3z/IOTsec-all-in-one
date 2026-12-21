@@ -12,8 +12,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 21 | [充电桩](#充电桩) | 7 | [基站](#基站) | 14 |
-| [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 6 |
+| [车机](#车机) | 21 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
+| [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
 | [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 20 | [硬件钱包](#硬件钱包) | 14 |
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 5 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 387 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 7 | [杂项](#杂项) | 33 |
+| [文章快照](articles/INDEX.md) | 395 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -103,6 +103,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
+| 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) |
+| 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) |
+| 2026-12-21 | 2018-12-27 | 打印机 | [What The Fax?!：传真机作为内网入侵入口（35C3）](articles/打印机/2018-12-27-What-The-Fax-传真机作为内网入侵入口-35C3.md) |
+| 2026-12-21 | 2017-12-29 | 虚拟机镜像 | [avatar²：二进制固件动态插桩与分析框架（34C3）](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) |
+| 2026-12-21 | 2017-12-27 | 充电桩 | [Ladeinfrastruktur für Elektroautos：充电基础设施扩张与安全缺失（34C3）](articles/充电桩/2017-12-27-Ladeinfrastruktur-f-r-Elektroautos-充电基础设施扩张与安全缺失-34C3.md) |
+| 2026-12-21 | 2011-12-29 | 打印机 | [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) |
+| 2026-12-21 | 2011-12-28 | 打印机 | [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) |
 | 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) |
 | 2026-12-16 | 2019-08-22 | 医疗设备 | [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) |
 | 2026-12-16 | 2016-09-02 | 医疗设备 | [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) |
@@ -111,14 +119,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-16 | 2011-12-27 | 工业控制 | [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) |
 | 2026-12-16 | 2007-12-28 | 工业控制 | [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) |
 | 2026-12-15 | 2023-12-27 | 智能家居 | [Toniebox 逆向：儿童音频盒的自定义固件与自建云（37C3）](articles/智能家居/2023-12-27-Toniebox-逆向-儿童音频盒的自定义固件与自建云-37C3.md) |
-| 2026-12-15 | 2023-12-27 | 车机 | [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) |
-| 2026-12-14 | 2025-04-01 | 防火墙 | [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) |
-| 2026-12-14 | 2025-01-09 | 防火墙 | [Ivanti Connect Secure RCE（CVE-2025-0282）：完整利用走查](articles/防火墙/2025-01-09-Ivanti-Connect-Secure-RCE-CVE-2025-0282-完整利用走查.md) |
-| 2026-12-14 | 2024-11-01 | 防火墙 | [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) |
-| 2026-12-14 | 2024-07-24 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) |
-| 2026-12-14 | 2024-07-17 | 充电桩 | [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) |
-| 2026-12-14 | 2024-05-30 | 防火墙 | [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) |
-| 2026-12-14 | 2024-01-05 | 摄像头 | [TP-Link Tapo C100 漏洞分析：从云端接口到设备控制](articles/摄像头/2024-01-05-TP-Link-Tapo-C100-漏洞分析-从云端接口到设备控制.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -224,6 +224,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Pwn2Own Automotive 2024: Hacking the ChargePoint Home Flex (and their cloud...)](articles/充电桩/2024-08-08-Pwn2Own-Automotive-2024-Hacking-the-ChargePoint-Home-Flex-an.md) · [原文](https://defion.security/en/research-labs/pwn2own-automotive-2024-hacking-the-chargepoint-home-flex-and-their-cloud/)
 - [Pwn2Own Automotive 2024：CHARX 充电桩漏洞分析（Part 1）](articles/充电桩/2024-07-17-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞分析-Part-1.md) · [原文](https://blog.ret2.io/2024/07/17/pwn2own-auto-2024-charx-bugs/)
 - [Pwn2Own Automotive 2024：CHARX 充电桩漏洞利用（Part 2）](articles/充电桩/2024-07-24-Pwn2Own-Automotive-2024-CHARX-充电桩漏洞利用-Part-2.md) · [原文](https://blog.ret2.io/2024/07/24/pwn2own-auto-2024-charx-exploit/)
+- [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) · [原文](https://media.ccc.de/v/why2025-100-low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth)
+- [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) · [原文](https://media.ccc.de/v/glt26-693-implementing-ocpp-1-6-centralsystem-for-fun-and-profit)
+- [Ladeinfrastruktur für Elektroautos：充电基础设施扩张与安全缺失（34C3）](articles/充电桩/2017-12-27-Ladeinfrastruktur-f-r-Elektroautos-充电基础设施扩张与安全缺失-34C3.md) · [原文](https://media.ccc.de/v/34c3-9092-ladeinfrastruktur_fur_elektroautos_ausbau_statt_sicherheit)
 
 ## 基站
 
@@ -310,6 +313,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [CVE-2024-0244 – A heap buffer overflow in the Canon MF753Cdw printer](articles/打印机/2026-09-24-CVE-2024-0244-A-heap-buffer-overflow-in-the-Canon-MF753Cdw-p.md) · [原文](https://www.thezdi.com/blog/2026/9/23/cve-2024-0244-a-heap-buffer-overflow-in-the-canon-mf753cdw-printer)
 - [打印机攻击面与 PJL 后门：用打印语言控制设备](articles/打印机/2017-06-01-打印机攻击面与-PJL-后门-用打印语言控制设备.md) · [原文](https://www.contextis.com/en/blog/printer-exploitation)
 - [Hacking Printers Wiki：打印机攻击知识库](articles/打印机/2026-11-24-Hacking-Printers-Wiki-打印机攻击知识库.md) · [原文](https://hacking-printers.net/wiki/index.php/Main_Page)
+- [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) · [原文](https://media.ccc.de/v/28c3-4780-en-print_me_if_you_dare)
+- [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) · [原文](https://media.ccc.de/v/28c3-4871-en-hacking_mfps)
+- [What The Fax?!：传真机作为内网入侵入口（35C3）](articles/打印机/2018-12-27-What-The-Fax-传真机作为内网入侵入口-35C3.md) · [原文](https://media.ccc.de/v/35c3-9462-what_the_fax)
 
 ## 智能家居
 
@@ -713,6 +719,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Firmware Analysis Toolkit (FAT)：把固件分析与仿真串成一条命令](articles/虚拟机镜像/2017-06-01-Firmware-Analysis-Toolkit-FAT-把固件分析与仿真串成一条命令.md) · [原文](https://github.com/attify/firmware-analysis-toolkit)
 - [OWASP IoTGoat：故意留洞的 IoT 固件靶场](articles/虚拟机镜像/2018-10-01-OWASP-IoTGoat-故意留洞的-IoT-固件靶场.md) · [原文](https://github.com/OWASP/IoTGoat)
 - [Halucinator：不用 QEMU 全系统，也能把固件跑起来（固件重宿主）](articles/虚拟机镜像/2019-08-01-Halucinator-不用-QEMU-全系统-也能把固件跑起来-固件重宿主.md) · [原文](https://github.com/halucinator/halucinator)
+- [avatar²：二进制固件动态插桩与分析框架（34C3）](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) · [原文](https://media.ccc.de/v/34c3-9195-avatar)
+- [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) · [原文](https://github.com/panda-re/panda)
 
 ## 杂项
 
@@ -759,6 +767,17 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-21 · 2026-W82
+
+- [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) —— 打印机
+- [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) —— 打印机
+- [What The Fax?!：传真机作为内网入侵入口（35C3）](articles/打印机/2018-12-27-What-The-Fax-传真机作为内网入侵入口-35C3.md) —— 打印机
+- [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) —— 充电桩
+- [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) —— 充电桩
+- [Ladeinfrastruktur für Elektroautos：充电基础设施扩张与安全缺失（34C3）](articles/充电桩/2017-12-27-Ladeinfrastruktur-f-r-Elektroautos-充电基础设施扩张与安全缺失-34C3.md) —— 充电桩
+- [avatar²：二进制固件动态插桩与分析框架（34C3）](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) —— 虚拟机镜像
+- [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) —— 虚拟机镜像
 
 ### 2026-12-16 · 2026-W81
 
