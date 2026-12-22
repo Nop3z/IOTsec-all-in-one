@@ -1,9 +1,14 @@
 # 文章快照索引
 
-共 397 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 402 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices) | [md](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) | 36C3 |
+| 2026-12-22 | 2018-12-27 | 防火墙 | [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](https://media.ccc.de/v/35c3-9446-sd-wan_a_new_hop) | [md](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) | 35C3 |
+| 2026-12-22 | 2017-08-06 | Openwrt | [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](https://media.ccc.de/v/SHA2017-176-a_look_at_tr-06fail_and_other_cpe_configuration_management_disasters) | [md](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) | SHA2017 |
+| 2026-12-22 | 2015-12-27 | Openwrt | [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem) | [md](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) | 32C3 |
+| 2026-12-22 | 2014-12-28 | Openwrt | [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](https://media.ccc.de/v/31c3_-_6166_-_en_-_saal_6_-_201412282145_-_too_many_cooks_-_exploiting_the_internet-of-tr-069_things_-_lior_oppenheim_-_shahar_tal) | [md](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) | 31C3 |
 | 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html) | [md](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) | Google Project Zero |
 | 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](https://xz.aliyun.com/news/93634) | [md](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) | 先知社区 |
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](https://media.ccc.de/v/glt26-693-implementing-ocpp-1-6-centralsystem-for-fun-and-profit) | [md](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) | GLT 2026 |

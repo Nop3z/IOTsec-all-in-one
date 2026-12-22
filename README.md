@@ -11,9 +11,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 8 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
+| [Openwrt](#openwrt) | 12 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
 | [车机](#车机) | 21 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
-| [防火墙](#防火墙) | 27 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
+| [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
 | [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 21 | [硬件钱包](#硬件钱包) | 14 |
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 397 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 402 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -103,6 +103,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) |
+| 2026-12-22 | 2018-12-27 | 防火墙 | [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) |
+| 2026-12-22 | 2017-08-06 | Openwrt | [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) |
+| 2026-12-22 | 2015-12-27 | Openwrt | [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) |
+| 2026-12-22 | 2014-12-28 | Openwrt | [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) |
 | 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) |
 | 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) |
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
@@ -114,11 +119,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-21 | 2011-12-29 | 打印机 | [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) |
 | 2026-12-21 | 2011-12-28 | 打印机 | [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) |
 | 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) |
-| 2026-12-16 | 2019-08-22 | 医疗设备 | [50 万台起搏器召回、20 亿美元市值蒸发：一次医疗设备安全评估的连锁后果（Camp 2019）](articles/医疗设备/2019-08-22-50-万台起搏器召回-20-亿美元市值蒸发-一次医疗设备安全评估的连锁后果-Camp-2019.md) |
-| 2026-12-16 | 2016-09-02 | 医疗设备 | [Medical Security Nightmares：医疗设备攻击与患者安全（MRMCD 2016）](articles/医疗设备/2016-09-02-Medical-Security-Nightmares-医疗设备攻击与患者安全-MRMCD-2016.md) |
-| 2026-12-16 | 2013-12-28 | 工业控制 | [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) |
-| 2026-12-16 | 2013-09-08 | 医疗设备 | [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) |
-| 2026-12-16 | 2011-12-27 | 工业控制 | [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -135,6 +135,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Turris：把“安全”做进开源路由器的设计里（FrOSCon 2018）](articles/Openwrt/2018-08-26-Turris-把-安全-做进开源路由器的设计里-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2104-turris_secure_open_source_router)
 - [Ruijie 路由器漏洞分析（看雪）](articles/Openwrt/2023-01-01-Ruijie-路由器漏洞分析-看雪.md) · [原文](https://bbs.kanxue.com/thread-277386.htm)
 - [小米路由器 Root 技术研究：从固件到持久化控制](articles/Openwrt/2021-01-01-小米路由器-Root-技术研究-从固件到持久化控制.md) · [原文](https://blog.thalium.re/posts/rooting-xiaomi-wifi-routers/)
+- [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) · [原文](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices)
+- [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6166_-_en_-_saal_6_-_201412282145_-_too_many_cooks_-_exploiting_the_internet-of-tr-069_things_-_lior_oppenheim_-_shahar_tal)
+- [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) · [原文](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem)
+- [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) · [原文](https://media.ccc.de/v/SHA2017-176-a_look_at_tr-06fail_and_other_cpe_configuration_management_disasters)
 
 ## 摄像头
 
@@ -278,6 +282,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [PAN-OS 路径混淆认证绕过：nginx/Apache 行为差异如何绕过鉴权](articles/防火墙/2024-11-01-PAN-OS-路径混淆认证绕过-nginx-Apache-行为差异如何绕过鉴权.md) · [原文](https://slcyber.io/blog/nginx-apache-path-confusion-to-auth-bypass-in-pan-os/)
 - [Check Point CVE-2024-24919：'Wrong Check Point' 信息泄露与绕过](articles/防火墙/2024-05-30-Check-Point-CVE-2024-24919-Wrong-Check-Point-信息泄露与绕过.md) · [原文](https://labs.watchtowr.com/check-point-wrong-check-point-cve-2024-24919/)
 - [CVE-2025-22457 分析：Ivanti 边缘设备再遭在野利用](articles/防火墙/2025-04-01-CVE-2025-22457-分析-Ivanti-边缘设备再遭在野利用.md) · [原文](https://attackerkb.com/topics/0ybGQIkHzR/cve-2025-22457/rapid7-analysis)
+- [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) · [原文](https://media.ccc.de/v/35c3-9446-sd-wan_a_new_hop)
 
 ## 卫星安全
 
@@ -769,6 +774,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-22 · 2026-W83
+
+- [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) —— Openwrt
+- [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) —— Openwrt
+- [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) —— Openwrt
+- [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) —— Openwrt
+- [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) —— 防火墙
 
 ### 2026-12-21 · 2026-W52
 
