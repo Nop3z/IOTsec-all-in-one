@@ -1109,6 +1109,11 @@
    "first_seen": "2026-12-21T14:33:45.540689+08:00",
    "sha256": "40ccf1ab23a4f0e0bd1da75d165c2a5f2f1aff1247e1b7a7f61ce81497ef532c",
    "file": "07-Do-Your-Agents-MCP-Servers-Pass-the-New-CIS-Benchmark-Test-T.md"
+  },
+  "https://blogs.cisco.com/security/rethinking-credentials-for-every-action/": {
+   "first_seen": "2026-12-22T10:00:10.992822+08:00",
+   "sha256": "0824252290e616357fac26ec7e7e5eb710eb0adebbd7ed182f36bac75e6f7988",
+   "file": "01-AI-Agents-Don-t-Clock-Out-Rethinking-Credentials-for-Every-A.md"
   }
  },
  "runs": [
@@ -1391,6 +1396,14 @@
    "shortlist": 7,
    "downloaded": 7,
    "bytes": 1627657
+  },
+  {
+   "week": "2026-W52",
+   "at": "2026-12-22T10:00:10.992822+08:00",
+   "candidates": 46,
+   "shortlist": 1,
+   "downloaded": 1,
+   "bytes": 111252
   }
  ]
 }
