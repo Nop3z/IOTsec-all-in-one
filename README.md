@@ -15,8 +15,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 21 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
-| [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 45 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 21 | [硬件钱包](#硬件钱包) | 14 |
+| [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 47 | [RFID](#rfid) | 18 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 23 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 33 |
-| [文章快照](articles/INDEX.md) | 402 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 35 |
+| [文章快照](articles/INDEX.md) | 409 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -133,6 +133,12 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) |
+| 2026-12-23 | 2022-06-14 | 芯片安全 | [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) |
+| 2026-12-23 | 2022-03-07 | 杂项 | [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) |
+| 2026-12-23 | 2020-12-08 | 协议安全 | [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) |
+| 2026-12-23 | 2020-02-01 | 协议安全 | [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) |
+| 2026-12-23 | 2020-02-01 | 杂项 | [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) |
 | 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) |
 | 2026-12-22 | 2018-12-27 | 防火墙 | [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) |
 | 2026-12-22 | 2017-08-06 | Openwrt | [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) |
@@ -143,12 +149,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
 | 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) |
 | 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) |
-| 2026-12-21 | 2018-12-27 | 打印机 | [What The Fax?!：传真机作为内网入侵入口（35C3）](articles/打印机/2018-12-27-What-The-Fax-传真机作为内网入侵入口-35C3.md) |
-| 2026-12-21 | 2017-12-29 | 虚拟机镜像 | [avatar²：二进制固件动态插桩与分析框架（34C3）](articles/虚拟机镜像/2017-12-29-avatar-二进制固件动态插桩与分析框架-34C3.md) |
-| 2026-12-21 | 2017-12-27 | 充电桩 | [Ladeinfrastruktur für Elektroautos：充电基础设施扩张与安全缺失（34C3）](articles/充电桩/2017-12-27-Ladeinfrastruktur-f-r-Elektroautos-充电基础设施扩张与安全缺失-34C3.md) |
-| 2026-12-21 | 2011-12-29 | 打印机 | [Print Me If You Dare：网络打印机作为通用 bot-node（28C3）](articles/打印机/2011-12-29-Print-Me-If-You-Dare-网络打印机作为通用-bot-node-28C3.md) |
-| 2026-12-21 | 2011-12-28 | 打印机 | [Hacking MFPs：用 PostScript 把多功能打印机变成攻击平台（28C3）](articles/打印机/2011-12-28-Hacking-MFPs-用-PostScript-把多功能打印机变成攻击平台-28C3.md) |
-| 2026-12-16 | 2019-12-28 | 医疗设备 | [The sustainability of safety, security and privacy：要给 2043 年还在用的设备打补丁（36C3）](articles/医疗设备/2019-12-28-The-sustainability-of-safety-security-and-privacy-要给-2043-年还.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -456,6 +456,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [From Silicon to Darude Sand-storm：逆向知名合成器的自定义 DSP 芯片（39C3）](articles/芯片安全/2025-12-27-From-Silicon-to-Darude-Sand-storm-逆向知名合成器的自定义-DSP-芯片-39C3.md) · [原文](https://media.ccc.de/v/39c3-from-silicon-to-darude-sand-storm-breaking-famous-synthesizer-dsps)
 - [eMMC hacking：从一颗坏掉的 Galaxy S3 到芯片内代码执行（34C3）](articles/芯片安全/2017-12-27-eMMC-hacking-从一颗坏掉的-Galaxy-S3-到芯片内代码执行-34C3.md) · [原文](https://media.ccc.de/v/34c3-8784-emmc_hacking_or_how_i_fixed_long-dead_galaxy_s3_phones)
 - [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) · [原文](https://media.ccc.de/v/36c3-10564-hacking_with_a_tpm)
+- [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) · [原文](https://www.hertzbleed.com/)
+- [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) · [原文](https://comsec.ethz.ch/research/microarch/retbleed/)
 
 **论文 / 理论综述**
 
@@ -542,6 +544,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Decoding the LoRa PHY：用 SDR 嗅探与注入 LoRa 帧（33C3）](articles/协议安全/2016-12-29-Decoding-the-LoRa-PHY-用-SDR-嗅探与注入-LoRa-帧-33C3.md) · [原文](https://media.ccc.de/v/33c3-7945-decoding_the_lora_phy)
 - [IoT – 6LoWPAN, CoAP, BLE, RPL, DTLS：不用 Wi-Fi 的 IoT 协议栈全景（eh19）](articles/协议安全/2019-04-20-IoT-6LoWPAN-CoAP-BLE-RPL-DTLS-不用-Wi-Fi-的-IoT-协议栈全景-eh19.md) · [原文](https://media.ccc.de/v/eh19-163-iot-6lowpan-coap-ble-rpl-dtls)
 - [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2206-mqtt)
+- [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) · [原文](https://www.forescout.com/research-labs/amnesia33/)
+- [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) · [原文](https://github.com/Matheus-Garbelini/sweyntooth_bluetooth_low_energy_attacks)
 
 **论文 / 理论综述**
 
@@ -793,6 +797,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [企业安全设备漏洞研究（共享资料）](articles/杂项/2022-01-01-企业安全设备漏洞研究-共享资料.md) · [原文](https://drive.google.com/file/d/1W6kVh6zJ-R61WR69xX7V02mmESTuwPJO/view)
 - [Brushing Up on Hardware Hacking Part 1：从设备识别到调试接口](articles/杂项/2019-01-01-Brushing-Up-on-Hardware-Hacking-Part-1-从设备识别到调试接口.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-1)
 - [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-3)
+- [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) · [原文](https://thunderspy.io/)
+- [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) · [原文](https://dirtypipe.cm4all.com/)
 
 **论文 / 理论综述**
 
@@ -804,6 +810,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-23 · 2026-W84
+
+- [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) —— 协议安全
+- [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) —— 协议安全
+- [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) —— 杂项
+- [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) —— 杂项
+- [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) —— 芯片安全
+- [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) —— 芯片安全
 
 ### 2026-12-22 · 2026-W83
 

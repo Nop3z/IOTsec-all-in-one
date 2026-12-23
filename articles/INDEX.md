@@ -1,9 +1,15 @@
 # 文章快照索引
 
-共 402 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 408 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](https://comsec.ethz.ch/research/microarch/retbleed/) | [md](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) | ETH Zurich COMSEC |
+| 2026-12-23 | 2022-06-14 | 芯片安全 | [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](https://www.hertzbleed.com/) | [md](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) | hertzbleed.com |
+| 2026-12-23 | 2022-03-07 | 杂项 | [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](https://dirtypipe.cm4all.com/) | [md](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) | Max Kellermann |
+| 2026-12-23 | 2020-12-08 | 协议安全 | [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](https://www.forescout.com/research-labs/amnesia33/) | [md](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) | Forescout Research Labs |
+| 2026-12-23 | 2020-02-01 | 协议安全 | [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](https://github.com/Matheus-Garbelini/sweyntooth_bluetooth_low_energy_attacks) | [md](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) | SweynTooth (GitHub) |
+| 2026-12-23 | 2020-02-01 | 杂项 | [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](https://thunderspy.io/) | [md](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) | thunderspy.io |
 | 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](https://media.ccc.de/v/36c3-10816-don_t_ruck_us_too_hard_-_owning_ruckus_ap_devices) | [md](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) | 36C3 |
 | 2026-12-22 | 2018-12-27 | 防火墙 | [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](https://media.ccc.de/v/35c3-9446-sd-wan_a_new_hop) | [md](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) | 35C3 |
 | 2026-12-22 | 2017-08-06 | Openwrt | [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](https://media.ccc.de/v/SHA2017-176-a_look_at_tr-06fail_and_other_cpe_configuration_management_disasters) | [md](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) | SHA2017 |
