@@ -200,13 +200,16 @@ def rebuild_index():
     rows = []
     for dirpath, dirnames, filenames in os.walk(ARTICLES):
         for fn in sorted(filenames):
-            if not fn.endswith(".md") or fn == "INDEX.md":
+            # 这些都是放在 articles/ 根目录的“生成物”，不是快照，不能进索引
+            if not fn.endswith(".md") or fn in ("INDEX.md", "BY_YEAR.md"):
                 continue
             path = os.path.join(dirpath, fn)
             meta, _ = parse_front_matter(read(path))
             if meta.get("status") != "published":
                 continue
-            rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+            # INDEX.md 自己也位于 articles/ 下，链接必须相对 articles/ 写，
+            # 否则在 GitHub 上会解析成 articles/articles/<板块>/... 而 404
+            rel = os.path.relpath(path, ARTICLES).replace(os.sep, "/")
             added = (meta.get("published_at") or "")[:10] or meta.get("published", "")[:10]
             rows.append((added, meta.get("published", "")[:10] or added,
                          meta.get("category", "杂项"), meta.get("title", fn), rel,
@@ -263,7 +266,7 @@ def rebuild_index_block():
     counts = _section_counts(text)
     rows = 0
     for dirpath, _, filenames in os.walk(ARTICLES):
-        rows += len([f for f in filenames if f.endswith(".md") and f != "INDEX.md"])
+        rows += len([f for f in filenames if f.endswith(".md") and f not in ("INDEX.md", "BY_YEAR.md")])
     block = ["<!-- INDEX:START -->", "", "**设备与场景**", ""]
     block += _index_table(DEVICE_ORDER, counts, 3)
     block += ["", "**技术专题**", ""]
@@ -286,7 +289,7 @@ def rebuild_latest_block(limit=16):
     rows = []
     for dirpath, dirnames, filenames in os.walk(ARTICLES):
         for fn in sorted(filenames):
-            if not fn.endswith(".md") or fn == "INDEX.md":
+            if not fn.endswith(".md") or fn in ("INDEX.md", "BY_YEAR.md"):
                 continue
             path = os.path.join(dirpath, fn)
             meta, _ = parse_front_matter(read(path))
