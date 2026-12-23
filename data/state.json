@@ -1114,6 +1114,41 @@
    "first_seen": "2026-12-22T10:00:10.992822+08:00",
    "sha256": "0824252290e616357fac26ec7e7e5eb710eb0adebbd7ed182f36bac75e6f7988",
    "file": "01-AI-Agents-Don-t-Clock-Out-Rethinking-Credentials-for-Every-A.md"
+  },
+  "http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "4914e0299884444de82e742154711242473c240043f9aad9b70073f1ad9b8c2c",
+   "file": "01-Analysis-of-a-proprietary-mesh-network-protocol.md"
+  },
+  "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "1e9283cbcfefd51a8a156526a340a094b637d8db1645dffb5c00e377dc95e4dd",
+   "file": "02-CVE-2026-113805-CVE-2026-113806-CVE-2026-113807-Cloud-Invent.md"
+  },
+  "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "71fac7b728aeed40c44a01a7cda5d350cf16b0d62c7c37c52057eedefa108f27",
+   "file": "03-Escaping-the-Lean-web-editor-s-sandbox.md"
+  },
+  "https://xz.aliyun.com/news/93717": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "1fdc909c959d78b8e59a18d6b3c59b13320c70f4a41b51a6e9f32f368f52b989",
+   "file": "04-CVE-2026-155920-llama-cpp-ggml-rpc-server-未授权越界读写漏洞分析.md"
+  },
+  "https://www.pentestpartners.com/security-blog/all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug/": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "884cbf2d2a2cf52cc66c631e8784147a6014392eb1389ced21c1bb8891d0b754",
+   "file": "05-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md"
+  },
+  "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness/": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "c3880c21c63419d819e10ef2d9a9b3a03cd385950dce8f60420f0a31cfe38c2a",
+   "file": "06-Cisco-Secure-Access-Post-Quantum-Cryptography-PQC-Readiness.md"
+  },
+  "https://xz.aliyun.com/news/93791": {
+   "first_seen": "2026-12-23T10:00:49.236323+08:00",
+   "sha256": "1cc78e5dfe5c6b662a8073acccbcbcaebf5d6a55482fd1461bcff4ad43c9dd66",
+   "file": "07-langchain4j-aideepin-私有工作流越权与-HTTP-节点-SSRF-全链路分析.md"
   }
  },
  "runs": [
@@ -1404,6 +1439,14 @@
    "shortlist": 1,
    "downloaded": 1,
    "bytes": 111252
+  },
+  {
+   "week": "2026-W52",
+   "at": "2026-12-23T10:00:49.236323+08:00",
+   "candidates": 53,
+   "shortlist": 7,
+   "downloaded": 7,
+   "bytes": 1311788
   }
  ]
 }

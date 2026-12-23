@@ -16,7 +16,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
 | [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 47 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 23 | [硬件钱包](#硬件钱包) | 14 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 25 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
@@ -31,7 +31,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 35 |
-| [文章快照](articles/INDEX.md) | 409 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 411 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -133,6 +133,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) |
+| 2026-12-23 | 2026-12-22 | 协议安全 | [Analysis of a proprietary mesh network protocol](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) |
 | 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) |
 | 2026-12-23 | 2022-06-14 | 芯片安全 | [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) |
 | 2026-12-23 | 2022-03-07 | 杂项 | [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) |
@@ -147,8 +149,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) |
 | 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) |
 | 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
-| 2026-12-21 | 2025-08-10 | 充电桩 | [Low Energy to High Energy：通过蓝牙攻破附近的电动车充电桩（why2025）](articles/充电桩/2025-08-10-Low-Energy-to-High-Energy-通过蓝牙攻破附近的电动车充电桩-why2025.md) |
-| 2026-12-21 | 2019-01-01 | 虚拟机镜像 | [PANDA：架构无关的动态分析平台（record/replay 与重宿主）](articles/虚拟机镜像/2019-01-01-PANDA-架构无关的动态分析平台-record-replay-与重宿主.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -546,6 +546,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [MQTT：IoT 最主流的通信协议长什么样（FrOSCon 2018）](articles/协议安全/2018-08-26-MQTT-IoT-最主流的通信协议长什么样-FrOSCon-2018.md) · [原文](https://media.ccc.de/v/froscon2018-2206-mqtt)
 - [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) · [原文](https://www.forescout.com/research-labs/amnesia33/)
 - [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) · [原文](https://github.com/Matheus-Garbelini/sweyntooth_bluetooth_low_energy_attacks)
+- [Analysis of a proprietary mesh network protocol](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) · [原文](http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html)
+- [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) · [原文](https://www.pentestpartners.com/security-blog/all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug/)
 
 **论文 / 理论综述**
 
@@ -810,6 +812,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-23 · 2026-W52
+
+- [Analysis of a proprietary mesh network protocol](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) —— 协议安全
+- [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) —— 协议安全
 
 ### 2026-12-23 · 2026-W84
 

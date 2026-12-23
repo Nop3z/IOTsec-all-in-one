@@ -1,9 +1,11 @@
 # 文章快照索引
 
-共 408 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 410 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](https://www.pentestpartners.com/security-blog/all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug/) | [md](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) | Pentest Partners |
+| 2026-12-23 | 2026-12-22 | 协议安全 | [Analysis of a proprietary mesh network protocol](http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html) | [md](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) | Quarkslab |
 | 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](https://comsec.ethz.ch/research/microarch/retbleed/) | [md](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) | ETH Zurich COMSEC |
 | 2026-12-23 | 2022-06-14 | 芯片安全 | [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](https://www.hertzbleed.com/) | [md](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) | hertzbleed.com |
 | 2026-12-23 | 2022-03-07 | 杂项 | [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](https://dirtypipe.cm4all.com/) | [md](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) | Max Kellermann |
