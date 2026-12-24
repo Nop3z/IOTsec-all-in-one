@@ -12,10 +12,10 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [Openwrt](#openwrt) | 12 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 21 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
+| [车机](#车机) | 23 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
-| [工业控制](#工业控制) | 11 | [芯片安全](#芯片安全) | 47 | [RFID](#rfid) | 18 |
+| [工业控制](#工业控制) | 12 | [芯片安全](#芯片安全) | 49 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 25 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -30,8 +30,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 35 |
-| [文章快照](articles/INDEX.md) | 410 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 37 |
+| [文章快照](articles/INDEX.md) | 417 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -133,6 +133,13 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-24 | 2016-12-29 | 工业控制 | [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) |
+| 2026-12-24 | 2016-10-19 | 杂项 | [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) |
+| 2026-12-24 | 2015-09-01 | 杂项 | [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) |
+| 2026-12-24 | 2015-08-01 | 车机 | [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](articles/车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) |
+| 2026-12-24 | 2015-07-01 | 芯片安全 | [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](articles/芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) |
+| 2026-12-24 | 2015-03-09 | 芯片安全 | [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) |
+| 2026-12-24 | 2015-01-01 | 车机 | [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) |
 | 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) |
 | 2026-12-23 | 2026-12-22 | 协议安全 | [Analysis of a proprietary mesh network protocol](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) |
 | 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) |
@@ -142,13 +149,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-23 | 2020-02-01 | 协议安全 | [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) |
 | 2026-12-23 | 2020-02-01 | 杂项 | [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) |
 | 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) |
-| 2026-12-22 | 2018-12-27 | 防火墙 | [SD-WAN a New Hop：软件定义广域网把边界安全带到哪里（35C3）](articles/防火墙/2018-12-27-SD-WAN-a-New-Hop-软件定义广域网把边界安全带到哪里-35C3.md) |
-| 2026-12-22 | 2017-08-06 | Openwrt | [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) |
-| 2026-12-22 | 2015-12-27 | Openwrt | [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) |
-| 2026-12-22 | 2014-12-28 | Openwrt | [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) |
-| 2026-12-21 | 2026-12-18 | 协议安全 | [Concurrency in the Linux IP stack using RSS and IP fragmentation](articles/协议安全/2026-12-18-Concurrency-in-the-Linux-IP-stack-using-RSS-and-IP-fragmenta.md) |
-| 2026-12-21 | 2026-12-17 | 虚拟机镜像 | [两层 QEMU 固件仿真环境搭建与调试](articles/虚拟机镜像/2026-12-17-两层-QEMU-固件仿真环境搭建与调试.md) |
-| 2026-12-21 | 2026-04-11 | 充电桩 | [Implementing OCPP 1.6 CentralSystem for Fun and Profit：自建充电桩后台（GLT 2026）](articles/充电桩/2026-04-11-Implementing-OCPP-1-6-CentralSystem-for-Fun-and-Profit-自建充电桩.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -241,6 +241,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [A Brief History of Automotive Insecurities：十年汽车攻防史（mch2022）](articles/车机/2022-07-24-A-Brief-History-of-Automotive-Insecurities-十年汽车攻防史-mch2022.md) · [原文](https://media.ccc.de/v/mch2022-252-a-brief-history-of-automotive-insecurities)
 - [OBD-II：显然有缺陷的设计——我的汽车黑客入门（EMF 2026）](articles/车机/2026-07-19-OBD-II-显然有缺陷的设计-我的汽车黑客入门-EMF-2026.md) · [原文](https://media.ccc.de/v/emf2026-57-1-obd-ii-obviously-broken-design-too)
 - [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) · [原文](https://media.ccc.de/v/37c3-11935-unlocking_the_road_ahead_automotive_digital_forensics)
+- [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](articles/车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) · [原文](https://samy.pl/rolljam/)
+- [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) · [原文](https://samy.pl/ownstar/)
 
 **论文 / 理论综述**
 
@@ -429,6 +431,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5582_-_en_-_saal_2_-_201312282300_-_scada_strangelove_2_-_repdet_-_sgordey)
 - [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) · [原文](https://media.ccc.de/v/24c3-2227-en-hacking_scada)
 - [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) · [原文](https://media.ccc.de/v/28c3-4661-en-scade_and_plc_vulnerabilities_in_correctional_facilities)
+- [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) · [原文](https://media.ccc.de/v/33c3-7853-do_as_i_say_not_as_i_do_stealth_modification_of_programmable_logic_controllers_i_o_by_pin_control_attack)
 
 ## 芯片安全
 
@@ -458,6 +461,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Hacking (with) a TPM：把 TPM 用起来（也把它当作攻击面）（36C3）](articles/芯片安全/2019-12-29-Hacking-with-a-TPM-把-TPM-用起来-也把它当作攻击面-36C3.md) · [原文](https://media.ccc.de/v/36c3-10564-hacking_with_a_tpm)
 - [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) · [原文](https://www.hertzbleed.com/)
 - [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) · [原文](https://comsec.ethz.ch/research/microarch/retbleed/)
+- [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](articles/芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) · [原文](https://github.com/IAIK/rowhammerjs)
+- [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) · [原文](https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html)
 
 **论文 / 理论综述**
 
@@ -801,6 +806,8 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Brushing Up on Hardware Hacking Part 3：从固件提取到漏洞发现](articles/杂项/2021-01-01-Brushing-Up-on-Hardware-Hacking-Part-3-从固件提取到漏洞发现.md) · [原文](https://voidstarsec.com/blog/brushing-up-part-3)
 - [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) · [原文](https://thunderspy.io/)
 - [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) · [原文](https://dirtypipe.cm4all.com/)
+- [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) · [原文](https://samy.pl/magspoof/)
+- [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) · [原文](https://dirtycow.ninja/)
 
 **论文 / 理论综述**
 
@@ -812,6 +819,16 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-24 · 2026-W85
+
+- [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](articles/车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) —— 车机
+- [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) —— 车机
+- [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) —— 杂项
+- [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](articles/芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) —— 芯片安全
+- [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) —— 芯片安全
+- [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) —— 杂项
+- [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) —— 工业控制
 
 ### 2026-12-23 · 2026-W52
 

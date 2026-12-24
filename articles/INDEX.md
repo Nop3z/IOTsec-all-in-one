@@ -1,9 +1,16 @@
 # 文章快照索引
 
-共 410 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 417 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-24 | 2016-12-29 | 工业控制 | [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](https://media.ccc.de/v/33c3-7853-do_as_i_say_not_as_i_do_stealth_modification_of_programmable_logic_controllers_i_o_by_pin_control_attack) | [md](工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) | 33C3 |
+| 2026-12-24 | 2016-10-19 | 杂项 | [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](https://dirtycow.ninja/) | [md](杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) | dirtycow.ninja |
+| 2026-12-24 | 2015-09-01 | 杂项 | [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](https://samy.pl/magspoof/) | [md](杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) | Samy Kamkar |
+| 2026-12-24 | 2015-08-01 | 车机 | [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](https://samy.pl/rolljam/) | [md](车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) | Samy Kamkar |
+| 2026-12-24 | 2015-07-01 | 芯片安全 | [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](https://github.com/IAIK/rowhammerjs) | [md](芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) | IAIK (GitHub) |
+| 2026-12-24 | 2015-03-09 | 芯片安全 | [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html) | [md](芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) | Google Project Zero |
+| 2026-12-24 | 2015-01-01 | 车机 | [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](https://samy.pl/ownstar/) | [md](车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) | Samy Kamkar |
 | 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](https://www.pentestpartners.com/security-blog/all-i-want-for-christmas-is-a-secure-bluetooth-butt-plug/) | [md](协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) | Pentest Partners |
 | 2026-12-23 | 2026-12-22 | 协议安全 | [Analysis of a proprietary mesh network protocol](http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html) | [md](协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) | Quarkslab |
 | 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](https://comsec.ethz.ch/research/microarch/retbleed/) | [md](芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) | ETH Zurich COMSEC |
