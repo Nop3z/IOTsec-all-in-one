@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 417 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 425 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-25 | 2014-12-28 | 芯片安全 | [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](https://media.ccc.de/v/31c3_-_6084_-_en_-_saal_6_-_201412281130_-_uncaging_microchips_-_peter_laackmann_-_marcus_janke) | [md](芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) | 31C3 |
+| 2026-12-25 | 2014-12-27 | 工业控制 | [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](https://media.ccc.de/v/31c3_-_6010_-_en_-_saal_1_-_201412271400_-_scada_strangelove_too_smart_grid_in_da_cloud_-_sergey_gordeychik_-_aleksandr_timorin) | [md](工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) | 31C3 |
+| 2026-12-25 | 2014-12-27 | 故障注入 | [Glitching For n00bs：电压毛刺入门实验（31C3）](https://media.ccc.de/v/31c3_-_6499_-_en_-_saal_2_-_201412271715_-_glitching_for_n00bs_-_exide) | [md](故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) | 31C3 |
+| 2026-12-25 | 2014-12-27 | 芯片安全 | [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](https://media.ccc.de/v/31c3_-_6103_-_en_-_saal_2_-_201412272145_-_amd_x86_smu_firmware_analysis_-_rudolf_marek) | [md](芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) | 31C3 |
+| 2026-12-25 | 2013-12-29 | 芯片安全 | [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](https://media.ccc.de/v/30C3_-_5294_-_en_-_saal_1_-_201312291400_-_the_exploration_and_exploitation_of_an_sd_memory_card_-_bunnie_-_xobs) | [md](芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) | 30C3 |
+| 2026-12-25 | 2013-12-28 | 车机 | [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](https://media.ccc.de/v/30C3_-_5360_-_en_-_saal_2_-_201312281600_-_script_your_car_-_felix_tmbinc_domke) | [md](车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) | 30C3 |
+| 2026-12-25 | 2013-12-27 | Openwrt | [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](https://media.ccc.de/v/30C3_-_5497_-_en_-_saal_g_-_201312271400_-_10_years_of_fun_with_embedded_devices_-_nbd) | [md](Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) | 30C3 |
+| 2026-12-25 | 2013-12-27 | 固件解密 | [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](https://media.ccc.de/v/30C3_-_5477_-_en_-_saal_1_-_201312271245_-_an_introduction_to_firmware_analysis_-_stefan_widmann) | [md](固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) | 30C3 |
 | 2026-12-24 | 2016-12-29 | 工业控制 | [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](https://media.ccc.de/v/33c3-7853-do_as_i_say_not_as_i_do_stealth_modification_of_programmable_logic_controllers_i_o_by_pin_control_attack) | [md](工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) | 33C3 |
 | 2026-12-24 | 2016-10-19 | 杂项 | [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](https://dirtycow.ninja/) | [md](杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) | dirtycow.ninja |
 | 2026-12-24 | 2015-09-01 | 杂项 | [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](https://samy.pl/magspoof/) | [md](杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) | Samy Kamkar |

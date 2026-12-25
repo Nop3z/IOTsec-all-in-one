@@ -11,11 +11,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [Openwrt](#openwrt) | 12 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
-| [车机](#车机) | 23 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
+| [Openwrt](#openwrt) | 13 | [摄像头](#摄像头) | 13 | [无人机](#无人机) | 22 |
+| [车机](#车机) | 24 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
-| [工业控制](#工业控制) | 12 | [芯片安全](#芯片安全) | 49 | [RFID](#rfid) | 18 |
+| [工业控制](#工业控制) | 13 | [芯片安全](#芯片安全) | 52 | [RFID](#rfid) | 18 |
 | [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 25 | [硬件钱包](#硬件钱包) | 14 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
@@ -23,15 +23,15 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 37 |
-| [故障注入](#故障注入) | 39 | [绕过ASLR](#绕过aslr) | 5 |
+| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 38 |
+| [故障注入](#故障注入) | 40 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
 | [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 37 |
-| [文章快照](articles/INDEX.md) | 417 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [文章快照](articles/INDEX.md) | 425 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -133,6 +133,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-25 | 2014-12-28 | 芯片安全 | [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) |
+| 2026-12-25 | 2014-12-27 | 工业控制 | [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](articles/工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) |
+| 2026-12-25 | 2014-12-27 | 故障注入 | [Glitching For n00bs：电压毛刺入门实验（31C3）](articles/故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) |
+| 2026-12-25 | 2014-12-27 | 芯片安全 | [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](articles/芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) |
+| 2026-12-25 | 2013-12-29 | 芯片安全 | [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](articles/芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) |
+| 2026-12-25 | 2013-12-28 | 车机 | [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](articles/车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) |
+| 2026-12-25 | 2013-12-27 | Openwrt | [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](articles/Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) |
+| 2026-12-25 | 2013-12-27 | 固件解密 | [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](articles/固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) |
 | 2026-12-24 | 2016-12-29 | 工业控制 | [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) |
 | 2026-12-24 | 2016-10-19 | 杂项 | [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) |
 | 2026-12-24 | 2015-09-01 | 杂项 | [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) |
@@ -141,14 +149,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-24 | 2015-03-09 | 芯片安全 | [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) |
 | 2026-12-24 | 2015-01-01 | 车机 | [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) |
 | 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) |
-| 2026-12-23 | 2026-12-22 | 协议安全 | [Analysis of a proprietary mesh network protocol](articles/协议安全/2026-12-22-Analysis-of-a-proprietary-mesh-network-protocol.md) |
-| 2026-12-23 | 2022-07-12 | 芯片安全 | [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) |
-| 2026-12-23 | 2022-06-14 | 芯片安全 | [Hertzbleed：把 CPU 功耗侧信道变成远程计时攻击（2022）](articles/芯片安全/2022-06-14-Hertzbleed-把-CPU-功耗侧信道变成远程计时攻击-2022.md) |
-| 2026-12-23 | 2022-03-07 | 杂项 | [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) |
-| 2026-12-23 | 2020-12-08 | 协议安全 | [AMNESIA:33：33 个漏洞波及数百万嵌入式 TCP/IP 协议栈（2020）](articles/协议安全/2020-12-08-AMNESIA-33-33-个漏洞波及数百万嵌入式-TCP-IP-协议栈-2020.md) |
-| 2026-12-23 | 2020-02-01 | 协议安全 | [SweynTooth：BLE SoC 协议栈的 16 个漏洞与 PoC（2020）](articles/协议安全/2020-02-01-SweynTooth-BLE-SoC-协议栈的-16-个漏洞与-PoC-2020.md) |
-| 2026-12-23 | 2020-02-01 | 杂项 | [Thunderspy：Thunderbolt 的“无感知”物理攻击（2020）](articles/杂项/2020-02-01-Thunderspy-Thunderbolt-的-无感知-物理攻击-2020.md) |
-| 2026-12-22 | 2019-12-28 | Openwrt | [Don't Ruck Us Too Hard：拿下 Ruckus 无线 AP 与控制器（36C3）](articles/Openwrt/2019-12-28-Don-t-Ruck-Us-Too-Hard-拿下-Ruckus-无线-AP-与控制器-36C3.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -169,6 +169,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6166_-_en_-_saal_6_-_201412282145_-_too_many_cooks_-_exploiting_the_internet-of-tr-069_things_-_lior_oppenheim_-_shahar_tal)
 - [Beyond your cable modem：从有线调制解调器到数十万终端（32C3）](articles/Openwrt/2015-12-27-Beyond-your-cable-modem-从有线调制解调器到数十万终端-32C3.md) · [原文](https://media.ccc.de/v/32c3-7133-beyond_your_cable_modem)
 - [A look at TR-06FAIL：CPE 配置管理协议的更多灾难（SHA2017）](articles/Openwrt/2017-08-06-A-look-at-TR-06FAIL-CPE-配置管理协议的更多灾难-SHA2017.md) · [原文](https://media.ccc.de/v/SHA2017-176-a_look_at_tr-06fail_and_other_cpe_configuration_management_disasters)
+- [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](articles/Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5497_-_en_-_saal_g_-_201312271400_-_10_years_of_fun_with_embedded_devices_-_nbd)
 
 ## 摄像头
 
@@ -243,6 +244,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Unlocking the Road Ahead：汽车数字取证（37C3）](articles/车机/2023-12-27-Unlocking-the-Road-Ahead-汽车数字取证-37C3.md) · [原文](https://media.ccc.de/v/37c3-11935-unlocking_the_road_ahead_automotive_digital_forensics)
 - [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](articles/车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) · [原文](https://samy.pl/rolljam/)
 - [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) · [原文](https://samy.pl/ownstar/)
+- [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](articles/车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5360_-_en_-_saal_2_-_201312281600_-_script_your_car_-_felix_tmbinc_domke)
 
 **论文 / 理论综述**
 
@@ -432,6 +434,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Hacking SCADA：工控环境与 IT 安全的本质差异（24C3 经典）](articles/工业控制/2007-12-28-Hacking-SCADA-工控环境与-IT-安全的本质差异-24C3-经典.md) · [原文](https://media.ccc.de/v/24c3-2227-en-hacking_scada)
 - [SCADA and PLC Vulnerabilities in Correctional Facilities：监狱门禁 PLC 可被远程打开（28C3）](articles/工业控制/2011-12-27-SCADA-and-PLC-Vulnerabilities-in-Correctional-Facilities-监狱门.md) · [原文](https://media.ccc.de/v/28c3-4661-en-scade_and_plc_vulnerabilities_in_correctional_facilities)
 - [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) · [原文](https://media.ccc.de/v/33c3-7853-do_as_i_say_not_as_i_do_stealth_modification_of_programmable_logic_controllers_i_o_by_pin_control_attack)
+- [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](articles/工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6010_-_en_-_saal_1_-_201412271400_-_scada_strangelove_too_smart_grid_in_da_cloud_-_sergey_gordeychik_-_aleksandr_timorin)
 
 ## 芯片安全
 
@@ -463,6 +466,9 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Retbleed：用 Retbleed 绕过芯片级 Spectre 缓解（2022）](articles/芯片安全/2022-07-12-Retbleed-用-Retbleed-绕过芯片级-Spectre-缓解-2022.md) · [原文](https://comsec.ethz.ch/research/microarch/retbleed/)
 - [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](articles/芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) · [原文](https://github.com/IAIK/rowhammerjs)
 - [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) · [原文](https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html)
+- [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](articles/芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6103_-_en_-_saal_2_-_201412272145_-_amd_x86_smu_firmware_analysis_-_rudolf_marek)
+- [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6084_-_en_-_saal_6_-_201412281130_-_uncaging_microchips_-_peter_laackmann_-_marcus_janke)
+- [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](articles/芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) · [原文](https://media.ccc.de/v/30C3_-_5294_-_en_-_saal_1_-_201312291400_-_the_exploration_and_exploitation_of_an_sd_memory_card_-_bunnie_-_xobs)
 
 **论文 / 理论综述**
 
@@ -668,6 +674,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [摄像头逆向分析之旅：固件提取与程序还原](articles/固件解密/2021-01-01-摄像头逆向分析之旅-固件提取与程序还原.md) · [原文](https://blog.nsfocus.net/lot-flash/)
 - [Self-encrypting deception：SSD 硬件全盘加密的固件级破解（35C3）](articles/固件解密/2018-12-29-Self-encrypting-deception-SSD-硬件全盘加密的固件级破解-35C3.md) · [原文](https://media.ccc.de/v/35c3-9671-self-encrypting_deception)
 - [FACEB13D：猜出调试 AES 密钥，解锁 Nvidia CMP 170HX 里的 A100 核心（2026）](articles/固件解密/2026-09-13-FACEB13D-猜出调试-AES-密钥-解锁-Nvidia-CMP-170HX-里的-A100-核心-2026.md) · [原文](https://media.ccc.de/v/2026-757-faceb13d-exploit-liberating-the-a100-beast-inside-nvidia-s-cmp-170hx-e-waste)
+- [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](articles/固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5477_-_en_-_saal_1_-_201312271245_-_an_introduction_to_firmware_analysis_-_stefan_widmann)
 
 **论文 / 理论综述**
 
@@ -705,6 +712,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [RHme2 / RHme3 故障注入挑战解题合集（Riscure CTF）](articles/故障注入/2018-01-01-RHme2-RHme3-故障注入挑战解题合集-Riscure-CTF.md) · [原文](https://github.com/Riscure/Rhme-2016)
 - [把故障注入仿真塞进开发流（Ledger Donjon：rust_fi + Rainbow + CI）](articles/故障注入/2026-11-14-把故障注入仿真塞进开发流-Ledger-Donjon-rust_fi-Rainbow-CI.md) · [原文](https://github.com/Ledger-Donjon/fault_injection_checks_demo)
 - [Laser Beams & Light Streams：自制低成本光攻击硬件（39C3）](articles/故障注入/2025-12-27-Laser-Beams-Light-Streams-自制低成本光攻击硬件-39C3.md) · [原文](https://media.ccc.de/v/39c3-laser-beams-light-streams-letting-hackers-go-pew-pew-building-affordable-light-based-hardware-security-tooling)
+- [Glitching For n00bs：电压毛刺入门实验（31C3）](articles/故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6499_-_en_-_saal_2_-_201412271715_-_glitching_for_n00bs_-_exide)
 
 **论文 / 理论综述**
 
@@ -819,6 +827,17 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-25 · 2026-W86
+
+- [Glitching For n00bs：电压毛刺入门实验（31C3）](articles/故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) —— 故障注入
+- [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](articles/芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) —— 芯片安全
+- [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) —— 芯片安全
+- [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](articles/工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) —— 工业控制
+- [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](articles/芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) —— 芯片安全
+- [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](articles/固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) —— 固件解密
+- [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](articles/车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) —— 车机
+- [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](articles/Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) —— Openwrt
 
 ### 2026-12-24 · 2026-W85
 
