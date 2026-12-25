@@ -1,6 +1,6 @@
 # 按年份浏览
 
-> 本仓库共 **417** 篇快照（日期取文章公开时间，不取收录时间）。按年份倒序排列，每篇标注所属板块。
+> 本仓库共 **425** 篇快照（日期取文章公开时间，不取收录时间）。按年份倒序排列，每篇标注所属板块。
 
 ## 2026 年（109 篇）
 
@@ -427,23 +427,31 @@
 - [Unpatchable：当植入式医疗设备无法打补丁（32C3）](../articles/医疗设备/2015-12-28-Unpatchable-当植入式医疗设备无法打补丁-32C3.md) · 医疗设备
 - [(In)Security of Embedded Devices' Firmware：大规模固件安全分析](../articles/固件解密/2015-12-29-In-Security-of-Embedded-Devices-Firmware-大规模固件安全分析.md) · 固件解密
 
-## 2014 年（7 篇）
+## 2014 年（11 篇）
 
 - [Rowhammer 原始论文：反复刷新同一行即可翻转相邻行比特（ISCA 2014）](../articles/芯片安全/2014-06-14-Rowhammer-原始论文-反复刷新同一行即可翻转相邻行比特-ISCA-2014.md) · 芯片安全
 - [SATCOM Terminals: Hacking by Air, Sea, and Land](../articles/卫星安全/2014-08-06-SATCOM-Terminals-Hacking-by-Air-Sea-and-Land.md) · 卫星安全
+- [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](../articles/芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) · 芯片安全
+- [Glitching For n00bs：电压毛刺入门实验（31C3）](../articles/故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) · 故障注入
 - [osmo-gmr：卫星电话协议的开源实现与安全分析](../articles/卫星安全/2014-12-27-osmo-gmr-卫星电话协议的开源实现与安全分析.md) · 卫星安全
+- [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](../articles/工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) · 工业控制
 - [SS7: Locate. Track. Manipulate.：信令网上的定位与监听](../articles/基站/2014-12-27-SS7-Locate-Track-Manipulate-信令网上的定位与监听.md) · 基站
 - [Iridium Pager Hacking：逆向铱星寻呼系统的始末](../articles/卫星安全/2014-12-28-Iridium-Pager-Hacking-逆向铱星寻呼系统的始末.md) · 卫星安全
 - [Too Many Cooks：万物互联时代的 TR-069 大规模攻陷（31C3）](../articles/Openwrt/2014-12-28-Too-Many-Cooks-万物互联时代的-TR-069-大规模攻陷-31C3.md) · Openwrt
+- [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](../articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) · 芯片安全
 - [Thunderstrike：MacBook EFI 固件 bootkit 与 Thunderbolt 攻击面](../articles/安全启动/2014-12-29-Thunderstrike-MacBook-EFI-固件-bootkit-与-Thunderbolt-攻击面.md) · 安全启动
 
-## 2013 年（6 篇）
+## 2013 年（10 篇）
 
 - [Hacking Medical Devices：医疗设备的通信面与安全研究（MRMCD 2013）](../articles/医疗设备/2013-09-08-Hacking-Medical-Devices-医疗设备的通信面与安全研究-MRMCD-2013.md) · 医疗设备
+- [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](../articles/Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) · Openwrt
+- [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](../articles/固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) · 固件解密
 - [Baseband Exploitation in 2013：LTE 时代的利用难度](../articles/基站/2013-12-27-Baseband-Exploitation-in-2013-LTE-时代的利用难度.md) · 基站
 - [Firmware Fat Camp：给固件“减肥”，删掉多余组件缩小攻击面](../articles/固件解密/2013-12-27-Firmware-Fat-Camp-给固件-减肥-删掉多余组件缩小攻击面.md) · 固件解密
 - [SCADA StrangeLove 2：西门子 ICS 漏洞与负责任披露的边界（30C3）](../articles/工业控制/2013-12-28-SCADA-StrangeLove-2-西门子-ICS-漏洞与负责任披露的边界-30C3.md) · 工业控制
+- [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](../articles/车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) · 车机
 - [Building a safe NFC ticketing system：NFC 票务的安全设计与常见错误实现（30C3）](../articles/RFID/2013-12-29-Building-a-safe-NFC-ticketing-system-NFC-票务的安全设计与常见错误实现-30C3.md) · RFID
+- [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](../articles/芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) · 芯片安全
 - [Trezor: Bitcoin hardware wallet：硬件钱包安全模型的起点](../articles/硬件钱包/2013-12-29-Trezor-Bitcoin-hardware-wallet-硬件钱包安全模型的起点.md) · 硬件钱包
 
 ## 2011 年（4 篇）

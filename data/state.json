@@ -1455,6 +1455,14 @@
    "shortlist": 0,
    "downloaded": 0,
    "bytes": 0
+  },
+  {
+   "week": "2026-W52",
+   "at": "2026-12-25T10:00:34.979397+08:00",
+   "candidates": 42,
+   "shortlist": 0,
+   "downloaded": 0,
+   "bytes": 0
   }
  ]
 }
