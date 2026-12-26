@@ -1,9 +1,17 @@
 # 文章快照索引
 
-共 425 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
+共 433 篇已归档（每周自动抓取 + 复审）。快照仅供安全研究参考，版权归原作者所有。
 
 | 收录 | 原文 | 板块 | 标题 | 快照 | 来源 |
 |:--|:--|:--|:--|:--|:--|
+| 2026-12-26 | 2015-12-27 | 芯片安全 | [Hardware-Trojaner in Security-Chips：安全芯片里的硬件木马（32C3）](https://media.ccc.de/v/32c3-7146-hardware-trojaner_in_security-chips) | [md](芯片安全/2015-12-27-Hardware-Trojaner-in-Security-Chips-安全芯片里的硬件木马-32C3.md) | 32C3 |
+| 2026-12-26 | 2014-12-28 | 杂项 | [Forging the USB armory：从零打造一把硬件安全“瑞士军刀”（31C3）](https://media.ccc.de/v/31c3_-_6541_-_en_-_saal_2_-_201412281730_-_forging_the_usb_armory_-_andrea_barisani) | [md](杂项/2014-12-28-Forging-the-USB-armory-从零打造一把硬件安全-瑞士军刀-31C3.md) | 31C3 |
+| 2026-12-26 | 2014-12-28 | 芯片安全 | [Fernvale：基于（名义上）闭源 MT6260 SoC 的开源硬件/软件平台（31C3）](https://media.ccc.de/v/31c3_-_6156_-_en_-_saal_1_-_201412282145_-_fernvale_an_open_hardware_and_software_platform_based_on_the_nominally_closed-source_mt6260_soc_-_bunnie_-_xobs) | [md](芯片安全/2014-12-28-Fernvale-基于-名义上-闭源-MT6260-SoC-的开源硬件-软件平台-31C3.md) | 31C3 |
+| 2026-12-26 | 2013-12-29 | 硬件钱包 | [Trezor: Bitcoin hardware wallet：把私钥关进硬件里的最早尝试（30C3）](https://media.ccc.de/v/30C3_-_5545_-_en_-_saal_1_-_201312292200_-_trezor_bitcoin_hardware_wallet_-_pavol_stick_rusnak) | [md](硬件钱包/2013-12-29-Trezor-Bitcoin-hardware-wallet-把私钥关进硬件里的最早尝试-30C3.md) | 30C3 |
+| 2026-12-26 | 2013-12-29 | 芯片安全 | [Persistent, Stealthy, Remote-controlled Dedicated Hardware Malware：跨重启的硬件级后门（30C3）](https://media.ccc.de/v/30C3_-_5380_-_en_-_saal_2_-_201312291830_-_persistent_stealthy_remote-controlled_dedicated_hardware_malware_-_patrick_stewin) | [md](芯片安全/2013-12-29-Persistent-Stealthy-Remote-controlled-Dedicated-Hardware-Mal.md) | 30C3 |
+| 2026-12-26 | 2013-12-28 | 芯片安全 | [Hardware Attacks, Advanced ARM Exploitation, and Android Hacking（30C3）](https://media.ccc.de/v/30C3_-_5193_-_en_-_saal_1_-_201312281715_-_hardware_attacks_advanced_arm_exploitation_and_android_hacking_-_stephen_a_ridley) | [md](芯片安全/2013-12-28-Hardware-Attacks-Advanced-ARM-Exploitation-and-Android-Hacki.md) | 30C3 |
+| 2026-12-26 | 2013-12-28 | 芯片安全 | [Security of the IC Backside：从芯片背面攻击（30C3）](https://media.ccc.de/v/30C3_-_5459_-__-_saal_1_-_201312282145_-_security_of_the_ic_backside_-_nedos) | [md](芯片安全/2013-12-28-Security-of-the-IC-Backside-从芯片背面攻击-30C3.md) | 30C3 |
+| 2026-12-26 | 2013-12-27 | 安全启动 | [Hardening hardware and choosing a #goodBIOS：一台抗 evil maid 的笔记本（30C3）](https://media.ccc.de/v/30C3_-_5529_-_en_-_saal_2_-_201312271830_-_hardening_hardware_and_choosing_a_goodbios_-_peter_stuge) | [md](安全启动/2013-12-27-Hardening-hardware-and-choosing-a-goodBIOS-一台抗-evil-maid-的笔记.md) | 30C3 |
 | 2026-12-25 | 2014-12-28 | 芯片安全 | [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](https://media.ccc.de/v/31c3_-_6084_-_en_-_saal_6_-_201412281130_-_uncaging_microchips_-_peter_laackmann_-_marcus_janke) | [md](芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) | 31C3 |
 | 2026-12-25 | 2014-12-27 | 工业控制 | [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](https://media.ccc.de/v/31c3_-_6010_-_en_-_saal_1_-_201412271400_-_scada_strangelove_too_smart_grid_in_da_cloud_-_sergey_gordeychik_-_aleksandr_timorin) | [md](工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) | 31C3 |
 | 2026-12-25 | 2014-12-27 | 故障注入 | [Glitching For n00bs：电压毛刺入门实验（31C3）](https://media.ccc.de/v/31c3_-_6499_-_en_-_saal_2_-_201412271715_-_glitching_for_n00bs_-_exide) | [md](故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) | 31C3 |

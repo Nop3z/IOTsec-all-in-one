@@ -15,23 +15,23 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | [车机](#车机) | 24 | [充电桩](#充电桩) | 10 | [基站](#基站) | 14 |
 | [防火墙](#防火墙) | 28 | [卫星安全](#卫星安全) | 16 | [打印机](#打印机) | 9 |
 | [智能家居](#智能家居) | 21 | [机器人](#机器人) | 14 | [医疗设备](#医疗设备) | 8 |
-| [工业控制](#工业控制) | 13 | [芯片安全](#芯片安全) | 52 | [RFID](#rfid) | 18 |
-| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 25 | [硬件钱包](#硬件钱包) | 14 |
+| [工业控制](#工业控制) | 13 | [芯片安全](#芯片安全) | 57 | [RFID](#rfid) | 18 |
+| [WIFI安全](#wifi安全) | 5 | [协议安全](#协议安全) | 25 | [硬件钱包](#硬件钱包) | 15 |
 | [FUZZ](#fuzz) | 6 | | | | |
 
 **技术专题**
 
 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|
-| [安全启动](#安全启动) | 26 | [固件解密](#固件解密) | 38 |
+| [安全启动](#安全启动) | 27 | [固件解密](#固件解密) | 38 |
 | [故障注入](#故障注入) | 40 | [绕过ASLR](#绕过aslr) | 5 |
 
 **资源与归档**
 
 | 板块 | 篇 | 板块 | 篇 | 板块 | 篇 |
 |:--|--:|:--|--:|:--|--:|
-| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 37 |
-| [文章快照](articles/INDEX.md) | 425 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
+| [固件下载](#固件下载) | 18 | [虚拟机镜像](#虚拟机镜像) | 8 | [杂项](#杂项) | 38 |
+| [文章快照](articles/INDEX.md) | 433 | [更新日志](#更新日志) | - | [收录标准](#收录标准) | - |
 
 <!-- INDEX:END -->
 
@@ -133,6 +133,14 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 <!-- LATEST:START -->
 | 收录 | 原文 | 板块 | 文章 |
 |:--|:--|:--|:--|
+| 2026-12-26 | 2015-12-27 | 芯片安全 | [Hardware-Trojaner in Security-Chips：安全芯片里的硬件木马（32C3）](articles/芯片安全/2015-12-27-Hardware-Trojaner-in-Security-Chips-安全芯片里的硬件木马-32C3.md) |
+| 2026-12-26 | 2014-12-28 | 杂项 | [Forging the USB armory：从零打造一把硬件安全“瑞士军刀”（31C3）](articles/杂项/2014-12-28-Forging-the-USB-armory-从零打造一把硬件安全-瑞士军刀-31C3.md) |
+| 2026-12-26 | 2014-12-28 | 芯片安全 | [Fernvale：基于（名义上）闭源 MT6260 SoC 的开源硬件/软件平台（31C3）](articles/芯片安全/2014-12-28-Fernvale-基于-名义上-闭源-MT6260-SoC-的开源硬件-软件平台-31C3.md) |
+| 2026-12-26 | 2013-12-29 | 硬件钱包 | [Trezor: Bitcoin hardware wallet：把私钥关进硬件里的最早尝试（30C3）](articles/硬件钱包/2013-12-29-Trezor-Bitcoin-hardware-wallet-把私钥关进硬件里的最早尝试-30C3.md) |
+| 2026-12-26 | 2013-12-29 | 芯片安全 | [Persistent, Stealthy, Remote-controlled Dedicated Hardware Malware：跨重启的硬件级后门（30C3）](articles/芯片安全/2013-12-29-Persistent-Stealthy-Remote-controlled-Dedicated-Hardware-Mal.md) |
+| 2026-12-26 | 2013-12-28 | 芯片安全 | [Hardware Attacks, Advanced ARM Exploitation, and Android Hacking（30C3）](articles/芯片安全/2013-12-28-Hardware-Attacks-Advanced-ARM-Exploitation-and-Android-Hacki.md) |
+| 2026-12-26 | 2013-12-28 | 芯片安全 | [Security of the IC Backside：从芯片背面攻击（30C3）](articles/芯片安全/2013-12-28-Security-of-the-IC-Backside-从芯片背面攻击-30C3.md) |
+| 2026-12-26 | 2013-12-27 | 安全启动 | [Hardening hardware and choosing a #goodBIOS：一台抗 evil maid 的笔记本（30C3）](articles/安全启动/2013-12-27-Hardening-hardware-and-choosing-a-goodBIOS-一台抗-evil-maid-的笔记.md) |
 | 2026-12-25 | 2014-12-28 | 芯片安全 | [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) |
 | 2026-12-25 | 2014-12-27 | 工业控制 | [SCADA StrangeLove: Too Smart Grid in da Cloud（31C3）](articles/工业控制/2014-12-27-SCADA-StrangeLove-Too-Smart-Grid-in-da-Cloud-31C3.md) |
 | 2026-12-25 | 2014-12-27 | 故障注入 | [Glitching For n00bs：电压毛刺入门实验（31C3）](articles/故障注入/2014-12-27-Glitching-For-n00bs-电压毛刺入门实验-31C3.md) |
@@ -141,14 +149,6 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 | 2026-12-25 | 2013-12-28 | 车机 | [Script Your Car!：用免提套件把车机变成可编程的联网终端（30C3）](articles/车机/2013-12-28-Script-Your-Car-用免提套件把车机变成可编程的联网终端-30C3.md) |
 | 2026-12-25 | 2013-12-27 | Openwrt | [10 Years of Fun with Embedded Devices：OpenWrt 十年（30C3）](articles/Openwrt/2013-12-27-10-Years-of-Fun-with-Embedded-Devices-OpenWrt-十年-30C3.md) |
 | 2026-12-25 | 2013-12-27 | 固件解密 | [An introduction to Firmware Analysis：拿得到、解得出、认得清（30C3）](articles/固件解密/2013-12-27-An-introduction-to-Firmware-Analysis-拿得到-解得出-认得清-30C3.md) |
-| 2026-12-24 | 2016-12-29 | 工业控制 | [Do as I Say not as I Do：用引脚控制攻击篡改 PLC 的 I/O（33C3）](articles/工业控制/2016-12-29-Do-as-I-Say-not-as-I-Do-用引脚控制攻击篡改-PLC-的-I-O-33C3.md) |
-| 2026-12-24 | 2016-10-19 | 杂项 | [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) |
-| 2026-12-24 | 2015-09-01 | 杂项 | [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) |
-| 2026-12-24 | 2015-08-01 | 车机 | [RollJam：30 美元的“万能钥匙”如何击破滚动码遥控（2015）](articles/车机/2015-08-01-RollJam-30-美元的-万能钥匙-如何击破滚动码遥控-2015.md) |
-| 2026-12-24 | 2015-07-01 | 芯片安全 | [Rowhammer.js：只靠 JavaScript 在浏览器里翻转 DRAM 位（2015）](articles/芯片安全/2015-07-01-Rowhammer-js-只靠-JavaScript-在浏览器里翻转-DRAM-位-2015.md) |
-| 2026-12-24 | 2015-03-09 | 芯片安全 | [Exploiting the DRAM rowhammer bug to gain kernel privileges（Project Zero 2015）](articles/芯片安全/2015-03-09-Exploiting-the-DRAM-rowhammer-bug-to-gain-kernel-privileges.md) |
-| 2026-12-24 | 2015-01-01 | 车机 | [OwnStar：MITM 拦截 OnStar RemoteLink，定位/解锁/启动通用汽车（2015）](articles/车机/2015-01-01-OwnStar-MITM-拦截-OnStar-RemoteLink-定位-解锁-启动通用汽车-2015.md) |
-| 2026-12-23 | 2026-12-22 | 协议安全 | [All I want for Christmas is a secure Bluetooth butt plug](articles/协议安全/2026-12-22-All-I-want-for-Christmas-is-a-secure-Bluetooth-butt-plug.md) |
 <!-- LATEST:END -->
 
 全部归档见 [articles/INDEX.md](articles/INDEX.md)。
@@ -469,6 +469,11 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [AMD x86 SMU firmware analysis：x86 处理器里的系统管理单元固件（31C3）](articles/芯片安全/2014-12-27-AMD-x86-SMU-firmware-analysis-x86-处理器里的系统管理单元固件-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6103_-_en_-_saal_2_-_201412272145_-_amd_x86_smu_firmware_analysis_-_rudolf_marek)
 - [Uncaging Microchips：芯片开封（decapsulation）的方法与设备（31C3）](articles/芯片安全/2014-12-28-Uncaging-Microchips-芯片开封-decapsulation-的方法与设备-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6084_-_en_-_saal_6_-_201412281130_-_uncaging_microchips_-_peter_laackmann_-_marcus_janke)
 - [The Exploration and Exploitation of an SD Memory Card：SD 卡里的控制器（30C3）](articles/芯片安全/2013-12-29-The-Exploration-and-Exploitation-of-an-SD-Memory-Card-SD-卡里的.md) · [原文](https://media.ccc.de/v/30C3_-_5294_-_en_-_saal_1_-_201312291400_-_the_exploration_and_exploitation_of_an_sd_memory_card_-_bunnie_-_xobs)
+- [Fernvale：基于（名义上）闭源 MT6260 SoC 的开源硬件/软件平台（31C3）](articles/芯片安全/2014-12-28-Fernvale-基于-名义上-闭源-MT6260-SoC-的开源硬件-软件平台-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6156_-_en_-_saal_1_-_201412282145_-_fernvale_an_open_hardware_and_software_platform_based_on_the_nominally_closed-source_mt6260_soc_-_bunnie_-_xobs)
+- [Security of the IC Backside：从芯片背面攻击（30C3）](articles/芯片安全/2013-12-28-Security-of-the-IC-Backside-从芯片背面攻击-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5459_-__-_saal_1_-_201312282145_-_security_of_the_ic_backside_-_nedos)
+- [Hardware Attacks, Advanced ARM Exploitation, and Android Hacking（30C3）](articles/芯片安全/2013-12-28-Hardware-Attacks-Advanced-ARM-Exploitation-and-Android-Hacki.md) · [原文](https://media.ccc.de/v/30C3_-_5193_-_en_-_saal_1_-_201312281715_-_hardware_attacks_advanced_arm_exploitation_and_android_hacking_-_stephen_a_ridley)
+- [Persistent, Stealthy, Remote-controlled Dedicated Hardware Malware：跨重启的硬件级后门（30C3）](articles/芯片安全/2013-12-29-Persistent-Stealthy-Remote-controlled-Dedicated-Hardware-Mal.md) · [原文](https://media.ccc.de/v/30C3_-_5380_-_en_-_saal_2_-_201312291830_-_persistent_stealthy_remote-controlled_dedicated_hardware_malware_-_patrick_stewin)
+- [Hardware-Trojaner in Security-Chips：安全芯片里的硬件木马（32C3）](articles/芯片安全/2015-12-27-Hardware-Trojaner-in-Security-Chips-安全芯片里的硬件木马-32C3.md) · [原文](https://media.ccc.de/v/32c3-7146-hardware-trojaner_in_security-chips)
 
 **论文 / 理论综述**
 
@@ -582,6 +587,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Lessons from Building an Open-Architecture Secure Element（39C3）](articles/硬件钱包/2025-12-28-Lessons-from-Building-an-Open-Architecture-Secure-Element-39.md) · [原文](https://media.ccc.de/v/39c3-lessons-from-building-an-open-architecture-secure-element)
 - [OpenPGP 智能卡横向评测：机械强度、防护能力与开放度](articles/硬件钱包/2019-06-15-OpenPGP-智能卡横向评测-机械强度-防护能力与开放度.md) · [原文](https://media.ccc.de/v/cosin-16-openpgp-smartcard-vergleich)
 - [Ledger硬件钱包事件 | 悄然伸向Web3圈的黑手](articles/硬件钱包/2026-12-12-Ledger硬件钱包事件-悄然伸向Web3圈的黑手.md) · [原文](https://www.4hou.com/posts/DrkK)
+- [Trezor: Bitcoin hardware wallet：把私钥关进硬件里的最早尝试（30C3）](articles/硬件钱包/2013-12-29-Trezor-Bitcoin-hardware-wallet-把私钥关进硬件里的最早尝试-30C3.md) · [原文](https://media.ccc.de/v/30C3_-_5545_-_en_-_saal_1_-_201312292200_-_trezor_bitcoin_hardware_wallet_-_pavol_stick_rusnak)
 
 **论文 / 理论综述**
 
@@ -630,6 +636,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Of Boot Vectors and Double Glitches：RP2350 安全启动挑战的五个攻击](articles/安全启动/2025-12-27-Of-Boot-Vectors-and-Double-Glitches-RP2350-安全启动挑战的五个攻击.md) · [原文](https://media.ccc.de/v/39c3-of-boot-vectors-and-double-glitches-bypassing-rp2350-s-secure-boot)
 - [BootStomp：Android Bootloader 的自动化漏洞发现（34C3）](articles/安全启动/2017-12-27-BootStomp-Android-Bootloader-的自动化漏洞发现-34C3.md) · [原文](https://media.ccc.de/v/34c3-9205-bootstomp_on_the_security_of_bootloaders_in_mobile_devices)
 - [The One Weird Trick SecureROM Hates：用 UAF 从零构建 iOS 越狱（36C3）](articles/安全启动/2019-12-29-The-One-Weird-Trick-SecureROM-Hates-用-UAF-从零构建-iOS-越狱-36C3.md) · [原文](https://media.ccc.de/v/36c3-11238-the_one_weird_trick_securerom_hates)
+- [Hardening hardware and choosing a #goodBIOS：一台抗 evil maid 的笔记本（30C3）](articles/安全启动/2013-12-27-Hardening-hardware-and-choosing-a-goodBIOS-一台抗-evil-maid-的笔记.md) · [原文](https://media.ccc.de/v/30C3_-_5529_-_en_-_saal_2_-_201312271830_-_hardening_hardware_and_choosing_a_goodbios_-_peter_stuge)
 
 **论文 / 理论综述**
 
@@ -816,6 +823,7 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 - [Dirty Pipe（CVE-2022-0847）：不改大小写任意覆盖只读文件（2022）](articles/杂项/2022-03-07-Dirty-Pipe-CVE-2022-0847-不改大小写任意覆盖只读文件-2022.md) · [原文](https://dirtypipe.cm4all.com/)
 - [MagSpoof：用一枚线圈电磁仿真任意磁条卡（2015）](articles/杂项/2015-09-01-MagSpoof-用一枚线圈电磁仿真任意磁条卡-2015.md) · [原文](https://samy.pl/magspoof/)
 - [Dirty COW（CVE-2016-5195）：Linux 内核写时复制竞态提权（2016）](articles/杂项/2016-10-19-Dirty-COW-CVE-2016-5195-Linux-内核写时复制竞态提权-2016.md) · [原文](https://dirtycow.ninja/)
+- [Forging the USB armory：从零打造一把硬件安全“瑞士军刀”（31C3）](articles/杂项/2014-12-28-Forging-the-USB-armory-从零打造一把硬件安全-瑞士军刀-31C3.md) · [原文](https://media.ccc.de/v/31c3_-_6541_-_en_-_saal_2_-_201412281730_-_forging_the_usb_armory_-_andrea_barisani)
 
 **论文 / 理论综述**
 
@@ -827,6 +835,17 @@ IoT / 固件 / 硬件 / 底层安全研究资料库。只收**有研究价值**�
 
 <details>
 <summary>展开查看（最新在上）</summary>
+
+### 2026-12-26 · 2026-W87
+
+- [Forging the USB armory：从零打造一把硬件安全“瑞士军刀”（31C3）](articles/杂项/2014-12-28-Forging-the-USB-armory-从零打造一把硬件安全-瑞士军刀-31C3.md) —— 杂项
+- [Fernvale：基于（名义上）闭源 MT6260 SoC 的开源硬件/软件平台（31C3）](articles/芯片安全/2014-12-28-Fernvale-基于-名义上-闭源-MT6260-SoC-的开源硬件-软件平台-31C3.md) —— 芯片安全
+- [Security of the IC Backside：从芯片背面攻击（30C3）](articles/芯片安全/2013-12-28-Security-of-the-IC-Backside-从芯片背面攻击-30C3.md) —— 芯片安全
+- [Hardware Attacks, Advanced ARM Exploitation, and Android Hacking（30C3）](articles/芯片安全/2013-12-28-Hardware-Attacks-Advanced-ARM-Exploitation-and-Android-Hacki.md) —— 芯片安全
+- [Persistent, Stealthy, Remote-controlled Dedicated Hardware Malware：跨重启的硬件级后门（30C3）](articles/芯片安全/2013-12-29-Persistent-Stealthy-Remote-controlled-Dedicated-Hardware-Mal.md) —— 芯片安全
+- [Trezor: Bitcoin hardware wallet：把私钥关进硬件里的最早尝试（30C3）](articles/硬件钱包/2013-12-29-Trezor-Bitcoin-hardware-wallet-把私钥关进硬件里的最早尝试-30C3.md) —— 硬件钱包
+- [Hardening hardware and choosing a #goodBIOS：一台抗 evil maid 的笔记本（30C3）](articles/安全启动/2013-12-27-Hardening-hardware-and-choosing-a-goodBIOS-一台抗-evil-maid-的笔记.md) —— 安全启动
+- [Hardware-Trojaner in Security-Chips：安全芯片里的硬件木马（32C3）](articles/芯片安全/2015-12-27-Hardware-Trojaner-in-Security-Chips-安全芯片里的硬件木马-32C3.md) —— 芯片安全
 
 ### 2026-12-25 · 2026-W86
 
